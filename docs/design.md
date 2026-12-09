@@ -162,7 +162,7 @@ real_name:
 
 ## 5. 照合ルール
 
-OCR検証（[ocr-benchmark.md](https://github.com/mumogit/hsr-lore-overlay/blob/main/docs/ocr-benchmark.md)）の結果を反映する。
+アプリの OCR の検証の結果を反映する。
 
 - **既定（auto）**：正規化後に3文字以上の表記は、濁点やひらがな・カタカナの違いも許す「ゆるい照合」。2文字以下は「厳密な照合」
 - かぎ括弧は用語の一部として扱う。`name` を `「開拓」` にすれば、括弧つきのときだけ一致する
