@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: xianzhou-zhuming
+category: place
+name:
+  ja: 仙舟「朱明」
+aliases:
+  ja:
+    - 朱明
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟同盟の6隻の旗艦の一つで、職人の技と丹鼎の技術で知られる。将軍は懐炎。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    text:
+      ja: |
+        歳陽の祖とされる「火皇」を封じており、焔輪鋳煉宮でその力を取り出して使って
+        いる。持明族の龍尊・炎庭君もこの船にいる。
+related: [xianzhou-alliance, huaiyan, yunli, heliobus, ardens-regia]
+match:
+  mode: strict   # 別名「朱明」は2文字の固有の名前

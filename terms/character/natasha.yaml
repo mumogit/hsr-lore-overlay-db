@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: natasha
+category: character
+name:
+  ja: ナターシャ
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        下層部で診療所を営む、数少ない医者の一人。乏しい物資のなかで住民の治療に
+        あたり、多くの人々から慕われている。地炎の一員でもある。
+related: [wildfire, seele]

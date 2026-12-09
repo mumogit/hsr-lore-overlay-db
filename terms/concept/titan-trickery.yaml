@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Trickery（HoYoWiki 英語版のサフェルの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-trickery
+category: concept
+name:
+  ja: 「詭術」
+stages:
+  - from: amphoreus-3
+    # 「詭術」の半神サフェル、ザグレウスの半神は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3
+    text:
+      ja: |
+        タイタンの司るものの一つで、嘘と運を指す。「詭術」のタイタンはザグレウスで、
+        怪盗サフェルはその半神である。
+related: [titan, zagreus, cipher, coreflame]

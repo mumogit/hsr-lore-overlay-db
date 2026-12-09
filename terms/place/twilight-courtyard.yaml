@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Twilight Courtyard（HoYoWiki 英語版のヒアンシーの項目）
+id: twilight-courtyard
+category: place
+name:
+  ja: 昏光の庭
+stages:
+  - from: amphoreus-2
+    text:
+      ja: |
+        オンパロスの都市国家の一つで、医師ヒアンシーの故郷。
+related: [hyacine]

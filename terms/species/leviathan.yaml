@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Leviathan（HoYoWiki の書物『人型古獣B-H-001実験記録』entry 10643、『虚照：流浪の序曲』entry 10699 の日英）
+id: leviathan
+category: species
+name:
+  ja: 古獣
+stages:
+  - from: planarcadia-7
+    # 名前は planarcadia-7「知識、沈黙、すれ違い」で出る（wikiwiki の開拓行路）。性質は上の書物から
+    # 要確認: 「貪慾」が古獣の群れを率いる、という書き方（書物の描き方から。「貪慾」・ウロボロスと古獣の関係は確かめきれない）
+    text:
+      ja: |
+        太古の巨大な獣の一族で、「貪慾」が古獣の群れを率いるとされる。古獣の末裔には
+        人の姿をしたものもおり、「豊穣」の血肉となじみやすい。古獣の遺骸や末裔から
+        取った「源質」は、生命科学研究院の実験に使われた。
+related: [voracity, oroboros, kuchiba, life-sciences-institute, yabuli]
+match:
+  mode: strict   # 2文字の固有の言葉

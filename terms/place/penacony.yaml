@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: penacony
+category: place
+name:
+  ja: ピノコニー
+aliases:
+  ja:
+    - 宴の星
+    - 夢の地
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        アスデナ星系の惑星で、「宴の星」「夢の地」と呼ばれる。富豪たちが投資した
+        高級な保養地で、ホテルのドリームプールから夢の世界「夢境」に入ることができる。
+        「調和」の派閥ファミリーが治めている。
+  - from: penacony-2
+    # penacony-2「愚かな国々」で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        かつてはスターピースカンパニーの監獄だった。囚人たちがカンパニーに反旗を
+        翻して監獄の時代が終わったあと、時計屋がファミリーと手を組んで、今の
+        ピノコニーに作り上げた。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブ）
+    text:
+      ja: |
+        監獄が建てられたのは約千年前。囚人たちは現実に流れ出る憶質の口を直す仕事を
+        させられ、憶質にさらされるうちに共通の夢境に入った。星核が現れてカンパニーの
+        支配が終わると、囚人たちが国の主になった。人間・天環族・ピピシ人・
+        オムニックが暮らす。
+related: [asdana, the-family, dreamscape, the-reverie, watchmaker, stellaron, interastral-peace-corporation]

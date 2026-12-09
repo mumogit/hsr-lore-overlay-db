@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Asat Pramad（HoYoWiki の英語版の項目「Asat Pramad (Character)」entry 9265 で確認）
+id: asat-pramad
+category: character
+name:
+  ja: 帰寂
+aliases:
+  ja:
+    - text: シケン
+      from: planarcadia-5   # かつての星穹列車のナビゲーターとしての名前。名前そのものがネタバレなので、明かされる段階から
+stages:
+  - from: planarcadia-3
+    # 名前は wikiwiki の開拓行路の planarcadia-3（「嵐の去った楽園」で緋英が語る）から出る
+    text:
+      ja: |
+        反物質レギオンの絶滅大君の一人。
+  - from: planarcadia-4
+    # wikiwiki の開拓行路の planarcadia-4（「存在しない国」）
+    text:
+      ja: |
+        グラフィエ学院の校長・隆介は、帰寂が成り代わった姿である。同時にいくつもの
+        場所に姿を現すことができる。
+  - from: planarcadia-5
+    # wikiwiki の開拓行路の planarcadia-5（「あなたのパパと出会うまで」「間違いの喜劇」「エブリシング・パラダイス・オール・アット・ワンス」）。
+    #   妖月のことは調査リスト（wikiwiki の第五章）から
+    text:
+      ja: |
+        かつては星穹列車のナビゲーター「シケン」だった。可能性を見通し、それを幻造する
+        力を持ち、人々の恐怖を貪る「妖月」を生み出す。星を壊滅させる前に、そこに
+        暮らす人々を間近で眺めることを好む。
+related: [antimatter-legion, yogetsu, planarcadia, duomension-city, ryusuke, lord-ravager]
+match:
+  mode: strict   # 2文字の固有の名前

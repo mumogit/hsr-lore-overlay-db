@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: screwllum
+category: character
+name:
+  ja: スクリューガム
+stages:
+  - from: interlude-herta
+    # 会員番号の#76は、依頼の文とスターピースラジオのテキストで確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        天才クラブ#76の会員。ヘルタやルアン・メェイらとともに「模擬宇宙」を作った一人。
+        銀狼とのデータの攻防は語り草になっている。
+related: [genius-society, herta, ruan-mei, silver-wolf]

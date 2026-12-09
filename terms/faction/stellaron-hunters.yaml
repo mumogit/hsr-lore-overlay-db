@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: stellaron-hunters
+category: faction
+name:
+  ja: 星核ハンター
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星核をめぐって動く少人数の集団で、カフカと銀狼が所属している。どこから来て、
+        何を目的としているのかはわかっていない。
+  - from: luofu-1
+    text:
+      ja: |
+        刃も一員である。
+  - from: penacony-2
+    # ホタルが一員であることは、ロード画面（Ver.2.1）で確かめた（調査の案）
+    text:
+      ja: |
+        ホタルも一員である。
+related: [kafka, silver-wolf, stellaron, blade, firefly]

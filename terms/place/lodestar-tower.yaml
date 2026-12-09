@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lodestar Tower（HoYoWiki の書物『ノーモンタワーでの1日』〈One Day at Lodestar Tower〉entry 10360 の日英）
+id: lodestar-tower
+category: place
+name:
+  ja: ノーモンタワー
+stages:
+  - from: planarcadia-6
+    # planarcadia-6「他者の痛みへのまなざし」「アートの陰謀、イメージの肉」（wikiwiki の開拓行路）
+    text:
+      ja: |
+        千星シティの中心に建つ塔。受付やオフィス、パノラマホール、番組「イッテ星穹」の
+        スタジオがある。
+related: [astropolis, interastral-peace-corporation]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Graphia Academy（HoYoWiki の書物「Graphia Academy Code of Conduct」〈『グラフィエ学院校則』〉で確認）
+id: graphia-academy
+category: place
+name:
+  ja: グラフィエ学院
+stages:
+  - from: planarcadia-1
+    # 校長が隆介であることは、wikiwiki の開拓行路の planarcadia-1（「ライバー女子の慎ましやかな魅力」）
+    text:
+      ja: |
+        二次元シティにある、絵師を育てる学校。グラフィエ一族の名を冠している。
+        校長は隆介である。
+related: [duomension-city, graphia-family, ryusuke]

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: baiheng
+category: character
+name:
+  ja: 白珠   # 「白珩」ではない
+stages:
+  - from: luofu-1
+    # 名前は luofu-1 で出る（ゲームで確認）
+    # luofu-1 の本文はこれで問題ない（ゲームで確認）
+    text:
+      ja: |
+        狐族の飛行士。
+  - from: luofu-3
+    # 五騎士と白珠のことが語られるのは luofu-3（ゲームで確認）
+    text:
+      ja: |
+        雲上の五騎士の一人。すでに世を去っている。
+related: [high-cloud-quintet, foxian]
+match:
+  mode: strict   # 2文字の固有の名前

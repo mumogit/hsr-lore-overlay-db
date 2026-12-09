@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Equilibrium（HoYoWiki の英語版の運命の一覧で確認）
+id: equilibrium
+category: concept
+name:
+  ja: 「均衡」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、万物の釣り合いと安定を保つことを旨とする道。この運命を司る星神は
+        互で、宇宙のあらゆるものの平衡を見守り続けるとされる。
+related: [path, aeon, hooh]

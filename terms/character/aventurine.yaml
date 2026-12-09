@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: aventurine
+category: character
+name:
+  ja: アベンチュリン
+aliases:
+  ja:
+    - text: 博戯の砂金石
+      from: penacony-2   # 基石の名。「基石の砂金石」が penacony-2「この世の楽園」で出る
+real_name:
+  ja:
+    text: カカワーシャ
+    from: penacony-2   # penacony-2「すべての悲しい物語」で名前が出る
+stages:
+  - from: penacony-1
+    # ツガンニヤの血筋であることは penacony-1「優しさという名の夜」で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        スターピースカンパニー「戦略投資部」の高級幹部で、十の石心の一人。リスクを好み、
+        笑顔を絶やさないが本心を見せない。人生をハイリスク・ハイリターンの投資のように
+        考えている。ツガンニヤの血筋を引く。
+  - from: penacony-2
+    text:
+      ja: |
+        本名はカカワーシャ。エヴィキン人で、基石は「博戯の砂金石」。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のキャラクターストーリー）
+    text:
+      ja: |
+        ツガンニヤに残る最後のエヴィキンで、かつては囚人だった。
+related: [ten-stonehearts, interastral-peace-corporation, cornerstone, avgin, sigonia]

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Death（HoYoWiki 英語版の「星座の声」のタナトスの項目 "The Coreflame of Death"）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-death
+category: concept
+name:
+  ja: 「死」
+stages:
+  - from: amphoreus-1
+    # 名前は amphoreus-1「夜の帷よ、静かな過去を遮れ」（ニカドリーが「死」を拒む）で出る
+    text:
+      ja: |
+        タイタンの司るものの一つで、死と滅びを指す。キャストリスは、「死」の火種を
+        求める黄金裔である。
+  - from: amphoreus-3
+    text:
+      ja: |
+        「死」のタイタンはタナトス。
+related: [titan, thanatos, castorice, coreflame]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Terminus（HoYoWiki の英語版の星神の一覧で確認）
+id: terminus
+category: character
+name:
+  ja: テルミヌス
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「終焉」の運命を司る星神。
+related: [finality, aeon]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dreams-edge
+category: place
+name:
+  ja: ドリームボーダー
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        それぞれの夢境の外れにある、ドリームメーカーが夢境を広げるための作業場。
+        ファミリーの建設局が管理する。
+related: [dreamweaver, the-family, dreamscape]

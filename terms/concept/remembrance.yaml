@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Remembrance（HoYoWiki の英語版の運命の一覧で確認）
+id: remembrance
+category: concept
+name:
+  ja: 「記憶」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、どんなものも移ろい消えていくが、記憶の中では生き続けると考え、
+        あらゆる記憶を集めて残そうとする道。この運命を司る星神は浮黎で、すべてを
+        偏りなく記録するとされる。
+related: [path, aeon, fuli, garden-of-recollection]

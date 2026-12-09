@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: ten-lords-commission
+category: faction
+name:
+  ja: 十王司
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の役所の一つで、「判官」と呼ばれる者たちが務める。
+  - from: luofu-3
+    # 段階: 判官の4つの役目（キャラクターの紹介文から）と魔陰の身を捕らえること（アイテムの説明から）は、
+    #       語られる段階を確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        判官は「拘」「鎖」「刑」「問」の役目を分けて持つ。魔陰の身を捕らえるのも
+        十王司の役目である。
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        人に取り憑く歳陽を追って祓うのも、十王司の判官の務めである。
+related: [xueyi, hanya, huohuo, mara, heliobus, liusi]

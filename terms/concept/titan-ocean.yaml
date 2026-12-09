@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ocean（HoYoWiki 英語版のセイレンスの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-ocean
+category: concept
+name:
+  ja: 「海洋」
+stages:
+  - from: amphoreus-1
+    # 浴場の霊水のことは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1で確かめた
+    text:
+      ja: |
+        タイタンの司るものの一つで、海を指す。オクヘイマの浴場の霊水は、「海洋」の
+        タイタンからの贈り物とされる。
+  - from: amphoreus-6
+    # 「海洋」のタイタン・ファジェイナ、「海洋」の黄金裔セイレンスは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-6
+    text:
+      ja: |
+        「海洋」のタイタンはファジェイナ。その火種も「海洋」の火種と呼ばれ、
+        セイレンスが持つ。
+related: [titan, phagousa, hysilens, coreflame]

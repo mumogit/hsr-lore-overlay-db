@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: paperfold-university
+category: place
+name:
+  ja: ピノコニー折り紙大学
+aliases:
+  ja:
+    - 折り紙大学
+stages:
+  - from: interlude-penacony
+    # 図書館の地下の記憶域ミームと時計屋の寄付は HoYoWiki の英語版のアーカイブから。段階は確かめられないので、この幕間（1段階だけ）に置いた
+    text:
+      ja: |
+        夢境の「太陽の刻」にあるファミリーの大学で、宇宙一の芸術学校として知られる。
+        カタルス家の当主グラークスがドリームメーカーの養成所として作り、のちに
+        アイリス家とルーサン家も運営に加わって3つの学院になった。図書館の地下には、
+        人に似た姿と知恵をもつ記憶域ミームが封じられている。時計屋は、大学の夢境の
+        建設に多く寄付した。
+related: [nightingale-family, dreamweaver, memory-zone-meme, watchmaker, the-family]

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aquila（HoYoWiki 英語版の「星座の声」）。二つ名「晨昏の目」は "Eye of Twilight"
+# 二つ名「晨昏の目」は場所 eye-of-twilight の名前と同じなので、別名にしていない
+id: aquila
+category: character
+name:
+  ja: エーグル
+stages:
+  - from: amphoreus-2
+    # 名前と、空を封じていることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた。ほかは HoYoWiki の「星座の声」から
+    #（用語が何かを言う部分なので、最初の段階に置いた）
+    text:
+      ja: |
+        空と天体、昼と夜を司る「天空」のタイタンで、「晨昏の目」と呼ばれる。百の目を
+        もつ鳥の姿で、オムニックと奇獣を創った。オンパロスの空を封じている。
+  - from: amphoreus-4
+    # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） と 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-4 で確かめた
+    text:
+      ja: |
+        拠点は晨昏の目。その火種は、「天空」の黄金裔ヒアンシーが受け継ぐ。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        支柱の三タイタンの1柱。災厄の三タイタンとの戦いで目を失い、都市国家は永い夜に
+        包まれたとされる。
+related: [hyacine, eye-of-twilight, three-titans-of-foundation, titan-sky]

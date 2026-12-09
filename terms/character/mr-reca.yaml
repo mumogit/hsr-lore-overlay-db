@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: mr-reca
+category: character
+name:
+  ja: Mr.レック
+stages:
+  - from: interlude-penacony
+    text:
+      ja: |
+        ピノコニー折り紙大学の客員教授。正体はメモキーパーである。
+related: [memokeeper, garden-of-recollection, paperfold-university]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: iris-family
+category: faction
+name:
+  ja: アイリス家
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ピノコニーを治めるファミリーの家の一つで、文化と娯楽を受け持つ。芸能人や、
+        映画会社のシーミア・フィルム、スウィート・ドリーム劇団を抱える。
+related: [five-lineages, the-family, firefly]

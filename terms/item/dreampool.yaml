@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dreampool
+category: item
+name:
+  ja: ドリームプール
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ホテル・レバリーの客室にある1人用のプールで、ここから夢境に入る。
+related: [the-reverie, dreamscape]

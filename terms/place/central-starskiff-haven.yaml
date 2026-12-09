@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: central-starskiff-haven
+category: place
+name:
+  ja: 星槎海中枢
+aliases:
+  ja:
+    - 星槎海
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の区域の一つ。天舶司の長がいる宮、司辰宮がある。
+related: [xianzhou-luofu, palace-of-astrum, sky-faring-commission, starskiff]

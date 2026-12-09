@@ -1,0 +1,140 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "用語",
+  "description": "hsr-lore-overlay-db の用語ファイル（terms/<カテゴリ>/<id>.yaml）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "category", "name", "stages"],
+  "properties": {
+    "id": {
+      "description": "英語の公式名を小文字とハイフンでつなぐ。ファイル名と同じにする（例: kafka, stellaron-hunters）",
+      "$ref": "#/definitions/id"
+    },
+    "category": {
+      "description": "character: 人物・個体（星神、タイタンの名前を含む） / species: 種族・生命体 / faction: 組織・勢力 / place: 場所・天体 / concept: 概念・法則（運命、タイタンの種類を含む） / item: 物品・装備 / event: 出来事・歴史 / title: 称号・役職 / other: その他（なるべく使わない）",
+      "enum": ["character", "species", "faction", "place", "concept", "item", "event", "title", "other"]
+    },
+    "name": {
+      "description": "正式名（言語別）。画面の照合と検索に使う",
+      "$ref": "#/definitions/localizedText"
+    },
+    "aliases": {
+      "description": "別名・表記ゆれ（言語別）",
+      "type": "object",
+      "propertyNames": { "$ref": "#/definitions/language" },
+      "additionalProperties": {
+        "type": "array",
+        "items": { "$ref": "#/definitions/alias" }
+      }
+    },
+    "real_name": {
+      "description": "本名（言語別。category が character の用語だけ）。表示名と違う本当の名前。フルネーム（表示名を長くしただけのもの）は aliases に書く",
+      "type": "object",
+      "propertyNames": { "$ref": "#/definitions/language" },
+      "additionalProperties": { "$ref": "#/definitions/realName" }
+    },
+    "first_appears": {
+      "description": "名前が初めて出てくる段階の id（stages.yaml）。省略時は stages の最初の from",
+      "$ref": "#/definitions/id"
+    },
+    "stages": {
+      "description": "解説。古い順に並べる。各段階には、その段階で新たに明かされた情報だけを書く（追記型）",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/stage" }
+    },
+    "related": {
+      "description": "関連用語の id",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "#/definitions/id" }
+    },
+    "match": {
+      "description": "照合ルールの上書き。通常は書かない",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "description": "auto: 3文字以上はゆるい照合、2文字以下は厳密な照合（既定） / strict: 常に厳密（2文字以下の表記の警告も出さない） / loose: 常にゆるい",
+          "enum": ["auto", "strict", "loose"]
+        },
+        "ocr": {
+          "description": "false にすると、正式名（name）を画面の照合（ハイライト）に使わず、検索だけに使う（既定: true）。一般的な言葉と重なって画面のあちこちに当たる名前に使う。別名はそれぞれの ocr に従い、本名は常に照合にも使う",
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "language": {
+      "enum": ["ja", "en", "ko", "zh-hans", "zh-hant"]
+    },
+    "localizedText": {
+      "type": "object",
+      "required": ["ja"],
+      "propertyNames": { "$ref": "#/definitions/language" },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "alias": {
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text"],
+          "properties": {
+            "text": { "type": "string", "minLength": 1 },
+            "from": {
+              "description": "この段階より前のユーザーには、検索候補に出さない（名前そのものがネタバレになる場合）",
+              "$ref": "#/definitions/id"
+            },
+            "ocr": {
+              "description": "false にすると、画面のハイライトには使わず検索だけに使う（一般語と区別できない場合）",
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    "realName": {
+      "oneOf": [
+        {
+          "description": "文字列だけなら、first_appears の段階から明かされているものとする",
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text"],
+          "properties": {
+            "text": { "type": "string", "minLength": 1 },
+            "from": {
+              "description": "この段階から本名が明かされる（名前そのものがネタバレになる場合）。first_appears より前にはできない",
+              "$ref": "#/definitions/id"
+            }
+          }
+        }
+      ]
+    },
+    "stage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "text"],
+      "properties": {
+        "from": {
+          "description": "この段階（stages.yaml の id）をクリアしていれば読める",
+          "$ref": "#/definitions/id"
+        },
+        "text": {
+          "description": "その段階で新たに明かされた情報。である調、100〜300字が目安",
+          "$ref": "#/definitions/localizedText"
+        }
+      }
+    }
+  }
+}

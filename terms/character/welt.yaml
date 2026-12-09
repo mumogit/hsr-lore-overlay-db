@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: welt
+category: character
+name:
+  ja: ヴェルト
+aliases:
+  ja:
+    - ヴェルト・ヨウ
+real_name:
+  ja: ヨアヒム・ノキアンビルタネン   # 過去作の話なので、最初から分かるものとする
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星穹列車の乗組員の男性。経験豊かで落ち着いた年長者で、杖を手に戦う。
+        若い乗組員たちを見守る立場にある。
+related: [astral-express, himeko]

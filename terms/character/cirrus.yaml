@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: cirrus
+category: character
+name:
+  ja: 浮煙
+stages:
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        造化洪炉から逃げ出した歳陽の一つ。
+related: [heliobus, creation-furnace, huohuo]
+match:
+  mode: strict   # 2文字の固有の名前

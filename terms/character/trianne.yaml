@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Trianne（HoYoWiki 英語版のトリビーの項目のストーリー）
+id: trianne
+category: character
+name:
+  ja: トリアン
+stages:
+  - from: amphoreus-1
+    # 名前は amphoreus-1「星々よ、長夜の眠りに寄り添え」で出る（調査リストの索引）
+    text:
+      ja: |
+        トリビー・トリノンと3人で1組の姉妹の一人。
+  - from: amphoreus-2
+    text:
+      ja: |
+        神の力を使うことができる。
+related: [tribbie, trinnon]

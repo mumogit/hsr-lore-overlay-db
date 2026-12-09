@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eschatos（HoYoWiki 英語版の検索・地名の項目 entry 3385）
+id: eschatos
+category: event
+name:
+  ja: エスカトン
+stages:
+  - from: amphoreus-1
+    # 名前は 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） と 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1で出る
+    text:
+      ja: |
+        オンパロスに迫る終末の時代。オクヘイマのほかの地は、エスカトンの永い夜に
+        包まれている。
+related: [amphoreus, black-tide, deliverer]

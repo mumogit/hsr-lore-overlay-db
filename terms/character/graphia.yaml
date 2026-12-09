@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Graphia（HoYoWiki の敵「創始の絵師、無量塔グラフィエ」entry 5343 の英語版〈Murata Graphia, Founding Artist〉で確認。
+#   フルネームは Murata Graphia。敵の名前〈ボス版の名前〉そのものは入れない）
+id: graphia
+category: character
+name:
+  ja: グラフィエ
+aliases:
+  ja:
+    - text: 無量塔グラフィエ   # フルネーム（「無量塔」は名字）。wikiwiki の開拓行路では planarcadia-4 で名乗る
+      from: planarcadia-4
+stages:
+  - from: planarcadia-1
+    # 名前は wikiwiki の開拓行路の planarcadia-1（「幻造アートの基本原理」で、学院の絵巻の作者として出る）。
+    #   一族の祖で幻造の技を体系立てたことは、書物『グラフィエ一族史』から。人物の立場なので最初の段階に置いた
+    text:
+      ja: |
+        グラフィエ一族の祖である絵師。幻造の技を体系立てた。
+  - from: planarcadia-4
+    # wikiwiki の開拓行路の planarcadia-4（「世界に別れを告げる最善策」）
+    text:
+      ja: |
+        燼土時代と呼ばれる昔の戦争の時代の人物。その時代の終わりに、すべての願力を
+        集めて世界を丸ごと絵の中に描き写し、絶滅大君を締め出した。名字の「無量塔」は、
+        その時代に墜落した星穹列車の姿に由来する。
+  - from: planarcadia-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた。
+    #   書物『グラフィエ一族史』『「風化の呪い」に関する記録』から
+    text:
+      ja: |
+        世界を絵の中に封じるときには、幻月遊儀の力を借りたとされる。幻月遊儀で最初に
+        勝った者ともいわれる。
+related: [graphia-family, imagenesis, phantasmoon-games, planarcadia, antimatter-legion, world-in-canvas]

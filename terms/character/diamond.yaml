@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: diamond
+category: character
+name:
+  ja: ダイヤモンド
+stages:
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブ）
+    text:
+      ja: |
+        スターピースカンパニー「戦略投資部」の部長。「存護」の使令とされる数少ない
+        人物の一人で、十の石心を抜擢して基石を授ける。
+related: [ten-stonehearts, cornerstone, interastral-peace-corporation, emanator]

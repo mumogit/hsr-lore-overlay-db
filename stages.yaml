@@ -1,0 +1,232 @@
+# yaml-language-server: $schema=schema/stages.schema.json
+#
+# 進行度の段階（開拓クエストのパート）の一覧。物語の順番（＝実装順）に並べる。
+# 並び順がそのまま進行度の順番になる。id は用語ファイルから参照されるので、一度決めたら変えない。
+#
+# wikiwiki.jp（崩壊:スターレイル攻略 Wiki）と Game8 の開拓クエスト一覧をもとに作成。
+# 「要確認」のコメントがある行は、資料に明記がない・資料同士で食い違うなどの理由で、ゲーム内での確認が必要。
+#
+# ゲームなどで確かめ、次のとおり直した。
+# - 題名: 第一章前編を「物寂しい冬の空に」、第三章の最初を「喧騒と騒動」に直した。序章の「今日は昨日の明日」は合っている
+# - Ver.: 第一章の前編・後編（jarilo-vi-1・2）と第二章の最初（luofu-1）は Ver.1.0。
+#   第五章の planarcadia-7 は Ver.4.6、planarcadia-8 は Ver.4.7 で合っている
+# - 舞台: 幕間「只人と神の栄冠」（Ver.1.6）は宇宙ステーション「ヘルタ」
+# - コラボの幕間は含めない。段階「美しき夢と聖杯」（interlude-holy-grail、Ver.3.4）を外した（removed.yaml）
+# - 終焉「記憶は夢のプロローグ」の章の表記は「ピノコニー終焉クエスト」。アプリは「章 舞台『題名』」と並べるので、
+#   ピノコニーが2回出ないように、章を「終焉クエスト」、舞台を「ピノコニー」とした
+
+# ---------------------------------------------------------------- Ver.1.x
+- id: herta-space-station
+  chapter: { ja: 序章 }
+  arc: { ja: 宇宙ステーション「ヘルタ」 }
+  title: { ja: 今日は昨日の明日 }
+  version: "1.0"
+
+- id: jarilo-vi-1
+  chapter: { ja: 第一章 }
+  arc: { ja: ヤリーロ-VI }
+  title: { ja: 物寂しい冬の空に }
+  version: "1.0"
+
+- id: jarilo-vi-2
+  chapter: { ja: 第一章 }
+  arc: { ja: ヤリーロ-VI }
+  title: { ja: 輝かしい朝日の下で }
+  version: "1.0"
+
+- id: luofu-1
+  chapter: { ja: 第二章 }
+  arc: { ja: 仙舟「羅浮」 }
+  title: { ja: 槎に乗り風を御し、仙窟を巡る }
+  version: "1.0"
+
+- id: luofu-2
+  chapter: { ja: 第二章 }
+  arc: { ja: 仙舟「羅浮」 }
+  title: { ja: 重楼を遮りし百丈の雲樹 }
+  version: "1.2"
+
+- id: luofu-3
+  chapter: { ja: 第二章 }
+  arc: { ja: 仙舟「羅浮」 }
+  title: { ja: 劫波渡り尽くし、戦雲収まる }
+  version: "1.3"
+
+- id: interlude-jarilo-vi
+  chapter: { ja: 幕間 }
+  arc: { ja: ヤリーロ-VI }
+  title: { ja: 冬の夢から目覚めて }
+  version: "1.4"
+
+- id: interlude-luofu-1
+  chapter: { ja: 幕間 }
+  arc: { ja: 仙舟「羅浮」 }
+  title: { ja: 狐斎志異 }
+  version: "1.5"
+
+- id: interlude-herta
+  chapter: { ja: 幕間 }
+  arc: { ja: 宇宙ステーション「ヘルタ」 }
+  title: { ja: 只人と神の栄冠 }
+  version: "1.6"
+
+# ---------------------------------------------------------------- Ver.2.x
+- id: penacony-1
+  chapter: { ja: 第三章 }
+  arc: { ja: ピノコニー }
+  title: { ja: 喧騒と騒動 }
+  version: "2.0"
+
+- id: penacony-2
+  chapter: { ja: 第三章 }
+  arc: { ja: ピノコニー }
+  title: { ja: 鳩たちの中の猫 }
+  version: "2.1"
+
+- id: penacony-3
+  chapter: { ja: 第三章 }
+  arc: { ja: ピノコニー }
+  title: { ja: 私たちの時代で }
+  version: "2.2"
+
+- id: penacony-4
+  chapter: { ja: 第三章 }
+  arc: { ja: ピノコニー }
+  title: { ja: さよなら、ピノコニー }
+  version: "2.3"
+
+- id: interlude-luofu-2
+  chapter: { ja: 幕間 }
+  arc: { ja: 仙舟「羅浮」 }
+  title: { ja: 風起雲湧、相見える鋒鋩・前編 }
+  version: "2.4"
+
+- id: interlude-luofu-3
+  chapter: { ja: 幕間 }
+  arc: { ja: 仙舟「羅浮」 }
+  title: { ja: 風起雲湧、相見える鋒鋩・後編 }
+  version: "2.5"
+
+- id: interlude-penacony
+  chapter: { ja: 幕間 }
+  arc: { ja: ピノコニー }
+  title: { ja: バナ悪非道・忍義なき戦い }
+  version: "2.6"
+
+- id: penacony-5
+  chapter: { ja: 第三章 }
+  arc: { ja: ピノコニー }
+  title: { ja: 八日目の旅立ち }
+  version: "2.7"
+
+# ---------------------------------------------------------------- Ver.3.x
+- id: amphoreus-1
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 移ろう火追いの英雄記 }
+  version: "3.0"
+
+- id: amphoreus-2
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 始まりの門と終わりの玉座 }
+  version: "3.1"
+
+- id: amphoreus-3
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 安眠の地の花海を歩いて }
+  version: "3.2"
+
+- id: amphoreus-4
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 夜明け前に迎える崩落 }
+  version: "3.3"
+
+- id: amphoreus-5
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 破滅へ向かう太陽 }
+  version: "3.4"
+
+- id: amphoreus-6
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 英雄は死ぬまでに }
+  version: "3.5"
+
+- id: amphoreus-7
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 長き夜に再び大地へ }
+  version: "3.6"
+
+- id: amphoreus-8
+  chapter: { ja: 第四章 }
+  arc: { ja: オンパロス }
+  title: { ja: 明日は昨日に }
+  version: "3.7"
+
+- id: penacony-finale
+  chapter: { ja: 終焉クエスト }       # ゲームでは「ピノコニー終焉クエスト」。舞台と合わせて表示するので、ピノコニーは舞台に書く
+  arc: { ja: ピノコニー }
+  title: { ja: 記憶は夢のプロローグ }
+  version: "3.8"                    # 要確認: 資料の表の並びからの推定
+
+# ---------------------------------------------------------------- Ver.4.x
+- id: planarcadia-1
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: 楽園へようこそ }
+  version: "4.0"
+
+- id: planarcadia-2
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: 荒れ狂う暁の空 }
+  version: "4.1"
+
+- id: planarcadia-3
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: そして、人々の笑いが響き渡る }
+  version: "4.2"
+
+- id: planarcadia-4
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: 生者、彼岸へ渡りて }
+  version: "4.3"
+
+- id: planarcadia-5
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: 汽笛は轟く、帰寂のさなかに }
+  version: "4.4"
+
+- id: planarcadia-6
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: 千の星に賭すチップ }
+  version: "4.5"
+
+# 幕間（Ver.4.5）。時系列は planarcadia-6 のあと（wikiwiki の開拓行路で「千の星に賭すチップ」の下に置かれている）。
+# 舞台は千星シティだが、ゲーム内のストーリーの表記に合わせて「二相楽園」にした
+- id: interlude-planarcadia
+  chapter: { ja: 幕間 }
+  arc: { ja: 二相楽園 }
+  title: { ja: お金を使いまくって、大富豪のトップを目指そう }
+  version: "4.5"
+
+- id: planarcadia-7
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: 月立つ前に獣と踊れ }
+  version: "4.6"
+
+- id: planarcadia-8
+  chapter: { ja: 第五章 }
+  arc: { ja: 二相楽園 }
+  title: { ja: いま、群星は笑いに包まれる }
+  version: "4.7"

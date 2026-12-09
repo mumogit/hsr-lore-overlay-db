@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: glaciator-marum
+category: title
+name:
+  ja: 冱淵君
+stages:
+  - from: interlude-luofu-3
+    # 段階: 名前が出る段階を確かめられないので、この龍尊の仙舟（方壺）が初めて出る幕間の最後の段階に置いた。
+    #       アーカイブの文から書いた
+    text:
+      ja: |
+        仙舟「方壺」の龍尊の称号で、方壺を治める。蛟龍の伝承を受け継ぎ、氷と波を操り、
+        「方寸煙海」を見守る。持明族を代表して同盟と盟約を結び、方壺の自治を得た。
+        羅浮飲月の乱のあと、同胞を罰するよう進言した龍師を、方壺から羅浮へ追放した。
+related: [high-elder, xianzhou-fanghu, vidyadhara-preceptors]

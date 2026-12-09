@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Worldbearing（HoYoWiki 英語版のファイノンの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-worldbearing
+category: concept
+name:
+  ja: 「世負い」
+stages:
+  - from: amphoreus-3
+    # 「世負い」の語（ケファレを指す）は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3で出る
+    text:
+      ja: |
+        タイタンの司るものの一つで、世界を背負うことを指す。世を背負うタイタン・
+        ケファレも「世負い」と呼ばれる。
+  - from: amphoreus-5
+    # ファイノンが「世負い」の火種を返そうとすることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5
+    text:
+      ja: |
+        ケファレの火種は「世負い」の火種と呼ばれる。ファイノンは、この火種を持つ
+        黄金裔である。
+related: [titan, kephale, phainon, coreflame]

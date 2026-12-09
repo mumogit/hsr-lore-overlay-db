@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ⅸ（HoYoWiki の英語版の星神の一覧で確認。ローマ数字の1文字なので、id は ix にした）
+id: ix
+category: character
+name:
+  ja: IX
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「虚無」の運命を司る星神。
+related: [nihility, aeon]
+match:
+  mode: strict   # 2文字の名前（報告に書いた）

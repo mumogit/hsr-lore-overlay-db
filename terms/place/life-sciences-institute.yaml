@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Life Sciences Institute（HoYoWiki の書物『千星を灯したのは誰か-アポリ編』entry 10641 の日英）
+id: life-sciences-institute
+category: place
+name:
+  ja: 生命科学研究院
+aliases:
+  ja:
+    - 生研院
+stages:
+  - from: planarcadia-6
+    # 名前は planarcadia-6「神話の哲学と正義のゲーム」で出る（wikiwiki の開拓行路）。
+    # 何かを言う部分は、書物『千星を灯したのは誰か-アポリ編』から
+    text:
+      ja: |
+        千星シティにある研究所で、略して「生研院」。スターピースカンパニーの技術開発部の
+        長アポリが作ったもので、もとは天匯座-ξにあった。入口には、誰でも楽しめる
+        エコパークがある。
+  - from: planarcadia-7
+    # planarcadia-7「知識、沈黙、すれ違い」「利他的な遺伝子」（wikiwiki の開拓行路）
+    text:
+      ja: |
+        千星シティのすべての幻造種の出どころとされ、幻造種の生産ラインを持つ。幻造種の
+        素材に古獣の血肉を使い、古獣の源質でヒーロー「ライトハウス」を量産していた。
+related: [astropolis, yabuli, leviathan, lighthouse, imagenae, interastral-peace-corporation]

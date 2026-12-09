@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dr-primitive
+category: character
+name:
+  ja: 原始博士
+aliases:
+  ja:
+    - 御猿・忍邪   # 乱破の呼び方
+stages:
+  - from: interlude-penacony
+    text:
+      ja: |
+        天才クラブの会員で、番号は#64。本名はだれも知らない。源究の森の学者たちを
+        啓蒙し、「人類退化実験」を進めている。巡海レンジャーとは宿敵どうし。
+related: [genius-society, atavisearch-forest, galaxy-rangers, rappa, profnana-primon, nous, erudition]

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Vortex of Genesis（HoYoWiki 英語版の地名の項目 entry 3385、開拓日誌）
+# amphoreus-8 の場所の欄の「創世の禍心」は、誤記か名前が変わったのか分からないので、別名にしていない
+id: vortex-of-genesis
+category: place
+name:
+  ja: 創世の渦心
+stages:
+  - from: amphoreus-1
+    # 火種を返す場所であることは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた
+    text:
+      ja: |
+        オンパロスの場所の一つで、黄金裔が集まる。黄金裔が取り戻したタイタンの火種を
+        返す場所である。
+  - from: amphoreus-2
+    # ファイノンが火種の試練に臨む場所（amphoreus-2「紛争よ、消滅の道に広がる恐怖を薙ぎ払え」と開拓日誌）
+    text:
+      ja: |
+        黄金裔が、タイタンの火種の試練に臨む場所でもある。
+related: [okhema, coreflame, chrysos-heirs, era-nova]

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: penacony-grand-theater
+category: place
+name:
+  ja: ピノコニー大劇場
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        夢境の中心に浮かぶ大劇場で、調和セレモニーの会場。黄金の刻にある。
+related: [charmony-festival, golden-hour]

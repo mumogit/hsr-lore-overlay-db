@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Planarcadia（HoYoWiki の英語版の地名の項目 entry 4844 で確認）
+id: planarcadia
+category: place
+name:
+  ja: 二相楽園
+stages:
+  - from: planarcadia-1
+    # CEO のパールとカンパニーのことは、パールの紹介文（HoYoWiki）から。パールの立場なので最初の段階に置いた。
+    #   絵の世界と楽園暦は、wikiwiki の開拓行路の planarcadia-1（「幻造都市のトポロジー構造」「15分限りの名声」）。
+    #   「弁才天国」の名前も planarcadia-1（「機械コピー時代の芸術作品」）で出る。昔の呼び名であることは書物から
+    text:
+      ja: |
+        星神アッハの祝福を受けたとされる世界で、星穹列車のナビゲーター・姫子の故郷。
+        空には笑顔の月「幻月」が浮かび、その光の下で、人々の願いから生まれた生き物
+        「幻造種」が暮らしている。スターピースカンパニーが進出しており、パールが
+        二相楽園の CEO を務める。かつては絵の世界の中にあった。古くは「弁才天国」と
+        呼ばれた。独自の暦「楽園暦」を使う。
+  - from: planarcadia-4
+    # 燼土時代とグラフィエのことは、wikiwiki の開拓行路の planarcadia-4（「世界に別れを告げる最善策」）
+    text:
+      ja: |
+        「貪慾」と呼ばれる、星神にも並ぶ災厄が封じられている。燼土時代と呼ばれる昔の
+        戦争の時代の終わりに、絵師グラフィエが世界を丸ごと絵の中に描き写し、絶滅大君の
+        手から守った。
+related: [himeko, astral-express, duomension-city, phantasmoon, imagenae, pearl, graphia, antimatter-legion, ahatopia, world-in-canvas, aha, voracity, interastral-peace-corporation]

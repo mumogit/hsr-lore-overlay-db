@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: intellitron
+category: species
+name:
+  ja: オムニック
+stages:
+  - from: penacony-2
+    # 物語で名前が出るのは penacony-2「この世の楽園」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のピノコニーのアーカイブから
+    text:
+      ja: |
+        無機生命の地帯で生まれた、体が機械でできた種族。ピノコニーにも暮らしている。
+related: [penacony, mechatron]

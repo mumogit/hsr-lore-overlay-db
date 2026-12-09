@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: shackling-prison
+category: place
+name:
+  ja: 幽囚獄
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟「羅浮」の牢獄。歩離人の首領・呼雷が捕らえられていた。
+related: [xianzhou-luofu, hoolay, borisin]

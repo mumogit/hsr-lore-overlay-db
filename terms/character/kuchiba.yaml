@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Kuchiba（HoYoWiki のパールのキャラクターストーリーの英語版）
+id: kuchiba
+category: character
+name:
+  ja: 朽葉
+stages:
+  - from: planarcadia-2
+    # planarcadia-2「正しき罪人の懺悔」（wikiwiki の第五章）
+    text:
+      ja: |
+        「様」を付けて呼ばれる女性。出自は謎に包まれている。
+  - from: planarcadia-7
+    # planarcadia-7「利他的な遺伝子」（wikiwiki の開拓行路）
+    text:
+      ja: |
+        古獣の末裔である。
+related: [leviathan, pearl, ashveil]
+match:
+  mode: strict   # 2文字の固有の名前

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: jarilo-vi
+category: place
+name:
+  ja: ヤリーロ-VI
+aliases:
+  ja:
+    - ヤリーロ
+first_appears: herta-space-station
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        厳しい寒波に見舞われてから長い年月がたち、地表のほとんどが雪と氷に覆われた
+        惑星。人類が生き延びた最後の拠点とされる都市ベロブルグがあり、その地下には
+        裂界の脅威にさらされた下層部が広がる。外の世界との行き来は、長いあいだ
+        途絶えていた。
+related: [belobog, fragmentum, stellaron]

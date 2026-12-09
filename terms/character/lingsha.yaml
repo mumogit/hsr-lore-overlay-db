@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: lingsha
+category: character
+name:
+  ja: 霊砂
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の長「司鼎」に新しく就いた医士。薫香を使う。
+related: [alchemy-commission, vidyadhara-preceptors]
+match:
+  mode: strict   # 2文字の固有の名前

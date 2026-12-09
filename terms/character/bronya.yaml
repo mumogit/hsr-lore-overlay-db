@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: bronya
+category: character
+name:
+  ja: ブローニャ
+aliases:
+  ja:
+    - ブローニャ・ランド
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        大守護者カカリアの養女で、次の大守護者となる後継者。シルバーメインの指揮を
+        任されており、責任感が強く、母の言葉を信じて務めを果たそうとする。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        幼いころに下層部からカカリアに引き取られた。カカリアのあとを継いで、
+        ベロブルグの新たな大守護者となる。
+related: [cocolia, supreme-guardian, silvermane-guards, seele]

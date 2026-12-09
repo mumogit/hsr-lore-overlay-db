@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: silvermane-guards
+category: faction
+name:
+  ja: シルバーメイン
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの上層部を守る軍。大守護者に仕え、街の治安を保ち、裂界の怪物と
+        戦う役目を担う。大守護者の後継者であるブローニャも、その指揮に携わっている。
+        戍衛官のジェパードも、その一員である。
+related: [belobog, supreme-guardian, gepard, bronya]

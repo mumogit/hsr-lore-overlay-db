@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: jiaoqiu
+category: character
+name:
+  ja: 椒丘
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟「曜青」の狐族で、医士であり策士でもある。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    # 目が見えなくなっていることは後編の最後の節の英語版の台詞から
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の名家の出。目が見えなくなっている。
+related: [feixiao, xianzhou-yaoqing, foxian, alchemy-commission]
+match:
+  mode: strict   # 2文字の固有の名前

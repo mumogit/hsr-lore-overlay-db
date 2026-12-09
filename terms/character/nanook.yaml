@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nanook（HoYoWiki の英語版の星神の一覧で確認）
+id: nanook
+category: character
+name:
+  ja: ナヌーク
+aliases:
+  ja:
+    - text: 燼滅禍祖
+      from: luofu-3   # 仙舟での呼び名。仙舟の書物に出る（寿瘟禍祖の記述）。出る段階は確かめていないので、羅浮の章の最後の段階にした
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    #       反物質レギオンとのつながりは、序章の用語（反物質レギオン、「壊滅」）と同じく序章に置いた
+    text:
+      ja: |
+        「壊滅」の運命を司る星神。反物質レギオンは、ナヌークに従う軍勢とされる。
+  - from: luofu-3
+    # 段階: 仙舟での呼び名が出る段階を確かめていないので、羅浮の章の最後の段階に置いた
+    text:
+      ja: |
+        仙舟では「燼滅禍祖」と呼ばれる。
+related: [destruction, aeon, antimatter-legion]

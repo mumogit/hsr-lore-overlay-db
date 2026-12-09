@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ryusuke（HoYoWiki の書物『隆介作品鑑賞（上）』entry 5312 の英語版の題名〈Ryusuke's Work Appreciation〉で確認）
+id: ryusuke
+category: character
+name:
+  ja: 隆介
+stages:
+  - from: planarcadia-1
+    # 校長で姫子の父親であることは、wikiwiki の開拓行路の planarcadia-1（「ライバー女子の慎ましやかな魅力」）。
+    #   芸術家であることは、書物『隆介作品鑑賞』と節の名前「ある壮年芸術家の肖像」から。人物の立場なので最初の段階に置いた
+    text:
+      ja: |
+        二相楽園の壮年の芸術家で、グラフィエ学院の校長。姫子の父親である。
+  - from: planarcadia-4
+    # wikiwiki の開拓行路の planarcadia-4（「存在しない国」）
+    text:
+      ja: |
+        姫子が父として知る隆介は、絶滅大君の帰寂が成り代わった姿である。
+related: [himeko, graphia-academy, asat-pramad]
+match:
+  mode: strict   # 2文字の固有の名前

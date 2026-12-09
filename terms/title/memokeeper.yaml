@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: memokeeper
+category: title
+name:
+  ja: メモキーパー
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ガーデン・オブ・リコレクションに属する者の呼び名。星神浮黎の啓示を受けて
+        肉体を捨て、物質に縛られずに世界を旅して、貴重な記憶を集める。
+related: [garden-of-recollection, black-swan, mr-reca, fuli, remembrance]

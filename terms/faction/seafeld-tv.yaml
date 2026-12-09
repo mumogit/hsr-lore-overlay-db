@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Seafeld TV（HoYoWiki の書物『海原テレビ沿革』〈Seafeld TV Chronicles〉で確認）
+id: seafeld-tv
+category: faction
+name:
+  ja: 海原テレビ局
+aliases:
+  ja:
+    - 海原テレビ
+    - 海原テレビタワー
+    - 満願テレビ   # 今の局の呼び名。wikiwiki の開拓行路の planarcadia-2 から出る
+stages:
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「似姿と模倣、正義を求めて」）
+    text:
+      ja: |
+        二相楽園のテレビ局。「満願テレビ」とも呼ばれる。
+  - from: planarcadia-3
+    # wikiwiki の開拓行路の planarcadia-3（「ミレニアムの影の下で」）
+    text:
+      ja: |
+        海原市にあり、責任者は満願である。
+related: [fulwish, smiles-society, seafeld-city]

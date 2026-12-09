@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fulwish（HoYoWiki の書物「Medical Record: Fulwish」〈『満願のカルテ』entry 4940〉と「Smiles Society Observation」で確認）
+id: fulwish
+category: character
+name:
+  ja: 満願
+stages:
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「正しき罪人の懺悔」「似姿と模倣、正義を求めて」）
+    text:
+      ja: |
+        スマイル研究会を立ち上げた人物。グラフィエ学院での姫子の後輩で、15年前の
+        血塗られた遊儀の生き残りとされる。
+  - from: planarcadia-3
+    text:
+      ja: |
+        二相楽園で「人々に愛される娘」と呼ばれ、海原テレビ局の責任者も務める。
+related: [smiles-society, seafeld-tv, bloodstained-games]
+match:
+  mode: strict   # 2文字の固有の名前

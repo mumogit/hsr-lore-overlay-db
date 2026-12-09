@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dreammaster
+category: title
+name:
+  ja: 夢の主
+stages:
+  - from: penacony-2
+    # 物語で語が出るのは penacony-2「聖なる酒場の哀歌」「墓場を往く死の影」（ローカルの wikiwiki の写しで確かめた）。立場は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        ピノコニーのファミリーを率いる立場の人物。朝露の館に「夢の主ホール」がある。
+  - from: penacony-finale
+    # penacony-finale「2つに分かれた夢」の文（「夢の主」ゴフェル）で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        夢の主は、ゴフェルである。
+related: [the-family, five-lineages, dewlight-pavilion, gopher-wood]

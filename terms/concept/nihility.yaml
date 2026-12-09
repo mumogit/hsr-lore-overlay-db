@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Nihility（HoYoWiki の英語版の運命の一覧で確認）
+id: nihility
+category: concept
+name:
+  ja: 「虚無」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、あらゆるものの行き着く先は無であり、存在することに意味はないと
+        見る道。この運命を司る星神はIXで、ほかの星神と交わらない謎の存在とされる。
+related: [path, aeon, ix, self-annihilator]

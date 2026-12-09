@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: gallagher
+category: character
+name:
+  ja: ギャラガー
+stages:
+  - from: penacony-2
+    # 正体は penacony-2「墓場を往く死の影」で明かされる（ローカルの wikiwiki の写しで確かめた）
+    text:
+      ja: |
+        ハウンド家の保安官で、バー・ナイトメアでカクテルを作るバーテンダー。身なりに
+        無頓着で怠惰に見えるが、客には礼儀正しく、警戒心が強い。複雑な過去が
+        ありそうだが、自分からは語らない。実は「神秘」の手先で、ファミリーの52人の
+        特徴を寄せ集めて作られた、架空の人物である。
+related: [bloodhound-family]

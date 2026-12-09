@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Styxia（HoYoWiki 英語版の地名の項目 entry 3385）
+id: styxia
+category: place
+name:
+  ja: スティコシア
+aliases:
+  ja:
+    - 「竜骸の古城」
+    - text: 「歌響く大海」
+      from: amphoreus-6   # amphoreus-6 の場所の欄の二つ名
+stages:
+  - from: amphoreus-3
+    text:
+      ja: |
+        ステュクスに囲まれた都市国家で、死者の魂の国とされる。「竜骸の古城」とも
+        呼ばれる。海辺にあり、酔いと夢の都でもある。
+  - from: amphoreus-6
+    text:
+      ja: |
+        「歌響く大海」とも呼ばれる。
+related: [river-of-souls, hysilens, castorice]

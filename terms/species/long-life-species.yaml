@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: long-life-species
+category: species
+name:
+  ja: 長命種
+aliases:
+  ja:
+    - 短命種   # 対になる語。英語名は確かめていないので、別の用語にしていない
+stages:
+  - from: luofu-2
+    text:
+      ja: |
+        仙舟人・狐族・持明族のように、長い寿命を持つ種族を長命種と呼ぶ。これに対し、
+        寿命が100年ほどの種族は短命種と呼ばれ、仙舟に暮らす殊俗の民の多くがそれに
+        あたる。長命種は魔陰に侵されやすい。
+related: [xianzhou-natives, foxian, vidyadhara, outworlders, mara]

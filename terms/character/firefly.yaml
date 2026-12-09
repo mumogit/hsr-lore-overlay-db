@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: firefly
+category: character
+name:
+  ja: ホタル
+aliases:
+  ja:
+    - text: サム
+      from: penacony-2   # 星核ハンターのサム。名前そのものがネタバレ。penacony-2「墓場を往く死の影」でホタルだと明かされる（ローカルの wikiwiki の写しで確かめた）
+stages:
+  - from: penacony-1
+    # 「芸者」と「ロストエントロピー症候群」は penacony-1 の開拓クエストの文で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        アイリス家の新人の芸者を名乗る少女。「ロストエントロピー症候群」という病を
+        患い、夢の中でしか医療カプセルの外に出られない。
+  - from: penacony-2
+    text:
+      ja: |
+        実は、星核ハンターの一員「サム」で、装甲をまとって戦うグラモスの鉄騎である。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブとキャラクターストーリー）
+    text:
+      ja: |
+        スウォームに打ち勝つための兵器として生まれたため、成長の速さが人と違い、
+        寿命がとても短い。「生」を求めて星核ハンターに加わり、運命に抗う方法を
+        探している。任務に忠実で粘り強い。培養カプセルで生まれ、識別番号は
+        AR-26710。
+  - from: penacony-finale
+    # penacony-finale「2つに分かれた夢」で、鉄騎が「繁殖」の運命の行人だと明かされる（ローカルの wikiwiki の写しで確かめた）
+    text:
+      ja: |
+        「繁殖」の運命の行人である。
+related: [stellaron-hunters, iris-family, the-swarm, glamoth, iron-cavalry]
+match:
+  mode: strict   # 別名「サム」が2文字

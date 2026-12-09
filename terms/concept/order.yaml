@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Order（HoYoWiki の英語版の運命の一覧で確認）
+id: order
+category: concept
+name:
+  ja: 「秩序」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    #       （目的は、HoYoWiki の英語版の星神エナの項目から。日本語版の運命と星神の項目には書かれていない）
+    text:
+      ja: |
+        運命の一つで、世界に法を敷き、あらゆるものにふさわしい居場所を与えることを
+        旨とする道。この運命を司る星神はエナ。
+  - from: penacony-3
+    # 段階: 「秩序」と「調和」の関係は、今の段階 penacony-3 のまま（メンテナの判断）。
+    #       penacony-3「上昇するすべては一点に集まる」でエナの名前が出るが、
+    #       この関係が語られる節は確かめていない
+    text:
+      ja: |
+        エナはすでに亡く、似た道である「調和」の星神シペにのみ込まれ、一つになった
+        とされる。
+related: [path, aeon, harmony, ena]

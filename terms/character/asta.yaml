@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: asta
+category: character
+name:
+  ja: アスター
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の所長を務める研究員の少女。持ち主のヘルタに代わって
+        ステーションを運営し、研究員たちをまとめている。明るく好奇心旺盛で、
+        面倒見がよい。
+related: [herta-space-station, herta, arlan]

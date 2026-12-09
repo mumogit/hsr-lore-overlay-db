@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: palace-of-astrum
+category: place
+name:
+  ja: 司辰宮
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の星槎海中枢にある宮。天舶司の長がここにいる。
+related: [central-starskiff-haven, sky-faring-commission, yukong]

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Propagation（HoYoWiki の英語版の運命の一覧で確認）
+id: propagation
+category: concept
+name:
+  ja: 「繁殖」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、自らを増やし、果てしなく広がっていくことだけを求める道。この
+        運命を司る星神はタイズルス。
+  - from: interlude-luofu-3
+    # 段階: 後編の「玉殿の黄鐘、天外からの帰鴻」で、羅刹の策に「繁殖」の星神の亡骸が出る（英語版の台詞。
+    #       調査メモの羅刹の項）。これより前の段階で語られるかは確かめていない
+    text:
+      ja: |
+        タイズルスは、すでに亡い。
+related: [path, aeon, tayzzyronth, the-swarm, luocha]

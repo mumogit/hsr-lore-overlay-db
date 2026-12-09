@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sparxie（HoYoWiki の英語版のキャラクターの項目 entry 4737 で確認）
+id: sparxie
+category: character
+name:
+  ja: 火花
+stages:
+  - from: planarcadia-1
+    # 仮面の愚者の一員であることは、HoYoWiki の英語版の所属（Masked Fools）から。人物の所属なので最初の段階に置いた。
+    #   もとはアバターだったことは、wikiwiki の開拓行路の planarcadia-1（「幻造アートの基本原理」で花火が語る）。
+    # 要確認: 英語版のキャラクターストーリーだけが出典（体が、注目から集まった願力でできていること。人物が何かを言う部分なので最初の段階に置いた）
+    text:
+      ja: |
+        二相楽園で人気の配信者。仮面の愚者の一員で、同じ愚者の花火とうり二つの姿を
+        している。もとは花火がネット配信で使っていたアバターで、幻月が満ちたときに
+        命が宿った。体は、人々の注目から集まった願力でできている。
+  - from: planarcadia-3
+    text:
+      ja: |
+        配信での名は「火花大爆笑」で、ファンは「ヒバナー」と呼ばれる。
+related: [worlds-end-tavern, planarcadia, sparkle, masked-fools]
+match:
+  mode: strict   # 2文字の固有の名前（一般語の「火花」とも重なる。報告に書いた）

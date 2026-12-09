@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: himeko
+category: character
+name:
+  ja: 姫子
+aliases:
+  ja:
+    - text: 姫子・旅立ち
+      from: planarcadia-5   # 別の姿。Ver.4.4
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星穹列車のナビゲーター。落ち着いた大人の女性で、科学者でもあり、
+        乗組員たちから厚く信頼されている。
+  - from: planarcadia-1
+    # 父のことは、開拓行路の planarcadia-1「ライバー女子の慎ましやかな魅力」（調査の案）
+    text:
+      ja: |
+        故郷は二相楽園で、父はグラフィエ学院の校長の隆介である。
+related: [astral-express, welt, trailblazer, planarcadia, ryusuke]
+match:
+  mode: strict   # 2文字の固有の名前

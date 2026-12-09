@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fuli（HoYoWiki の英語版の星神の一覧で確認）
+id: fuli
+category: character
+name:
+  ja: 浮黎
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「記憶」の運命を司る星神。
+related: [remembrance, aeon, garden-of-recollection]
+match:
+  mode: strict   # 2文字の名前（報告に書いた）

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: "World's End" Tavern（HoYoWiki の英語版の蓄音機の項目 entry 4863 で確認）
+id: worlds-end-tavern
+category: place
+name:
+  ja: パブ「ワールドエンド」
+aliases:
+  ja:
+    - ワールドエンド
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        鳩川区にあるパブで、仮面の愚者がアジトにしている。愚者の招待がなければ入る
+        ことができない。
+related: [dovebrook-district, sparxie, masked-fools]

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: the-family
+category: faction
+name:
+  ja: ファミリー
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        「調和」の運命を歩む派閥で、星神シペのもとに集う。世界や文明、身分の違う人々を
+        家族として迎え入れ、温かく調和のとれた一つの家族になることを目指す。歌で別の
+        世界に呼びかけ、「調和」に誘う。ピノコニーを治めている。
+  - from: penacony-4
+    # 五大クランの名前が物語で出る penacony-4「征服されざる者」に合わせた（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        ピノコニーでは、夢の主の統率のもとで、五大クランが分担して治めている。
+related: [penacony, five-lineages, dreammaster, charmony-festival, robin, sunday, xipe, harmony]

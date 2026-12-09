@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dewlight-pavilion
+category: place
+name:
+  ja: 朝露の館
+stages:
+  - from: penacony-2
+    text:
+      ja: |
+        夢境の「朝露の刻」にある館。ファミリーの各家の当主たちが話し合う場所で、
+        ふつうの客は入れない。中には夢の主ホールや箱庭都市がある。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブ）
+    text:
+      ja: |
+        サンデーの持ち物。朝露の刻は十二の刻の一つで、オーク家の事務所もある。
+related: [sunday, oak-family, five-lineages, dreammaster, twelve-moments]

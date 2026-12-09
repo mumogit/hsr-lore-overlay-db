@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: halovian
+category: species
+name:
+  ja: 天環族
+stages:
+  - from: penacony-3
+    # 物語で語が出るのは penacony-3「民たちの敵」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        人の心を動かす声と容姿をもつ種族で、頭上のヘイローと羽が特徴。ヘイローで
+        心の声を伝える。ピノコニーの天環族はみなファミリーに属し、多くはオーク家か
+        アイリス家で重要な地位にある。
+related: [robin, sunday, the-family, penacony]

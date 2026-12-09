@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pearl（HoYoWiki の英語版のキャラクターの項目 entry 10192 で確認）
+id: pearl
+category: character
+name:
+  ja: パール
+stages:
+  - from: planarcadia-1
+    # 役職と人柄は、キャラクターの紹介文（HoYoWiki）から。人物の立場なので最初の段階に置いた。
+    # 要確認: 英語版のキャラクターストーリーだけが出典（機械の知性体〈Intellitron〉であること。人物が何かを言う部分なので最初の段階に置いた）
+    text:
+      ja: |
+        スターピースカンパニー戦略投資部の、美術品投資の専門家。二相楽園の CEO を
+        務める。芸術の解析をきっかけに生まれた、機械の知性体の少女で、美の極みを
+        追い求めるが、その根には「存護」がある。
+  - from: planarcadia-2
+    # 十の石心であることは、wikiwiki の開拓行路の planarcadia-2（「スペクタルの社会とその敵」）
+    text:
+      ja: |
+        十の石心の一人で、珠星グループを率いている。
+related: [planarcadia, pearluxe-corp, preservation, interastral-peace-corporation, ten-stonehearts]

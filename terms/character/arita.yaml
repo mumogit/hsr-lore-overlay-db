@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Arita（HoYoWiki の書物『千星を灯したのは誰か-在田編』〈Who Lit Astropolis: Arita〉entry 10345 の日英）
+id: arita
+category: character
+name:
+  ja: 在田
+stages:
+  - from: planarcadia-6
+    # planarcadia-6「他者の痛みへのまなざし」「神話の哲学と正義のゲーム」（wikiwiki の開拓行路）
+    # 要確認: 伝統事業部での役職（開拓行路の言い換えは「部門の責任者」）
+    text:
+      ja: |
+        スターピースカンパニーの伝統事業部の責任者で、千星シティの空音の院にいる。
+        ケネスを養子にしている。
+related: [interastral-peace-corporation, astropolis]
+match:
+  mode: strict   # 2文字の固有の名前

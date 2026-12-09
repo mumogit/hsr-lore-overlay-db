@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lygus（HoYoWiki 英語版の検索・書物 "Pollux's Underworld Postcard"）
+id: lygus
+category: character
+name:
+  ja: ライコス
+aliases:
+  ja:
+    - 神礼の観衆   # 敵の項目の名前は「神礼の観衆・ライコス」
+stages:
+  - from: amphoreus-3
+    # 議会の主席であることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3 で確かめた
+    text:
+      ja: |
+        オクヘイマの議会の主席で、「神礼の観衆」と呼ばれる。
+  - from: amphoreus-8
+    # 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-8 で確かめた
+    text:
+      ja: |
+        最初の天才の「偏執」とされる存在。その機械の中枢には、「壊滅」というただ一つの
+        目標しか許されていない。
+related: [council-of-elders]

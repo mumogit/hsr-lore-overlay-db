@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Seafeld City（HoYoWiki の書物「So close, so beautiful. Spend your weekend in Seafeld City.」〈『近くて美しい、海原へ行こう』〉で確認）
+id: seafeld-city
+category: place
+name:
+  ja: 海原市
+stages:
+  - from: planarcadia-3
+    # 二次元シティとは別の街（wikiwiki の開拓行路の planarcadia-3 で、二次元シティから列車や転送で海原市へ移る）
+    text:
+      ja: |
+        二相楽園の街の一つで、二次元シティとは別の街。
+  - from: planarcadia-4
+    text:
+      ja: |
+        港があり、渡画泉隠へ渡る船が出る。
+related: [seafeld-tv, inkford-hermitage, planarcadia, duomension-city]

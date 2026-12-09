@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Finality（HoYoWiki の英語版の項目で確認。英語版の運命の一覧にはない）
+id: finality
+category: concept
+name:
+  ja: 「終焉」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい
+    # 目的は、pixiv大百科の紹介文から（文章は写さず、事実を自分の言葉で書いた）。
+    #       星神の説明（時間をさかのぼる）は HoYoWiki の星神テルミヌスの項目から。
+    #       紹介文のエレジーの言葉と、力を行う者の呼び名は、後の章のネタバレにつながるので書かない（メンテナの判断）
+    text:
+      ja: |
+        運命の一つで、星神テルミヌスが拓いたとされる道。万物には必ず終わりが訪れ、
+        星神さえもその例外ではないと考える。運命の中でも、その目的には謎が多い。
+        テルミヌスは、時間をさかのぼって生きる存在とされる。
+related: [path, aeon, terminus]

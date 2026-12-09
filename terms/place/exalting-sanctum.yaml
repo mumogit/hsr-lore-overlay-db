@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: exalting-sanctum
+category: place
+name:
+  ja: 長楽天
+stages:
+  - from: luofu-1
+    # 神策府は長楽天の北に位置するといわれている（ゲームで確認）
+    text:
+      ja: |
+        仙舟「羅浮」の区域の一つ。将軍の府である神策府は、長楽天の北に位置するといわれる。
+related: [xianzhou-luofu, seat-of-divine-foresight]

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Harmony（HoYoWiki の英語版の運命の一覧で確認）
+# 星神の表記: HoYoWiki の日本語版は「シぺ」（「ぺ」がひらがな）の所と「シペ」の所がある。誤記とみて「シペ」にした
+id: harmony
+category: concept
+name:
+  ja: 「調和」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、異なるものどうしが一つに溶け合い、ともに調和することに喜びを
+        見いだす道。この運命を司る星神はシペで、多くの世界から生まれ、千の顔を持つ
+        とされる。
+related: [path, aeon, order, xipe, the-family]

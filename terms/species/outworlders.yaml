@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: outworlders
+category: species
+name:
+  ja: 殊俗の民
+stages:
+  - from: luofu-1
+    # 名前は luofu-1 で出る（ゲームで確認）
+    text:
+      ja: |
+        仙舟の外の世界から来て、仙舟の許しを得て暮らす人々。学問や商売、薬を求めるなど、
+        目的はさまざまで、その多くは寿命が100年ほどの種族である。
+related: [long-life-species, luocha, guinaifen]

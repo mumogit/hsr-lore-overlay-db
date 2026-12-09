@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: blade
+category: character
+name:
+  ja: 刃
+real_name:
+  ja:
+    text: 応星
+    from: luofu-3   # 名前そのものがネタバレ。羅浮の最後の段階から明かす
+aliases:
+  ja:
+    - text: 千冶・刃
+      from: planarcadia-4   # 別の姿。Ver.4.3
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        星核ハンターの一員。強い自己治癒の力を持ち、古びた剣を使う。丹恒とは因縁がある。
+  - from: luofu-3
+    text:
+      ja: |
+        本名は応星。雲上の五騎士の一人で、五騎士の中でただ一人の短命種だった。仙舟
+        「朱明」で技を学んだのち、魔陰の身に堕ちて「刃」となった。
+related: [stellaron-hunters, dan-heng, kafka, high-cloud-quintet, mara]
+match:
+  mode: strict   # 1文字の名前。画面の「刃」に広く一致するおそれがある（報告に書いた）

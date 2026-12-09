@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: sky-faring-commission
+category: faction
+name:
+  ja: 天舶司
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の役所の一つで、星槎の航行と外交を受け持つ。長は御空。
+        接渡使の停雲も天舶司に属する。
+related: [yukong, tingyun, palace-of-astrum, starskiff, liusi]

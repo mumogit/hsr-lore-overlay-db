@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Bloodstained Games（HoYoWiki のパールのキャラクターストーリーの英語版で確認）
+id: bloodstained-games
+category: event
+name:
+  ja: 血塗られた遊儀
+stages:
+  - from: planarcadia-1
+    # wikiwiki の開拓行路の planarcadia-1（「ライバー女子の慎ましやかな魅力」）
+    text:
+      ja: |
+        15年前の幻月遊儀で起きた惨劇。請謁者の一人「死告魔」が、多くの学生や市民の命を
+        奪った。
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「似姿と模倣、正義を求めて」）
+    text:
+      ja: |
+        満願は、その生き残りとされる。
+related: [phantasmoon-games, fulwish, herald-of-death]

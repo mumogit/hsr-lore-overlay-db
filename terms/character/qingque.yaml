@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: qingque
+category: character
+name:
+  ja: 青雀
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の太卜司の卜者で、書庫の管理を任されている。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        仕事を怠けがちで、降格されたことがある。
+related: [divination-commission, fu-xuan]
+match:
+  mode: strict   # 2文字の固有の名前

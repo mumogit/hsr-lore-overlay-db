@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: iron-cavalry
+category: faction
+name:
+  ja: グラモスの鉄騎
+aliases:
+  ja:
+    - 鉄騎   # 終焉の節の名前（「いるはずのない鉄騎」など）に出る
+stages:
+  - from: penacony-1
+    # 名前は penacony-1「真夜中に目が覚めたら」で出る（ヴェルトの話。ローカルの wikiwiki の写しで確かめた）
+    text:
+      ja: |
+        グラモス共和国の、遺伝子を改造された兵士たち。星核ハンターのサムも、
+        グラモスの鉄騎である。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のホタルのストーリー。英語版の Iron Cavalry）
+    text:
+      ja: |
+        共和国でいちばん強い兵器を扱うために、遺伝子を操作して生み出された子どもたちで、
+        スウォームと戦った。生まれつきの欠陥によって急速に老い、命が短い。
+  - from: penacony-finale
+    # penacony-finale「2つに分かれた夢」で明かされる（ローカルの wikiwiki の写しで確かめた）
+    text:
+      ja: |
+        鉄騎は「繁殖」の運命の行人で、その力の源は「繁殖」である。
+related: [glamoth, firefly, the-swarm]
+match:
+  mode: strict   # 別名「鉄騎」が2文字

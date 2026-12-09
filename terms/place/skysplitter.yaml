@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: skysplitter
+category: place
+name:
+  ja: 競鋒艦
+stages:
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        仙舟「羅浮」の洞天の上に浮かぶ艦。かつて第三次の豊穣戦争を戦った戦闘艦で、
+        演武典礼の会場になっている。
+related: [luminary-wardance, delves, xianzhou-luofu]

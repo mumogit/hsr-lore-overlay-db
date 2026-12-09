@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Erudition（HoYoWiki の英語版の運命の一覧で確認）
+id: erudition
+category: concept
+name:
+  ja: 「知恵」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、知識を積み重ね、宇宙のあらゆる問いの答えを求める道。この運命を
+        司る星神はヌースで、万物の答えを得るために作られた計算機が星神になったもの
+        とされる。
+related: [path, aeon, nous, atavisearch-forest]

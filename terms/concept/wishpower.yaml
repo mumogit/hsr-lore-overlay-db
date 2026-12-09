@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wishpower（HoYoWiki の書物『基礎願力学序説』〈Preface on the Basic Studies of Wishpower〉で確認）
+id: wishpower
+category: concept
+name:
+  ja: 願力
+stages:
+  - from: planarcadia-1
+    # 名前は wikiwiki の開拓行路の planarcadia-1（「幻造都市のトポロジー構造」）から出る。
+    #   願力の性質は書物『基礎願力学序説』から。用語が何かを言う部分なので最初の段階に置いた
+    text:
+      ja: |
+        知恵ある生き物の思考や心に宿る、運命を動かす源の力。宇宙ではふつう形を持たないが、
+        二相楽園では幻月の光の下でだけ形を持ち、幻造種の体となる。電気や通信、列車を
+        動かす力にも使われている。
+  - from: planarcadia-5
+    text:
+      ja: |
+        妖月が放つ「負の願力」は、幻造種を狂わせる。
+related: [imagenae, imagenesis, phantasmoon, yogetsu, supplicant]
+match:
+  mode: strict   # 2文字の固有の言葉

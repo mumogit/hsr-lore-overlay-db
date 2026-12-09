@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yabuli（HoYoWiki の書物『千星を灯したのは誰か-アポリ編』〈Who Lit Astropolis: Yabuli〉entry 10641 の日英）
+id: yabuli
+category: character
+name:
+  ja: アポリ
+stages:
+  - from: planarcadia-6
+    # 名前は planarcadia-6「アートの陰謀、イメージの肉」で出る（wikiwiki の開拓行路）。
+    # 立場は、上の書物と Ver.4.6 の告知（英語）から
+    text:
+      ja: |
+        スターピースカンパニーの技術開発部の長で、生命科学研究院を作った生物学者。もとは
+        博識学会にいた。千星シティでは、科学で街を照らした人物として称えられている。
+  - from: planarcadia-7
+    # planarcadia-7「利他的な遺伝子」（wikiwiki の開拓行路）。物語が始まる前のことなので、経緯ではなく正体として書いた
+    text:
+      ja: |
+        ウェンワークの惨劇と、15年前の血塗られた遊儀の黒幕である。原始博士と取引して
+        遺骸を研究し、完全進化学派と組んで、二相楽園の幻造種に「豊穣」の血肉を使った。
+related: [interastral-peace-corporation, life-sciences-institute, astropolis, school-of-evolutionary-perfection, herald-of-death, bloodstained-games, dr-primitive, intelligentsia-guild, leviathan]

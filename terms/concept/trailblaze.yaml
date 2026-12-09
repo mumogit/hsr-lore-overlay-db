@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: trailblaze
+category: concept
+name:
+  ja: 「開拓」
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        運命の一つで、まだ見ぬ世界へ道を切り開いていく道。未知の世界を探り、理解し、
+        新しいつながりを築いていくことを大事にする。「開拓」の運命を司る星神は
+        アキヴィリ。星穹列車の乗組員はこの運命を歩み、星々を巡って新たな世界を訪ねる。
+related: [astral-express, path, aeon, akivili]

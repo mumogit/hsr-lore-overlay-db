@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Amphoreus（HoYoWiki 英語版の地名の項目 entry 3385）
+# 名前が初めて出るのは第三章の penacony-5「目覚めたすべての人たち」。
+# 第三章の調査で「第四章の用語」としたので、第四章の用語として書いた
+id: amphoreus
+category: place
+name:
+  ja: オンパロス
+stages:
+  - from: penacony-5
+    text:
+      ja: |
+        「永遠の地」と呼ばれる世界。星穹列車のデータバンクに記録がなく、ガーデン・
+        オブ・リコレクションの鏡の光によってだけ存在が分かる。3つの運命の影響を
+        受けており、その一つは「知恵」だとされる。
+  - from: amphoreus-1
+    # 12のタイタンが世界を創ったことは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた
+    text:
+      ja: |
+        宇宙の奥深くに隠れ、外の世界から切り離された世界。12のタイタンが創ったと
+        される。人々はオクヘイマなどの都市国家に分かれて暮らしている。オクヘイマの
+        ほかの地は、永い夜に包まれている。
+  - from: amphoreus-5
+    # 演算・鉄墓のことは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5「英雄よ、哀しみの彫像を砕け」で確かめた
+    text:
+      ja: |
+        オンパロスの歴史は、何度もくり返されてきた。くり返しの回数は2千万回を超える。
+        もとは「知恵」の実験場で、「知恵」に見捨てられた演算によって形作られた世界で
+        ある。今は、絶滅大君の鉄墓を生み出す培養基として、くり返しを続けている。
+  - from: amphoreus-7
+    text:
+      ja: |
+        くり返しは3千万回におよぶ。
+related: [titan, okhema, chrysos-heirs, black-tide, eternal-recurrence, irontomb, astral-express, erudition, garden-of-recollection]

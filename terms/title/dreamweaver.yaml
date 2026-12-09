@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dreamweaver
+category: title
+name:
+  ja: ドリームメーカー
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        夢境を作る人々。夢境の外れにあるドリームボーダーで、夢境を広げている。
+  - from: interlude-penacony
+    text:
+      ja: |
+        ピノコニー折り紙大学は、もとはドリームメーカーの養成所として作られた。
+related: [dreams-edge, nightingale-family, paperfold-university, dreamscape]

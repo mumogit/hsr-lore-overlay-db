@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: bloodhound-family
+category: faction
+name:
+  ja: ハウンド家
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ピノコニーを治めるファミリーの家の一つで、警備を受け持つ。ピノコニーの警備員と
+        兵士はみなこの家の者で、ホテル・レバリーの警備もする。
+related: [five-lineages, the-family, gallagher, the-reverie]

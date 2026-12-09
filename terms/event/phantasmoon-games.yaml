@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Phantasmoon Games（HoYoWiki のパール・姫子・旅立ちのキャラクターストーリーの英語版で確認）
+id: phantasmoon-games
+category: event
+name:
+  ja: 幻月遊儀
+stages:
+  - from: planarcadia-1
+    # wikiwiki の開拓行路の planarcadia-1（「幻月は慈悲深き女王」「幻造都市のトポロジー構造」）
+    text:
+      ja: |
+        二相楽園で幻月が満ちるたびに開かれる、星神アッハから授けられた儀式。仮面を
+        かぶった8人の「請謁者」が、星神に謁見する資格を競う。勝者はアッハに謁見し、
+        1分間だけその権能を分け与えられるという。
+  - from: planarcadia-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた。
+    #   wikiwiki の開拓行路（planarcadia-1〜5）には書かれていない
+    text:
+      ja: |
+        幻月遊儀で最初に勝ったのは、絵師グラフィエとされる。
+related: [supplicant, phantasmoon, bloodstained-games, graphia, aha]

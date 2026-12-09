@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: River of Souls（HoYoWiki 英語版の書物 "Rising and Falling of River of Souls" ほか。
+#   キャストリスの英語版の「ステュクスの娘」も "daughter of the River of Souls"）
+id: river-of-souls
+category: place
+name:
+  ja: ステュクス
+stages:
+  - from: amphoreus-3
+    text:
+      ja: |
+        死者の国、冥界へ続く川。死んだ者の魂は、タイタン・タナトスによって舟で
+        向こう岸へ渡される。スティコシアを囲んで流れている。
+related: [thanatos, styxia, castorice]

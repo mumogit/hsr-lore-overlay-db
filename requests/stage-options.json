@@ -1,0 +1,286 @@
+{
+  "note": "stages.yaml から tools/RequestTool が作る。手で直さない。フォームの「段階」の欄の選択肢。Actions は答えの文字を label と突き合わせて id にする（label の作り方は docs/design.md の10章）",
+  "unknown": "分からない",
+  "stages": [
+    {
+      "id": "herta-space-station",
+      "label": "宇宙ステーション「ヘルタ」 序章「今日は昨日の明日」",
+      "chapter": "序章",
+      "arc": "宇宙ステーション「ヘルタ」",
+      "title": "今日は昨日の明日",
+      "version": "1.0"
+    },
+    {
+      "id": "jarilo-vi-1",
+      "label": "ヤリーロ-VI 第1節「物寂しい冬の空に」",
+      "chapter": "第一章",
+      "arc": "ヤリーロ-VI",
+      "title": "物寂しい冬の空に",
+      "version": "1.0"
+    },
+    {
+      "id": "jarilo-vi-2",
+      "label": "ヤリーロ-VI 第2節「輝かしい朝日の下で」",
+      "chapter": "第一章",
+      "arc": "ヤリーロ-VI",
+      "title": "輝かしい朝日の下で",
+      "version": "1.0"
+    },
+    {
+      "id": "luofu-1",
+      "label": "仙舟「羅浮」 第1節「槎に乗り風を御し、仙窟を巡る」",
+      "chapter": "第二章",
+      "arc": "仙舟「羅浮」",
+      "title": "槎に乗り風を御し、仙窟を巡る",
+      "version": "1.0"
+    },
+    {
+      "id": "luofu-2",
+      "label": "仙舟「羅浮」 第2節「重楼を遮りし百丈の雲樹」",
+      "chapter": "第二章",
+      "arc": "仙舟「羅浮」",
+      "title": "重楼を遮りし百丈の雲樹",
+      "version": "1.2"
+    },
+    {
+      "id": "luofu-3",
+      "label": "仙舟「羅浮」 第3節「劫波渡り尽くし、戦雲収まる」",
+      "chapter": "第二章",
+      "arc": "仙舟「羅浮」",
+      "title": "劫波渡り尽くし、戦雲収まる",
+      "version": "1.3"
+    },
+    {
+      "id": "interlude-jarilo-vi",
+      "label": "ヤリーロ-VI 幕間1「冬の夢から目覚めて」",
+      "chapter": "幕間",
+      "arc": "ヤリーロ-VI",
+      "title": "冬の夢から目覚めて",
+      "version": "1.4"
+    },
+    {
+      "id": "interlude-luofu-1",
+      "label": "仙舟「羅浮」 幕間1「狐斎志異」",
+      "chapter": "幕間",
+      "arc": "仙舟「羅浮」",
+      "title": "狐斎志異",
+      "version": "1.5"
+    },
+    {
+      "id": "interlude-herta",
+      "label": "宇宙ステーション「ヘルタ」 幕間1「只人と神の栄冠」",
+      "chapter": "幕間",
+      "arc": "宇宙ステーション「ヘルタ」",
+      "title": "只人と神の栄冠",
+      "version": "1.6"
+    },
+    {
+      "id": "penacony-1",
+      "label": "ピノコニー 第1節「喧騒と騒動」",
+      "chapter": "第三章",
+      "arc": "ピノコニー",
+      "title": "喧騒と騒動",
+      "version": "2.0"
+    },
+    {
+      "id": "penacony-2",
+      "label": "ピノコニー 第2節「鳩たちの中の猫」",
+      "chapter": "第三章",
+      "arc": "ピノコニー",
+      "title": "鳩たちの中の猫",
+      "version": "2.1"
+    },
+    {
+      "id": "penacony-3",
+      "label": "ピノコニー 第3節「私たちの時代で」",
+      "chapter": "第三章",
+      "arc": "ピノコニー",
+      "title": "私たちの時代で",
+      "version": "2.2"
+    },
+    {
+      "id": "penacony-4",
+      "label": "ピノコニー 第4節「さよなら、ピノコニー」",
+      "chapter": "第三章",
+      "arc": "ピノコニー",
+      "title": "さよなら、ピノコニー",
+      "version": "2.3"
+    },
+    {
+      "id": "interlude-luofu-2",
+      "label": "仙舟「羅浮」 幕間2「風起雲湧、相見える鋒鋩・前編」",
+      "chapter": "幕間",
+      "arc": "仙舟「羅浮」",
+      "title": "風起雲湧、相見える鋒鋩・前編",
+      "version": "2.4"
+    },
+    {
+      "id": "interlude-luofu-3",
+      "label": "仙舟「羅浮」 幕間3「風起雲湧、相見える鋒鋩・後編」",
+      "chapter": "幕間",
+      "arc": "仙舟「羅浮」",
+      "title": "風起雲湧、相見える鋒鋩・後編",
+      "version": "2.5"
+    },
+    {
+      "id": "interlude-penacony",
+      "label": "ピノコニー 幕間1「バナ悪非道・忍義なき戦い」",
+      "chapter": "幕間",
+      "arc": "ピノコニー",
+      "title": "バナ悪非道・忍義なき戦い",
+      "version": "2.6"
+    },
+    {
+      "id": "penacony-5",
+      "label": "ピノコニー 第5節「八日目の旅立ち」",
+      "chapter": "第三章",
+      "arc": "ピノコニー",
+      "title": "八日目の旅立ち",
+      "version": "2.7"
+    },
+    {
+      "id": "amphoreus-1",
+      "label": "オンパロス 第1節「移ろう火追いの英雄記」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "移ろう火追いの英雄記",
+      "version": "3.0"
+    },
+    {
+      "id": "amphoreus-2",
+      "label": "オンパロス 第2節「始まりの門と終わりの玉座」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "始まりの門と終わりの玉座",
+      "version": "3.1"
+    },
+    {
+      "id": "amphoreus-3",
+      "label": "オンパロス 第3節「安眠の地の花海を歩いて」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "安眠の地の花海を歩いて",
+      "version": "3.2"
+    },
+    {
+      "id": "amphoreus-4",
+      "label": "オンパロス 第4節「夜明け前に迎える崩落」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "夜明け前に迎える崩落",
+      "version": "3.3"
+    },
+    {
+      "id": "amphoreus-5",
+      "label": "オンパロス 第5節「破滅へ向かう太陽」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "破滅へ向かう太陽",
+      "version": "3.4"
+    },
+    {
+      "id": "amphoreus-6",
+      "label": "オンパロス 第6節「英雄は死ぬまでに」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "英雄は死ぬまでに",
+      "version": "3.5"
+    },
+    {
+      "id": "amphoreus-7",
+      "label": "オンパロス 第7節「長き夜に再び大地へ」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "長き夜に再び大地へ",
+      "version": "3.6"
+    },
+    {
+      "id": "amphoreus-8",
+      "label": "オンパロス 第8節「明日は昨日に」",
+      "chapter": "第四章",
+      "arc": "オンパロス",
+      "title": "明日は昨日に",
+      "version": "3.7"
+    },
+    {
+      "id": "penacony-finale",
+      "label": "ピノコニー 終焉クエスト「記憶は夢のプロローグ」",
+      "chapter": "終焉クエスト",
+      "arc": "ピノコニー",
+      "title": "記憶は夢のプロローグ",
+      "version": "3.8"
+    },
+    {
+      "id": "planarcadia-1",
+      "label": "二相楽園 第1節「楽園へようこそ」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "楽園へようこそ",
+      "version": "4.0"
+    },
+    {
+      "id": "planarcadia-2",
+      "label": "二相楽園 第2節「荒れ狂う暁の空」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "荒れ狂う暁の空",
+      "version": "4.1"
+    },
+    {
+      "id": "planarcadia-3",
+      "label": "二相楽園 第3節「そして、人々の笑いが響き渡る」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "そして、人々の笑いが響き渡る",
+      "version": "4.2"
+    },
+    {
+      "id": "planarcadia-4",
+      "label": "二相楽園 第4節「生者、彼岸へ渡りて」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "生者、彼岸へ渡りて",
+      "version": "4.3"
+    },
+    {
+      "id": "planarcadia-5",
+      "label": "二相楽園 第5節「汽笛は轟く、帰寂のさなかに」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "汽笛は轟く、帰寂のさなかに",
+      "version": "4.4"
+    },
+    {
+      "id": "planarcadia-6",
+      "label": "二相楽園 第6節「千の星に賭すチップ」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "千の星に賭すチップ",
+      "version": "4.5"
+    },
+    {
+      "id": "interlude-planarcadia",
+      "label": "二相楽園 幕間1「お金を使いまくって、大富豪のトップを目指そう」",
+      "chapter": "幕間",
+      "arc": "二相楽園",
+      "title": "お金を使いまくって、大富豪のトップを目指そう",
+      "version": "4.5"
+    },
+    {
+      "id": "planarcadia-7",
+      "label": "二相楽園 第7節「月立つ前に獣と踊れ」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "月立つ前に獣と踊れ",
+      "version": "4.6"
+    },
+    {
+      "id": "planarcadia-8",
+      "label": "二相楽園 第8節「いま、群星は笑いに包まれる」",
+      "chapter": "第五章",
+      "arc": "二相楽園",
+      "title": "いま、群星は笑いに包まれる",
+      "version": "4.7"
+    }
+  ]
+}

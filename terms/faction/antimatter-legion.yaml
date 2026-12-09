@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: antimatter-legion
+category: faction
+name:
+  ja: 反物質レギオン
+aliases:
+  ja:
+    - レギオン
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        宇宙の各地で破壊を繰り返す軍勢。「壊滅」の星神ナヌークに従う勢力とされる。
+        数多くの兵に加えて、終末獣のような巨大な怪物も擁している。
+  - from: luofu-1
+    text:
+      ja: |
+        レギオンの軍団は、絶滅大君と呼ばれる者たちが率いる。
+  - from: luofu-2
+    text:
+      ja: |
+        幻朧も絶滅大君の一人である。
+  - from: amphoreus-5
+    text:
+      ja: |
+        鉄墓も、絶滅大君の一人である。
+related: [doomsday-beast, destruction, herta-space-station, lord-ravager, phantylia, irontomb, asat-pramad, nanook]

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: vidyadhara
+category: species
+name:
+  ja: 持明族
+aliases:
+  ja:
+    - 持明
+stages:
+  - from: luofu-2
+    text:
+      ja: |
+        仙舟に住む種族の一つで、不朽の星神「龍」の末裔とされる。寿命が尽きると卵に還って
+        生まれ変わり、若い姿で一生をやり直すが、そのとき前世の記憶を失う。長は龍尊。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        成長はとても遅い。
+related: [high-elder, vidyadhara-preceptors, scalegorge-waterscape, long-life-species, dan-heng, permanence, long]
+match:
+  mode: strict   # 別名「持明」は2文字の固有の言葉

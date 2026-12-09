@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: divination-commission
+category: faction
+name:
+  ja: 太卜司
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の役所の一つで、占いと演算によって航路や先行きを見通す。長は符玄で、
+        占いの陣「窮観の陣」を擁する。同じ名前の区域もある。
+related: [fu-xuan, qingque, matrix-of-prescience, liusi]

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: huaiyan
+category: character
+name:
+  ja: 懐炎
+aliases:
+  ja:
+    - 燭淵将軍
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟「朱明」の将軍で、帝弓七天将の一人。「燭淵将軍」の称号を持つ。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    text:
+      ja: |
+        雲璃の祖父。
+related: [xianzhou-zhuming, seven-arbiter-generals, yunli]
+match:
+  mode: strict   # 2文字の固有の名前

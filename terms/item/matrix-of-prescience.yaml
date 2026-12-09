@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: matrix-of-prescience
+category: item
+name:
+  ja: 窮観の陣
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の太卜司が持つ占いの陣。3つの陣基からなり、演算によって未来を見通す。
+        太卜司の長・符玄は、額の第三の目とこの陣で羅浮の航路を占う。
+related: [divination-commission, fu-xuan]

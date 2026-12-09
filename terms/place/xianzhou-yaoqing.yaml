@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: xianzhou-yaoqing
+category: place
+name:
+  ja: 仙舟「曜青」
+aliases:
+  ja:
+    - 曜青
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟同盟の6隻の旗艦の一つで、同盟の中でも軍の力が強い。将軍は飛霄。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    text:
+      ja: |
+        狐族の精鋭部隊「青丘軍」を擁し、歩離人を退けてきた。スターピースカンパニーと
+        手を組んでいることが、同盟の中で議論を呼んでいる。持明族の龍尊・天風君も
+        この船にいる。
+related: [xianzhou-alliance, feixiao, borisin, foxian, caelorum-venti]
+match:
+  mode: strict   # 別名「曜青」は2文字の固有の名前

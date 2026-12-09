@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Janusopolis（HoYoWiki 英語版の地名の項目 entry 3385）
+id: janusopolis
+category: place
+name:
+  ja: ヤヌサポリス
+aliases:
+  ja:
+    - 神託の聖地
+    - 「運命の深遠」   # amphoreus-1 で出るが、ヤヌサポリスの名が出る amphoreus-2 にそろえた
+    - text: 「カイザー領」
+      from: amphoreus-6   # amphoreus-6 の場所の欄の二つ名
+stages:
+  - from: amphoreus-2
+    text:
+      ja: |
+        タイタン・ヤーヌスを信仰する神託の聖地で、聖女トリビーの都市国家。今は
+        滅びた都で、「運命の深遠」とも呼ばれる。運命の深遠には、タイタン・
+        オロニクスがいる。
+  - from: amphoreus-6
+    text:
+      ja: |
+        「カイザー領」とも呼ばれる。
+related: [janus, tribbie, oronyx, cerydra]

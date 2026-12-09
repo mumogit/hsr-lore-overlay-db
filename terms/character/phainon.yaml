@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Phainon（HoYoWiki 英語版のキャラクターの一覧）
+id: phainon
+category: character
+name:
+  ja: ファイノン
+real_name:
+  ja:
+    text: カスライナ
+    from: amphoreus-5   # 名前そのものがネタバレ。amphoreus-5「英雄よ、哀しみの彫像を砕け」で初めて出る
+stages:
+  - from: amphoreus-1
+    # 故郷が滅んだエリュシオンであることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた
+    text:
+      ja: |
+        黄金裔の一人。故郷のエリュシオンは、すでに滅びている。
+  - from: amphoreus-2
+    # 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた
+    text:
+      ja: |
+        幼なじみのキュレネを、エリュシオンが滅んだときに亡くしている。
+  - from: amphoreus-5
+    text:
+      ja: |
+        本名はカスライナ。タイタン・ケファレの「世負い」の火種を持つ黄金裔である。
+related: [cyrene, kephale, aedes-elysiae, titan-worldbearing, chrysos-heirs, flame-reaver]

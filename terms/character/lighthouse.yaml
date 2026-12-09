@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lighthouse（HoYoWiki の敵「ライトハウス」entry 10229、書物『ライトハウスの光の下で』entry 10369 の日英）
+# 死告魔の別名にせず、別の用語にした: 生命科学研究院が量産していた存在として書かれ、本体の死告魔とは別に
+#   いくつもいるため（CONTRIBUTING.md の「別の存在として書かれているものは、別の用語にして related でつなぐ」）
+id: lighthouse
+category: character
+name:
+  ja: ライトハウス
+stages:
+  - from: planarcadia-6
+    # 名前は planarcadia-6「他者の痛みへのまなざし」で出る（wikiwiki の開拓行路）。ヒーローとしての評判は上の書物の英語版から
+    text:
+      ja: |
+        千星シティのヒーロー。悪人を次々に捕らえる英雄として、街で称えられている。
+  - from: planarcadia-7
+    # planarcadia-7「利他的な遺伝子」「人工の楽園、脳髄の地獄」（wikiwiki の開拓行路）
+    # 要確認: 量産されたライトハウスたちと、正体の死告魔との関係の細かいところ（開拓行路の言い換えからは分からない）
+    text:
+      ja: |
+        生命科学研究院が古獣の源質から量産していた存在で、その正体は死告魔である。
+related: [astropolis, herald-of-death, life-sciences-institute]

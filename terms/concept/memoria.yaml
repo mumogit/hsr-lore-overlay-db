@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: memoria
+category: concept
+name:
+  ja: 憶質
+stages:
+  - from: penacony-1
+    # 物語で語が出るのは penacony-1「この夜の果てへ」「夢を追う若人たちよ」（ローカルの wikiwiki の写しで確かめた）
+    # 要確認: 「記憶から生まれる」は、ピクシブ百科事典の写し（記憶の産物）だけで確かめた
+    text:
+      ja: |
+        記憶から生まれる物質で、ピノコニーの夢の世界「夢境」をかたちづくる。濃い
+        ところでは、体に影響が出ることがある。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブ）
+    text:
+      ja: |
+        監獄だったころのピノコニーで、囚人たちは現実に流れ出る憶質の口を直す仕事を
+        させられ、憶質にさらされるうちに共通の夢境に入った。
+related: [dreamscape, memory-zone, memory-bubble, penacony, fuli, remembrance]
+match:
+  mode: strict   # 2文字の名前

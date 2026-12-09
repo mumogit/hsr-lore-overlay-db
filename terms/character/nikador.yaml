@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nikador（HoYoWiki 英語版の「星座の声」）。二つ名「天罰の矛」は "Lance of Fury"
+id: nikador
+category: character
+name:
+  ja: ニカドリー
+aliases:
+  ja:
+    - 「天罰の矛」
+stages:
+  - from: amphoreus-1
+    # 分身・眷属のことは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた
+    text:
+      ja: |
+        戦と競い合いを司る「紛争」のタイタンで、「天罰の矛」と呼ばれる。その信者が
+        クレムノスを築いた。今は狂っており、眷属とともに殺し合いをくり返す。不死の体を
+        もつが、それは「死」を拒んだ結果である。いくつもの分身をもち、剣闘士ゴーナウス
+        も、じつはニカドリーの一部だった。
+  - from: amphoreus-2
+    text:
+      ja: |
+        その神権を担う務めは、クレムノスのただ一人の王位継承者に託され、モーディスが
+        その使命を継ぐ。
+  - from: amphoreus-3
+    text:
+      ja: |
+        災厄の三タイタンの1柱。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        暗黒の潮によって狂ったとされる。
+related: [castrum-kremnos, mydei, three-titans-of-calamity, titan-strife]

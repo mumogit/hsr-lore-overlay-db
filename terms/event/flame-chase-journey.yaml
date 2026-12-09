@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flame-Chase Journey（HoYoWiki 英語版の検索。"The First Flame-Chase Journey" もある）
+id: flame-chase-journey
+category: event
+name:
+  ja: 火を追う旅
+aliases:
+  ja:
+    - 火追い   # amphoreus-1 の題「移ろう火追いの英雄記」の言い方
+stages:
+  - from: amphoreus-1
+    # 名前は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1で出る
+    text:
+      ja: |
+        黄金裔が、タイタンの火種を取り戻して集める旅。
+  - from: amphoreus-5
+    # 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5で確かめた
+    text:
+      ja: |
+        その本質は、「壊滅」を生み出すことにあるとされる。
+  - from: amphoreus-6
+    text:
+      ja: |
+        これまでに「第一次火を追う旅」「第二次火を追う旅」があった。
+related: [chrysos-heirs, coreflame, era-nova]

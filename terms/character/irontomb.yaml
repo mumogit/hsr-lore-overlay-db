@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Irontomb（HoYoWiki 英語版の敵 "Irontomb, Anti-Nous, Funeral of Gnosis"）
+# 日本語の敵の名前は「鉄墓、アンチ・ヌース、霊知の葬儀」。HoYoWiki の「絶滅大君（人物）」の項目の
+# メンバーに鉄墓が入る（人物にする）
+# 要確認: 名前が、第四章より前の段階のアイテム（「仙舟「玉殿」からの監察報告」など）に出るかもしれない
+id: irontomb
+category: character
+name:
+  ja: 鉄墓
+stages:
+  - from: amphoreus-5
+    # 名前と、オンパロスが鉄墓の培養基であることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5 で確かめた
+    text:
+      ja: |
+        反物質レギオンの絶滅大君の一人。オンパロスは、鉄墓を生み出すための培養基として
+        くり返しを続けている。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    #       敵の項目（HoYoWiki）から
+    text:
+      ja: |
+        「アンチ・ヌース」「霊知の葬儀」の名をもち、技術の発達した世界への攻撃を最も
+        得意とする。
+related: [antimatter-legion, amphoreus, eternal-recurrence, phainon, lord-ravager, nous]
+match:
+  mode: strict   # 2文字の固有の名前

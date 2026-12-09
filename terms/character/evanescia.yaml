@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Evanescia（HoYoWiki の英語版のキャラクターの項目 entry 5005 で確認）
+id: evanescia
+category: character
+name:
+  ja: 緋英
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園に姿を現した謎めいた少女。正邪を裁く量刀を携えている。
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「似姿と模倣、正義を求めて」「なんと神聖な笑い声！」）
+    text:
+      ja: |
+        幻月遊儀の勝敗を見届ける「仲裁者」。仮面を描いて、人を請謁者にすることが
+        できる。
+  - from: planarcadia-3
+    # 生まれのことは、wikiwiki の開拓行路の planarcadia-3（「鳴るゴング、響くシンバル」で緋英が語る）
+    text:
+      ja: |
+        自分を「妾」と呼び、漫画を好む。分を超えた請謁者を裁く力を持つ。アッハが
+        この地に移した、「豊穣」の祝福を宿す枝から生まれた存在である。
+  - from: planarcadia-5
+    # wikiwiki の開拓行路の planarcadia-5（「あなたのパパと出会うまで」）
+    text:
+      ja: |
+        「鎮世の神木」として、崩れようとする世界をつなぎとめる役目を担う。
+  - from: planarcadia-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    # 要確認: 英語版のキャラクターストーリーだけが出典
+    text:
+      ja: |
+        神木の精が、人々の願いを受けて少女の姿で人の世に現れたものとされる。
+related: [planarcadia, phantasmoon-games]
+match:
+  mode: strict   # 2文字の固有の名前

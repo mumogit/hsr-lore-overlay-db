@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Georios（HoYoWiki 英語版の「星座の声」）。二つ名「堅磐の脊髄」は "Pillar of Stone"
+id: georios
+category: character
+name:
+  ja: ジョーリア
+aliases:
+  ja:
+    - 「堅磐の脊髄」
+stages:
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        大地を司るタイタンで、「堅磐の脊髄」と呼ばれる。その息から空と海が生まれた
+        とされる。山の民と大地獣を創り、農耕と歴史の神でもある。暗黒の潮を防ぐために
+        山を起こしたとき、砕けた。支柱の三タイタンの1柱で、ファジェイナとは仲が悪い。
+related: [mountain-dwellers, terravox, dan-heng, three-titans-of-foundation, titan-earth, phagousa]

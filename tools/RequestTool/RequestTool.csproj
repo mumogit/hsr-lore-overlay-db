@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    用語の申請（GitHub の Issue）を読んで、用語の YAML を作る・直すツール（docs/design.md の10章）。
+    tools/DbBuilder/** の外に置いているので、ここを変えてもリリースのきっかけにはならない。
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>RequestTool</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="YamlDotNet" Version="18.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="samples/**" />
+  </ItemGroup>
+
+</Project>

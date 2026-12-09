@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: xianzhou-daiyu
+category: place
+name:
+  ja: 仙舟「岱輿」
+aliases:
+  ja:
+    - 岱輿
+stages:
+  - from: luofu-3
+    # 段階: 名前が出る段階を確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        九つあった仙舟の一つ。星暦1200年ごろ、視肉との戦いのさなかに爆発し、失われた。
+related: [xianzhou-alliance]
+match:
+  mode: strict   # 別名「岱輿」は2文字の固有の名前

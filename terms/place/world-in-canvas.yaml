@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: World in Canvas（HoYoWiki の書物「Weathering Curse Record」〈『「風化の呪い」に関する記録』entry 5292〉の英語版で確認）
+id: world-in-canvas
+category: place
+name:
+  ja: 絵の世界
+stages:
+  - from: planarcadia-1
+    # wikiwiki の開拓行路の planarcadia-1（「幻造都市のトポロジー構造」）
+    text:
+      ja: |
+        絵の中に広がる世界。かつては二相楽園がまるごとこの中にあった。二相楽園の
+        あちこちに、絵の世界へ通じる入口がある。
+  - from: planarcadia-4
+    # wikiwiki の開拓行路と第五章の planarcadia-4（「世界に別れを告げる最善策」と導入文）
+    text:
+      ja: |
+        燼土時代の終わりに、絵師グラフィエが世界を丸ごと描き写して生まれた。果てには、
+        彼岸と此岸を隔てる古い川が流れている。
+  - from: planarcadia-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた。
+    #   書物『グラフィエ一族史』『「風化の呪い」に関する記録』から
+    text:
+      ja: |
+        海をキャンバスにして描かれたとされる。世界を絵に隠したとき、燼土時代の怪物たちも
+        一緒に入り込んだ。
+related: [planarcadia, ahatopia, graphia, inkford-hermitage]

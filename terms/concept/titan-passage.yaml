@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Passage（HoYoWiki 英語版のトリビーの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-passage
+category: concept
+name:
+  ja: 「門と道」
+stages:
+  - from: amphoreus-1
+    # トリビーがヤーヌスの神権を継いだ半神であることは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1で確かめた
+    text:
+      ja: |
+        タイタンの司るものの一つで、門と道を指す。「門と道」のタイタンはヤーヌスで、
+        トリビーはその神権を継いだ半神である。
+  - from: amphoreus-2
+    text:
+      ja: |
+        その火種も「門と道」の火種と呼ばれる。
+related: [titan, janus, tribbie, coreflame]

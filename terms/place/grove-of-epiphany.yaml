@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Grove of Epiphany（HoYoWiki 英語版の地名の項目 entry 3385）
+id: grove-of-epiphany
+category: place
+name:
+  ja: 神悟の樹庭
+aliases:
+  ja:
+    - 樹庭
+    - 「囁きの密林」
+    - text: 「痕輝ける聖林」
+      from: amphoreus-7   # amphoreus-7 の場所の欄の二つ名
+stages:
+  - from: amphoreus-2
+    text:
+      ja: |
+        オンパロスの学問の聖地で、多くの哲学者を育ててきた。タイタン・サーシスを
+        信仰する学者たちが、サーシスの「庭」として築いた。学者アナイクスの
+        都市国家。今は滅びている。
+  - from: amphoreus-7
+    text:
+      ja: |
+        「痕輝ける聖林」とも呼ばれるようになる。
+related: [cerces, anaxa, flame-reaver, titan-reason]
+match:
+  mode: strict   # 別名「樹庭」は2文字の固有の名前

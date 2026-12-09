@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: watchmaker
+category: character
+name:
+  ja: 時計屋
+aliases:
+  ja:
+    - text: ラグウォーク・シャール・ミハイル
+      from: penacony-3   # フルネーム。penacony-3「民たちの敵」で出る（ローカルの wikiwiki の写しで確かめた）
+real_name:
+  ja:
+    text: ミハイル
+    from: penacony-2   # 名前そのものがネタバレ。penacony-2「愚かな国々」で明かされる（ローカルの wikiwiki の写しで確かめた）
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ピノコニーの伝説の大物で、「ピノコニーの父」と呼ばれる。ピノコニーの夢の象徴と
+        される歴史上の人物だが、出自には諸説あり、ファミリーが作った概念だと疑う人もいる。
+  - from: penacony-2
+    # penacony-2「愚かな国々」で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        本名はミハイル。ファミリーと手を組んで、監獄だった星をピノコニーに作り上げた
+        人物だが、ファミリーからは敵とみなされている。
+  - from: penacony-3
+    # penacony-3「民たちの敵」「涙は目覚めの後で」で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        フルネームはラグウォーク・シャール・ミハイル。ピノコニーでただ一人の
+        ナナシビトで、かつては星穹列車の整備士だった。
+  - from: interlude-penacony
+    # クロックボーイを作ったことは、この幕間の英語版の台詞から。折り紙大学への寄付は HoYoWiki の英語版のアーカイブから
+    text:
+      ja: |
+        クロックボーイを生み出した人物でもあり、ピノコニー折り紙大学の夢境の建設に
+        多く寄付した。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブ）
+    text:
+      ja: |
+        クラークフィルムランドの本当の持ち主でもある。
+related: [penacony, the-family, clockie, a-childs-dream, misha, clock-studios-theme-park, paperfold-university, astral-express]

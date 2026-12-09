@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: nightingale-family
+category: faction
+name:
+  ja: カタルス家
+stages:
+  - from: interlude-penacony
+    # 物語で名前が確かめられたのは、この幕間の英語版の台詞（Nightingale Family）。日本語の名前は HoYoWiki の日本語版のアーカイブから
+    text:
+      ja: |
+        ピノコニーを治めるファミリーの家の一つで、建設を受け持ち、夢境を作る建築家や
+        学者を雇う。当主グラークスは、ドリームメーカーの養成所としてピノコニー
+        折り紙大学を作った。
+related: [five-lineages, the-family, dreamweaver, paperfold-university]

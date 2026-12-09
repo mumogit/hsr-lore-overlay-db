@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: jing-yuan
+category: character
+name:
+  ja: 景元
+aliases:
+  ja:
+    - 神策将軍
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の将軍で、雲騎軍を率いる。「神策将軍」の称号を持ち、将軍の府である
+        神策府に座す。仙舟同盟の帝弓七天将の一人でもある。
+  - from: luofu-3
+    # 五騎士のことが語られるのは luofu-3（ゲームで確認）
+    text:
+      ja: |
+        かつての雲上の五騎士の一人。羅浮の剣首だった鏡流に剣を学んだが、剣の腕によって
+        名を上げたわけではない。
+related: [cloud-knights, seat-of-divine-foresight, seven-arbiter-generals, high-cloud-quintet, jingliu, yanqing]
+match:
+  mode: strict   # 2文字の固有の名前

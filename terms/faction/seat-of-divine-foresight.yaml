@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: seat-of-divine-foresight
+category: faction
+name:
+  ja: 神策府
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の将軍・景元の府。策士長は青鏃。
+related: [jing-yuan, qingzu, exalting-sanctum]

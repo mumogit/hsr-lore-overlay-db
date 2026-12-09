@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: vidyadhara-preceptors
+category: faction
+name:
+  ja: 龍師
+stages:
+  - from: luofu-1
+    # 名前は luofu-1 で出る（ゲームで確認）
+    text:
+      ja: |
+        持明族の長老たち。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        建木の根を鎮めたことを記念して、顕龍大雩殿と龍尊の像を造った。羅浮では、
+        丹楓の起こした乱を雲騎軍とともに鎮めた。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        薬王秘伝と絶滅大君が手を組んだこと、羅浮への星核の持ち込み、建木の復活には、
+        龍師たちが関わっていた。
+related: [vidyadhara, high-elder, dragonvista-rain-hall, disciples-of-sanctus-medicus, six-charioteers, stellaron]
+match:
+  mode: strict   # 2文字の固有の名前

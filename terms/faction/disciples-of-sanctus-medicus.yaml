@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: disciples-of-sanctus-medicus
+category: faction
+name:
+  ja: 薬王秘伝
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」で異端の教えを広める集団で、『千手慈悲薬王救世品』を経典とする。
+        かしら（「魁首」）は、丹鼎司の丹士の丹枢。
+  - from: luofu-2
+    text:
+      ja: |
+        人々を魔陰の身に陥れ、羅浮に魔陰の身を広めていたのは、薬王秘伝である。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        「薬王」とは、仙舟で「寿瘟禍祖」と呼ばれる星神・薬師のことである。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        絶滅大君と手を組んでおり、そこには持明族の龍師も関わっていた。
+related: [dan-shu, yaoshi, mara, phantylia, vidyadhara-preceptors]

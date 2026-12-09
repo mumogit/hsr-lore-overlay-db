@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nihilux（HoYoWiki の書物「The Ashen Detective's Final Case」〈『不死の名探偵、最後の事件』entry 10710〉の英語版で確認）
+id: nihilux
+category: character
+name:
+  ja: 虚照
+aliases:
+  ja:
+    - 二次元ホース   # ペンネーム。wikiwiki の開拓行路の planarcadia-2（「流れ者は熾天使と同じくらい神聖」）
+    - text: 星神★アッハ
+      from: planarcadia-6   # 別の姿。正体が明かされる planarcadia-6 の最後の節「神話の哲学と正義のゲーム」（wikiwiki の開拓行路で確かめた）
+stages:
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「スペクタルの社会とその敵」「流れ者は熾天使と同じくらい神聖」）
+    text:
+      ja: |
+        二相楽園の漫画家。ペンネームは「二次元ホース」で、星穹列車をもとにした漫画
+        『青天航路もふもふ号』の作者。たぬきの記者たちが働く雑誌社を立ち上げた人物でも
+        ある。
+  - from: planarcadia-6
+    # 段階: wikiwiki の開拓行路の planarcadia-6 の最後の節「神話の哲学と正義のゲーム」で明かされる（確かめた）。
+    #   正体の書き方は、HoYoWiki の書物『不死の名探偵、最後の事件』（entry 10710）から
+    text:
+      ja: |
+        正体は、行方の知れなかった愉悦の星神アッハ――少なくともその一部である。
+related: [planarcadia, ashveil, aha]
+match:
+  mode: strict   # 2文字の固有の名前

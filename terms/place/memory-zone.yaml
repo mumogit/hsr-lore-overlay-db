@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: memory-zone
+category: place
+name:
+  ja: 記憶域
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        夢境をかたちづくるもの。ドリームプールから入った夢は、記憶域の夢境に行き着く。
+  - from: penacony-3
+    text:
+      ja: |
+        ファミリーの夢境の外には、手の入っていない原始の記憶域が広がっている。
+related: [dreamscape, memory-zone-meme, dreamflux-reef, memoria]

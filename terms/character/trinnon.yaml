@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Trinnon（HoYoWiki 英語版のトリビーの項目のストーリー）
+id: trinnon
+category: character
+name:
+  ja: トリノン
+stages:
+  - from: amphoreus-1
+    text:
+      ja: |
+        トリビー・トリアンと3人で1組の姉妹の一人。
+related: [tribbie, trianne]

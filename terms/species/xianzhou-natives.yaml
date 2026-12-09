@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: xianzhou-natives
+category: species
+name:
+  ja: 仙舟人
+stages:
+  - from: luofu-1
+    # 名前は luofu-1 で出る（ゲームで確認）
+    text:
+      ja: |
+        仙舟に住む種族の一つ。体が育ちきると老いが止まり、長い時を生きる。
+  - from: luofu-2
+    text:
+      ja: |
+        長命種の一つで、長く生きるうちに魔陰の身に堕ちる者が多い。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        狐族・持明族とともに、仙舟同盟の礎となっている。
+related: [long-life-species, mara, xianzhou-alliance]

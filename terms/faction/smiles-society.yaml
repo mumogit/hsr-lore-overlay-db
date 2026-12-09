@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Smiles Society（HoYoWiki の書物「Smiles Society Observation」〈『スマイル研究会について語ろう』entry 5282〉で確認。
+#   正式名は Research Society of Happy Smiles〈ハッピースマイル研究会〉）
+id: smiles-society
+category: faction
+name:
+  ja: スマイル研究会
+aliases:
+  ja:
+    - ハッピースマイル研究会
+stages:
+  - from: planarcadia-1
+    # 名前は wikiwiki の開拓行路の planarcadia-1（「幻造都市のトポロジー構造」で勧誘を受ける）。
+    #   会の性質は、書物『スマイル研究会について語ろう』から。用語が何かを言う部分なので最初の段階に置いた
+    text:
+      ja: |
+        二相楽園で広まっている会。種族や貧富を問わず、心の傷に苦しむ人々を受け入れて
+        癒やすとうたっている。
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「正しき罪人の懺悔」）
+    text:
+      ja: |
+        満願が立ち上げた。
+related: [fulwish, seafeld-tv]

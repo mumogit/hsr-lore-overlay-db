@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: silver-wolf
+category: character
+name:
+  ja: 銀狼
+aliases:
+  ja:
+    - text: 銀狼LV.999
+      from: planarcadia-3   # 別の姿。planarcadia-3「液状化する社会の生成文法」
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星核ハンターの一員の少女。ゲームを好み、ハッキングの腕に長ける。
+related: [stellaron-hunters, kafka, screwllum]
+match:
+  mode: strict   # 2文字の固有の名前

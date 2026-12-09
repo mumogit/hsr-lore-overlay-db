@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: interastral-peace-corporation
+category: faction
+name:
+  ja: スターピースカンパニー
+# 別名「カンパニー」は、ふつうの言葉と同じ形なので入れない（報告に書いた）
+stages:
+  - from: jarilo-vi-1
+    # 物語で名前が出るのは jarilo-vi-1「深淵に落ちた人数」（カンパニーの製品「検索オブジェクト」。ローカルの wikiwiki の写しで確かめた）
+    text:
+      ja: |
+        自由貿易を掲げる巨大な企業。実際には、通貨を出し資源を握る商業組織でもある。
+        「存護」の星神クリフォトをあがめる。戦略投資部など7つの部門をもち、銀河で
+        広く使われる暦「琥珀紀」を定めて広めた。
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園に進出しており、戦略投資部のパールが二相楽園の CEO を務める。
+related: [ten-stonehearts, topaz, qlipoth, preservation, pearl, planarcadia]

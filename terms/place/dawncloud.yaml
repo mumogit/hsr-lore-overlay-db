@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dawncloud（HoYoWiki 英語版の地名の項目 entry 3385）
+# 半神議院は、英語の公式名が見つからず（英語版の二つ名は "Demigod City"）、場所の二つ名と同じ語なので、
+# 別の用語にせず、この用語の別名にした
+id: dawncloud
+category: place
+name:
+  ja: 黎明の崖
+aliases:
+  ja:
+    - 半神議院
+    - 半神議会   # amphoreus-8「煌星への長旅、天穹への遠征」の表記
+    - text: 「無光の聖堂」
+      from: amphoreus-4   # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） の amphoreus-4「黎明よ、万象の終焉に輝きを」の場所の欄
+stages:
+  - from: amphoreus-3
+    text:
+      ja: |
+        オンパロスの都市で、「半神議院」とも呼ばれる。オンパロスの行く末を論じる
+        議会、半神議院が開かれる地。
+  - from: amphoreus-4
+    text:
+      ja: |
+        「無光の聖堂」とも呼ばれるようになる。
+related: [council-of-elders, demigod, caenis]

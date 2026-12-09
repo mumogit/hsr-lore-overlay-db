@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: charmony-festival
+category: event
+name:
+  ja: 調和セレモニー
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ファミリーがピノコニーで開く祭典で、各派閥に招待状が送られる。会場は
+        ピノコニー大劇場。
+related: [the-family, penacony-grand-theater, robin]

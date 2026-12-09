@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: huohuo
+category: character
+name:
+  ja: フォフォ
+stages:
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の十王司の見習いの判官で、狐族の少女。おばけを怖がりながら、それを
+        捕らえる務めを負う。十王司の判官に尻尾へ歳陽「シッポ」を封じられ、人ならざる
+        ものを引き寄せる身になった。
+related: [ten-lords-commission, tail-heliobus, cirrus, foxian, hanya]

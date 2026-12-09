@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Abundance（HoYoWiki の英語版の運命の一覧で確認）
+id: abundance
+category: concept
+name:
+  ja: 「豊穣」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、生命を育み、あらゆる命が栄えることを願う道。この運命を司る
+        星神は薬師で、万物を育む存在とされる。
+  - from: luofu-1
+    # 寿瘟禍祖の名と、仙舟とのつながりは luofu-1 で出る（ゲームで確認）
+    text:
+      ja: |
+        薬師は仙舟では「寿瘟禍祖」と呼ばれ、仇とされている。仙舟同盟は、「豊穣」の
+        力が生んだ不死の忌み物と戦っており、「巡狩」の星神・嵐も薬師を敵としている。
+related: [path, aeon, the-hunt, yaoshi, denizens-of-abundance, xianzhou-alliance]

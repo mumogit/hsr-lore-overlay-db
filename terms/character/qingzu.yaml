@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: qingzu
+category: character
+name:
+  ja: 青鏃
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の神策府の策士長。
+related: [seat-of-divine-foresight, jing-yuan]
+match:
+  mode: strict   # 2文字の固有の名前

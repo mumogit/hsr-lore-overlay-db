@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Imagenesis（HoYoWiki の英語版の固有名詞の項目「Imagenesis (Phenomenon)」entry 5263 で確認）
+id: imagenesis
+category: concept
+name:
+  ja: 幻造
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園で、人々の願いの力を形にして、命あるものや物を生み出す技。この技を
+        使う者は「幻造師」と呼ばれる。
+related: [imagenae, graphia-family, wishpower, phantasmoon]
+match:
+  mode: strict   # 2文字の固有の言葉

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: knights-of-beauty
+category: faction
+name:
+  ja: 純美の騎士団
+stages:
+  - from: penacony-3
+    # アルジェンティの所属なので、アルジェンティと同じ段階に置いた。中身は HoYoWiki のアーカイブから
+    # 要確認: penacony-3「奔走する時代」で確かめられたのは「純美の騎士道」という言い方まで。「純美の騎士団」の名前が物語で出る段階は確かめていない
+    text:
+      ja: |
+        「純美」の星神イドリラを慕い、古典的な美を尊ぶ集団。騎士道の信条のもとで
+        自分を厳しく律する。イドリラの死を信じていない。
+related: [argenti, idrila, beauty]

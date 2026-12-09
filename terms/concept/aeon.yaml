@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: aeon
+category: concept
+name:
+  ja: 星神
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        宇宙に存在する、神にも等しい強大な存在。それぞれが一つの「運命」を体現しており、
+        その意志は無数の世界の行く末をも左右する。星神と同じ運命を歩む者は、
+        その力の一端を使えるようになることがある。
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟では、星神に独自の呼び名がある（嵐は「帝弓の司命」、薬師は「寿瘟禍祖」など）。
+related: [path, trailblaze, destruction, preservation, lan, yaoshi]
+match:
+  mode: strict   # 2文字の固有の言葉

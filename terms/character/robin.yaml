@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: robin
+category: character
+name:
+  ja: ロビン
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ピノコニー出身の、銀河に名高い歌手で、ファミリーの一員。「調和」の力で歌声を
+        届け、聞く者に「共感」を与える。
+  - from: penacony-2
+    # オーク家の人であることは HoYoWiki のアーカイブから。「オーク家」の名前が物語で確かめられる段階に合わせた
+    text:
+      ja: |
+        オーク家の人。
+  - from: penacony-3
+    # 天環族の兄妹であることは penacony-3「民たちの敵」で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        天環族で、サンデーの妹。
+  - from: interlude-planarcadia
+    # オーク家の当主であることは Ver.4.5 の告知（英語）。「調律」は幕間「金を持ってはいけないチャレンジ・結果発表日」で、
+    # ゴフェルの遺品「ゴフェルの遺音」から分かる（wikiwiki の開拓行路の言い換え）
+    # 要確認: 「調律」の中身と言い方（ゲームか原文で確かめる）。オーク家の当主の日本語の言い方
+    text:
+      ja: |
+        オーク家の当主を務める。ファミリーによって「調律」を施されていた。
+related: [sunday, the-family, oak-family, halovian, charmony-festival, xipe, harmony]

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dr-ratio
+category: character
+name:
+  ja: Dr.レイシオ
+aliases:
+  ja:
+    - レイシオ
+    - ベリタス・レイシオ   # フルネーム（キャラクターストーリー）
+stages:
+  - from: interlude-herta
+    text:
+      ja: |
+        博識学会の学者で、いつも奇妙な石膏の頭像で顔を隠している。幼いころから才知に
+        すぐれるが、自分では「凡人」を名乗る。知恵は天才だけのものではないと信じ、
+        「愚鈍」という病を治すために宇宙に知識を広めている。「真理の医者」を自称し、
+        博士号を8つ持つ。
+related: [intelligentsia-guild, genius-society, ruan-mei, nous, erudition]

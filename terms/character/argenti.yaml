@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: argenti
+category: character
+name:
+  ja: アルジェンティ
+stages:
+  - from: penacony-3
+    # 物語で名前が出るのは penacony-3「奔走する時代」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        純美の騎士団の古風な騎士。一人で宇宙を渡り歩いて「純美」を実践し、その名誉を
+        守る。行方の分からない星神イドリラを慕っている。
+related: [knights-of-beauty, idrila, beauty]

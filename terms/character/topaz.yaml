@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: topaz
+category: character
+name:
+  ja: トパーズ
+# 本名: HoYoWiki の英語版の基本情報には Real Name「Jelena」があるが、日本語版には本名の欄がないので入れない（報告に書いた）
+stages:
+  - from: interlude-jarilo-vi
+    # 要確認: 「十の石心」の語がこの幕間の台詞で出るか（wikiwiki のあらすじには出ない）。所属なので最初の段階に置いた
+    text:
+      ja: |
+        スターピースカンパニー「戦略投資部」の高級幹部で、特殊債務ピケ部隊を率いる。
+        若くして「十の石心」の一人になった。銀河を巡り、カンパニーの事業の広がりに
+        からむ債権のもめごとを調べている。相棒は次元プーマンの「カブ」。
+  - from: penacony-2
+    # 基石の名は HoYoWiki のアーカイブから。「基石」の語が物語で初めて確かめられる段階（penacony-2「この世の楽園」）に合わせた
+    text:
+      ja: |
+        基石は「徴収の黄玉」。
+related: [numby, warp-trotter, interastral-peace-corporation, ten-stonehearts, cornerstone, belobog]

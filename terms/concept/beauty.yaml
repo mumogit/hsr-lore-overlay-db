@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Beauty（HoYoWiki の英語版の項目で確認。英語版の運命の一覧にはない）
+id: beauty
+category: concept
+name:
+  ja: 「純美」
+stages:
+  - from: herta-space-station
+    # 段階: 運命と星神の名前は、序章から出してよい。
+    #       本文は HoYoWiki の運命と星神の項目の説明を、自分の言葉で書いた
+    text:
+      ja: |
+        運命の一つで、移ろい続ける宇宙の姿に「美」を見いだし、それこそが世界の存在する
+        究極の意味だと尊ぶ道。この運命を司る星神はイドリラ。
+related: [path, aeon, idrila, knights-of-beauty]

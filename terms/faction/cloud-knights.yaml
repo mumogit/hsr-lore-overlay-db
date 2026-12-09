@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: cloud-knights
+category: faction
+name:
+  ja: 雲騎軍
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟同盟が、不死の忌み物を断つために組織した軍。仙舟「羅浮」の雲騎軍は、
+        将軍の景元が率いる。
+related: [xianzhou-alliance, jing-yuan, yanqing, sushang]

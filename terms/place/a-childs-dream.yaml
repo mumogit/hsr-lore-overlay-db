@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: a-childs-dream
+category: place
+name:
+  ja: 稚児の夢
+stages:
+  - from: penacony-3
+    # penacony-3「涙は目覚めの後で」で確かめた（ローカルの wikiwiki の写し）。世界の様子は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        誰かのゆがんだ記憶から切り取られた欠片でできた世界で、時が止まっている。
+        中には時計工房がある。時計屋ミハイルの子ども時代の夢である。
+related: [watchmaker, misha, clockie, memory-zone]

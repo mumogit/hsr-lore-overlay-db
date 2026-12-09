@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flame Reaver（HoYoWiki 英語版の敵 "Flame Reaver of the Deepest Dark"、書物 "Amphoreus Trailblaze Log"）
+id: flame-reaver
+category: character
+name:
+  ja: フレイムスティーラー
+aliases:
+  ja:
+    - 無名の黒衣の剣士   # amphoreus-2「静かな森よ、悟りし者が声を失ったのはなぜか」の呼び名
+stages:
+  - from: amphoreus-2
+    text:
+      ja: |
+        タイタンの火種を狩る、名のない剣士。「無名の黒衣の剣士」とも呼ばれる。
+  - from: amphoreus-5
+    # 正体は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5 で確かめた（仮面の下の顔がファイノンと瓜二つ、カスライナの記憶の主）
+    text:
+      ja: |
+        正体は、永劫回帰のくり返しを生きてきたカスライナ（ファイノン）で、その素顔は
+        ファイノンと瓜二つである。
+related: [grove-of-epiphany, aedes-elysiae, coreflame, phainon, eternal-recurrence]

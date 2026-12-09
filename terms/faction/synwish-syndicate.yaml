@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Synwish Syndicate（HoYoWiki の敵「シンウィッシュ・マフィアのアンダーボス、邪水」entry 4878 の英語版で確認）
+id: synwish-syndicate
+category: faction
+name:
+  ja: シンウィッシュ・マフィア
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園の鳩川区に本部を置くマフィア。
+related: [dovebrook-district]

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sky（HoYoWiki 英語版のヒアンシーの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-sky
+category: concept
+name:
+  ja: 「天空」
+stages:
+  - from: amphoreus-2
+    # 「天空」のタイタン・エーグルは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2
+    text:
+      ja: |
+        タイタンの司るものの一つで、空と天体を指す。「天空」のタイタンはエーグル。
+  - from: amphoreus-4
+    # 「天空」の黄金裔ヒアンシーは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-4
+    text:
+      ja: |
+        その火種も「天空」の火種と呼ばれ、「天空」の黄金裔ヒアンシーが受け継ぐ。
+related: [titan, aquila, hyacine, coreflame]

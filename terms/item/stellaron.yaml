@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: stellaron
+category: item
+name:
+  ja: 星核
+aliases:
+  ja:
+    - 万界の癌
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        行く先々の世界に災いをもたらすとされる物体で、「万界の癌」とも呼ばれる。
+        その影響で、星穹列車が通る星々のあいだの航路がふさがれることもある。
+        主人公の体にも星核が埋め込まれているが、その正体や、なぜ主人公が
+        選ばれたのかはわかっていない。
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ヤリーロ-VIにも星核があり、惑星を覆う寒さや、ベロブルグの下層部を蝕む
+        裂界は、星核がもたらした災いである。ベロブルグの歴代の大守護者は、
+        そのことを知りながら隠してきた。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        星核に近づいた者は心を蝕まれることがある。ベロブルグの大守護者カカリアも、
+        星核の声に導かれ、その力を利用しようとしていた。
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」にも星核が持ち込まれ、災いを起こしている。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        羅浮への星核の持ち込みには、持明族の龍師が関わっていた。
+related: [stellaron-hunters, kafka, trailblazer, fragmentum, jarilo-vi, xianzhou-luofu, vidyadhara-preceptors]
+match:
+  mode: strict   # 2文字の固有の言葉

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hysilens（HoYoWiki 英語版のキャラクターの一覧）
+id: hysilens
+category: character
+name:
+  ja: セイレンス
+real_name:
+  ja:
+    text: ヘレクトラ   # 英語 Helektra
+    from: amphoreus-6   # 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-6 で「本名はヘレクトラ」と出る
+stages:
+  - from: amphoreus-5
+    text:
+      ja: |
+        「海の娘」と呼ばれるセイレーンの姫で、黄金裔の一人。スティコシアの出身。
+  - from: amphoreus-6
+    # 「海洋」の黄金裔・剣旗卿・ファジェイナの眷属であることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-6 で確かめた
+    text:
+      ja: |
+        本名はヘレクトラ。タイタン・ファジェイナの眷属で、「海洋」の火種を持つ黄金裔。
+        ケリュドラに仕える剣として、「剣旗卿」と呼ばれた。
+related: [phagousa, styxia, cerydra, titan-ocean]

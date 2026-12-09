@@ -1,0 +1,63 @@
+# Actions が作った PR（ブランチ request/...）が閉じたとき（マージも含む）に、承認されずに残った validate の実行を消す
+# （docs/design.md の10章「検証（GITHUB_TOKEN で作る PR）」）。
+#
+# GITHUB_TOKEN で作った PR では、GitHub が validate の実行を「承認待ち」の状態で作る。メンテナが PR の画面の
+# 「Approve workflows to run」を押さないまま PR を閉じると、その実行は「ジョブのない failure」になって残り、紛らわしい
+# （検証は request.yml の accept の中で済んでいる）。ここでは、そうしてジョブが1つも動かなかった実行だけを消す。
+# 承認されて動いた実行と、人が push して動いた実行は残す。
+name: request-cleanup
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  cleanup:
+    # このリポジトリの request/ のブランチの PR だけ（フォークからの PR では動かさない）
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'request/') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      HEAD_REF: ${{ github.event.pull_request.head.ref }}
+    steps:
+      - name: 承認されずに残った validate の実行を消す
+        run: |
+          # PR を閉じた直後は、承認待ちの実行がまだ終わっていないことがあるので、少し待って何度か見る
+          for attempt in 1 2 3 4 5 6; do
+            runs=$(gh api "repos/$GH_REPO/actions/runs?branch=$(jq -rn --arg b "$HEAD_REF" '$b|@uri')&event=pull_request&per_page=100" \
+              --jq '.workflow_runs[] | select(.path == ".github/workflows/validate.yml" and .actor.login == "github-actions[bot]") | [.id, .status] | @tsv')
+            pending=0
+            while IFS=$'\t' read -r id status; do
+              [ -n "$id" ] || continue
+              if [ "$status" != completed ]; then
+                # 承認待ちのまま終わっていない実行は止めてから消す
+                gh api -X POST "repos/$GH_REPO/actions/runs/$id/cancel" > /dev/null 2>&1 || true
+                pending=$((pending + 1))
+                continue
+              fi
+              jobs=$(gh api "repos/$GH_REPO/actions/runs/$id/jobs?filter=all" --jq '.total_count')
+              if [ "$jobs" = 0 ]; then
+                gh api -X DELETE "repos/$GH_REPO/actions/runs/$id"
+                echo "消しました: validate の実行 $id（ジョブなし）"
+              else
+                echo "残します: validate の実行 $id（承認されて動いた）"
+              fi
+            done <<< "$runs"
+            [ "$pending" -eq 0 ] && exit 0
+            echo "終わっていない実行が $pending 件あるので、10秒待ってもう一度見ます"
+            sleep 10
+          done
+          echo "::warning::終わらない validate の実行が残りました。Actions の画面で消してください"

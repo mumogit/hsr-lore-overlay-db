@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: guinaifen
+category: character
+name:
+  ja: 桂乃芬
+real_name:
+  ja: グィネヴィア   # 登場と同時に明かされるものとする
+stages:
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        仙舟に住みついた殊俗の民で、情熱的な大道芸人。「桂乃芬」は親友の素裳が付けた
+        仙舟での名前で、本名はグィネヴィアという。
+related: [outworlders, sushang, aurum-alley]

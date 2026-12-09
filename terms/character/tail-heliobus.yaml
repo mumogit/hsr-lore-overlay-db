@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# id は英語名 Tail だけだと短くて紛らわしいので、歳陽（heliobus）を足した
+id: tail-heliobus
+category: character
+name:
+  ja: シッポ
+stages:
+  - from: interlude-luofu-1
+    # 段階: 燎原の分霊であること（フォフォのキャラクターのストーリーから）は、語られる段階を確かめられないので、
+    #       初めて出る幕間の段階に置いた
+    text:
+      ja: |
+        十王司の判官がフォフォの尻尾に封じた歳陽。かつて羅浮の将軍に敗れて分けられた
+        歳陽「燎原」の分霊の一つで、造化洪炉から逃げ出したものである。
+related: [huohuo, heliobus, creation-furnace]
+match:
+  mode: strict   # 一般の言葉の「しっぽ」に一致しないよう、表記どおりにだけ照合する

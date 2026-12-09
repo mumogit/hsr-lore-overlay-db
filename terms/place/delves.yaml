@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: delves
+category: place
+name:
+  ja: 洞天
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟の中に設けられた空間。仙舟では、人々の暮らす場として洞天を開いてきた。
+        羅浮の建木も、洞天の奥にある。
+related: [ambrosial-arbor, xianzhou-luofu, skysplitter]
+match:
+  mode: strict   # 2文字の固有の言葉

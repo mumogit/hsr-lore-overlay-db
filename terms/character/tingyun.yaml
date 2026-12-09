@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: tingyun
+category: character
+name:
+  ja: 停雲
+aliases:
+  ja:
+    - text: 帰忘の流離人
+      from: penacony-5   # penacony-5「生き残った者の名は不幸」で出る姿（調査の案）
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        狐族の少女で、仙舟「羅浮」の天舶司の接渡使。天舶司商団「鳴火」に属し、多くの
+        世界を巡って交易や同盟の話をまとめてきた。
+  - from: luofu-2
+    text:
+      ja: |
+        羅浮で停雲として振る舞っていたのは、停雲の姿をとった絶滅大君の幻朧だった。
+  - from: luofu-3
+    # 本物の停雲は、羅浮の物語が終わる時点で死亡したとされる（ゲームで確認）。
+    # 正体が明かされる luofu-2 ではなく、羅浮の完結の時点として luofu-3 に分けた
+    text:
+      ja: |
+        本物の停雲は、命を落としたとされる。
+  - from: penacony-5
+    # 別名「帰忘の流離人」が何かを言う本文
+    text:
+      ja: |
+        「帰忘の流離人」と名乗る姿で現れる。
+related: [phantylia, sky-faring-commission, yukong, foxian, ruan-mei]
+match:
+  mode: strict   # 2文字の固有の名前

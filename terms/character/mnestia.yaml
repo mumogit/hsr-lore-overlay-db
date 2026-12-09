@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mnestia（HoYoWiki 英語版の「星座の声」）。二つ名「黄金の繭」は "Chrysalis of Gold"
+id: mnestia
+category: character
+name:
+  ja: モネータ
+aliases:
+  ja:
+    - 「黄金の繭」
+stages:
+  - from: amphoreus-2
+    # 名前と、サーシスと永遠に連れ添うと誓ったことは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた。ほかは HoYoWiki の「星座の声」から
+    text:
+      ja: |
+        美と愛を司るタイタンで、「黄金の繭」と呼ばれる。蝶の姿をもち、黄金の糸を織り、
+        運命を見通すとされる。サーシスと、永遠に連れ添うことを誓った。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        黄金の糸で「浪漫」を織る。創生の三タイタンの1柱。アグライアは「浪漫」の火種を
+        持つ黄金裔で、その一族はモネータの司祭の家系である。
+related: [aglaea, cerces, three-titans-of-creation, titan-romance]

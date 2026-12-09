@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Black Tide（HoYoWiki 英語版の検索・地名の項目 entry 3385）
+id: black-tide
+category: concept
+name:
+  ja: 暗黒の潮
+stages:
+  - from: amphoreus-2
+    # タイタンも理性を失うことは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた
+    text:
+      ja: |
+        オンパロスを蝕む災い。暗黒の潮によって、オクヘイマのほかの地は永い夜に包まれて
+        いる。その影響を受けた者は、タイタンであっても理性を失う。
+  - from: amphoreus-3
+    text:
+      ja: |
+        暗黒の潮から生まれた怪物もいる。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        タイタン・ニカドリーは暗黒の潮によって狂い、タイタン・ジョーリアは暗黒の潮を
+        防ぐために山を起こして砕けたとされる。
+related: [amphoreus, okhema, eschatos, nikador, georios]

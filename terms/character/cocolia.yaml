@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: cocolia
+category: character
+name:
+  ja: カカリア        # 英語版は Cocolia
+aliases:
+  ja:
+    - カカリア・ランド
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグを治める大守護者で、ブローニャの養母。威厳のある指導者として人々に
+        敬われている。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        実は星核に心を蝕まれており、星核の声に従って、その力を利用しようとしていた。
+related: [supreme-guardian, bronya, belobog, stellaron]

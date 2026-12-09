@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Duomension City（HoYoWiki の火花のキャラクターストーリーの英語版と、書物「Duomension City Mobilization」で確認）
+id: duomension-city
+category: place
+name:
+  ja: 二次元シティ
+aliases:
+  ja:
+    - text: 獣饗す寂滅の妖都
+      from: planarcadia-5   # 終末の姿に変わったあとの呼び名。名前そのものがネタバレ
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園の都市。グラフィエ学院や、星穹列車の停まるペルディード駅がある。
+  - from: planarcadia-5
+    text:
+      ja: |
+        空間が歪み、終末の姿に変わった二次元シティは「獣饗す寂滅の妖都」と呼ばれる。
+related: [planarcadia, graphia-academy, asat-pramad]

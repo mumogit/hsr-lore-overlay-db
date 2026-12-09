@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名は HoYoWiki で見つからなかった（羅浮の項目の英語版は、欄の名前が「Commissions」なだけ）。
+# 見つからなければ liusi にする（メンテナの判断）
+id: liusi
+category: faction
+name:
+  ja: 六司
+stages:
+  - from: luofu-1
+    # 「仙舟の六司」として出る（調査リスト）。「六司」があることはゲームで確認した
+    # 十王司も六司に入る（ゲームで確認）
+    text:
+      ja: |
+        仙舟「羅浮」の6つの役所、天舶司・太卜司・丹鼎司・工造司・地衡司・十王司を
+        まとめて呼ぶ言い方。
+related: [sky-faring-commission, divination-commission, alchemy-commission, artisanship-commission, realm-keeping-commission, ten-lords-commission, xianzhou-luofu]
+match:
+  mode: strict   # 2文字の固有の名前

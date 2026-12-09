@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: ambrosial-arbor
+category: item
+name:
+  ja: 建木
+aliases:
+  ja:
+    - text: 建木の玄根
+      from: luofu-2
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の洞天の奥にある神木。数千年のあいだ朽ちていたが、ふたたび芽吹いた。
+  - from: luofu-2
+    text:
+      ja: |
+        羅浮の龍尊（飲月君）が代々見張ってきた。根の部分は「建木の玄根」と呼ばれる。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        かつて「豊穣」の星神・薬師が生やしたものである。
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        建木の復活をめぐる騒ぎは「建木の災い」と呼ばれる。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        建木の復活には、持明族の龍師が関わっていた。
+related: [delves, yaoshi, imbibitor-lunae, scalegorge-waterscape, phantylia, vidyadhara-preceptors]
+match:
+  mode: strict   # 2文字の固有の言葉

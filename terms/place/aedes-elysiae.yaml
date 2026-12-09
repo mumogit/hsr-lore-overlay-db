@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aedes Elysiae（HoYoWiki 英語版のファイノン・キュレネの項目）
+id: aedes-elysiae
+category: place
+name:
+  ja: エリュシオン
+stages:
+  - from: amphoreus-1
+    # 名前とファイノンの故郷が滅びたことは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた
+    text:
+      ja: |
+        オンパロスの都市国家の一つで、ファイノンの故郷。すでに滅びている。
+  - from: amphoreus-5
+    # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） の amphoreus-5「英雄よ、安らぎの故郷へ還れ」（過去のエリュシオンでのファイノンとキュレネ）
+    text:
+      ja: |
+        キュレネの故郷でもある。
+related: [phainon, cyrene, flame-reaver]

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Oroboros（HoYoWiki の英語版の星神の一覧で確認）
+id: oroboros
+category: character
+name:
+  ja: ウロボロス
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「貪慾」の運命を司る星神。
+  - from: planarcadia-6
+    # planarcadia-6〜7（wikiwiki の開拓行路）。英語 husk（Ver.4.6 の告知）
+    text:
+      ja: |
+        二相楽園に封じられていた「貪慾」は、ウロボロスの抜け殻と呼ばれる。
+related: [voracity, aeon, leviathan]

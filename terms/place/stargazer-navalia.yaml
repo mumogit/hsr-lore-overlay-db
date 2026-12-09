@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: stargazer-navalia
+category: place
+name:
+  ja: 廻星港
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の区域の一つ。
+related: [xianzhou-luofu]

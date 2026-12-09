@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: qlipoth
+category: character
+name:
+  ja: クリフォト
+aliases:
+  ja:
+    - text: 琥珀の王
+      from: jarilo-vi-1     # 物語の中での呼び名なので、本文で書いている段階から（星神の名前だけ序章から）
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        「存護」の運命を司る星神。
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        「琥珀の王」とも呼ばれる。ベロブルグはクリフォトの加護のもとにあるとされ、
+        人々はその名を敬い、星神の力が寒さと災いから街を守ってきたと信じている。
+related: [preservation, aeon, belobog, interastral-peace-corporation]

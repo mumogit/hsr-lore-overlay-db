@@ -1,0 +1,63 @@
+# 用語DBの検証。Pull Request と main への push のたびに DbBuilder を実行する。
+# エラーがあれば失敗し、該当する行に注釈が付く。成功したら配信用JSONを成果物として残す。
+# 最新のリリースと比べ、一度リリースした段階・用語の id が消えていても失敗する（removed.yaml に書いた id を除く。docs/design.md の7章）。
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      # リリースの一覧を読むための、自動で発行されるトークン（読み取りだけ。外からの Pull Request でも使える）
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      # 書き出す言語。release.yml の LANGUAGES と同じにする
+      LANGUAGES: ja
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      # release.yml の同じステップと同じ選び方にする
+      - name: 最新のリリースを取る
+        id: previous
+        run: |
+          # タグが db- で始まるリリースのうち、一番新しいもの。db_version は桁数が固定なので、文字列の順で新旧が決まる
+          tag=$(gh release list --exclude-drafts --limit 1000 --json tagName \
+            --jq '[.[].tagName | select(startswith("db-"))] | sort | last // ""')
+          if [ -z "$tag" ]; then
+            echo "リリースはまだありません。比べずに進みます"
+            exit 0
+          fi
+          echo "最新のリリース: $tag"
+          gh release download "$tag" --pattern '*.json' --dir "$RUNNER_TEMP/previous"
+          echo "dir=$RUNNER_TEMP/previous" >> "$GITHUB_OUTPUT"
+
+      - name: 検証とJSONの生成（最新のリリースから id が消えていないかも比べる）
+        env:
+          PREVIOUS_DIR: ${{ steps.previous.outputs.dir }}
+        run: |
+          args=(--lang "$LANGUAGES" --out dist)
+          if [ -n "$PREVIOUS_DIR" ]; then
+            args+=(--previous "$PREVIOUS_DIR")
+          fi
+          dotnet run --project tools/DbBuilder -c Release -- "${args[@]}"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+          retention-days: 7

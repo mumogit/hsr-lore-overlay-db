@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: memory-zone-meme
+category: species
+name:
+  ja: 記憶域ミーム
+stages:
+  - from: penacony-1
+    # 物語で語が出るのは penacony-1「鏡の中にある如く」（ローカルの wikiwiki の写しで確かめた）
+    # 要確認: 「体をもたない」は、ピクシブ百科事典の写しだけで確かめた（ゲームの文では、記憶域ミームが何かを説明する文を読んでいない）
+    text:
+      ja: |
+        憶質の濃い記憶域に生まれる、体をもたない存在。ミームと呼ばれる。
+  - from: penacony-3
+    text:
+      ja: |
+        ドリームリーフには、飼いならされたミームがいる。
+related: [memory-zone, dreamflux-reef, paperfold-university]

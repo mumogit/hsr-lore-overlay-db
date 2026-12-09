@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 丹恒の前世。丹恒の別名にせず、別の用語にする
+id: dan-feng
+category: character
+name:
+  ja: 丹楓
+stages:
+  - from: luofu-1
+    # 名前は luofu-1 で出る（ゲームで確認）。丹恒の前世だと分かるのは luofu-2 なので、ここでは書かない
+    # luofu-1 の本文はこれで問題ない（ゲームで確認）
+    text:
+      ja: |
+        仙舟「羅浮」にゆかりのある人物。
+  - from: luofu-2
+    text:
+      ja: |
+        先代の飲月君（仙舟「羅浮」の龍尊）。丹恒は、丹楓の生まれ変わりである。
+  - from: luofu-3
+    # 丹楓の乱が語られるのは luofu-3（ゲームで確認）
+    text:
+      ja: |
+        雲上の五騎士の一人。独断で「龍化妙法」に手を染めて大きな乱を起こし、雲騎軍と
+        持明族の長老たちに鎮められた。死罪の代わりに「脱鱗輪廻」の刑を受けた。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        丹楓の起こした乱は「羅浮飲月の乱」と呼ばれる。
+related: [dan-heng, imbibitor-lunae, high-cloud-quintet, caelorum-venti, vidyadhara]
+match:
+  mode: strict   # 2文字の固有の名前

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: hoolay
+category: character
+name:
+  ja: 呼雷
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        歩離人の首領で、「戦首」と呼ばれる。仙舟「羅浮」の幽囚獄に捕らえられていた。
+related: [borisin, shackling-prison, feixiao]
+match:
+  mode: strict   # 2文字の固有の名前

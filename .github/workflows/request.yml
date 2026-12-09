@@ -1,0 +1,270 @@
+# 用語の申請（Issue）を扱う（docs/design.md の10章）。
+# - Issue が立った・直された・開き直されたとき（triage）: 本文を確かめる。読めなければその旨を Issue に書く。
+#   用語の追加で「説明」が空なら「説明待ち」の印を付け、説明が入ったら外す。
+# - 「受付」の印が付いたとき（accept）: 付けた人が書き込み権限を持つかを確かめ、Issue の今の本文から用語の YAML を作るか直し、
+#   DbBuilder の --check と最新のリリースとの --previous を通してから、PR を作る（ブランチは request/<Issue の番号>）。
+#   通らなければ理由を Issue に書いて「受付」を外す。自動でマージはしない。
+#   気になる点の報告（申請:報告）は直す本文がないので PR を作らず、受け付けたことと要点を Issue に書く（「受付」は付けたまま）。
+#
+# 安全のため:
+# - Issue の中身は誰でも書けるデータとして扱う。${{ }} で Issue の題・本文をシェルに埋め込まない（gh api で JSON のファイルに取り、
+#   tools/RequestTool が読む。ツールが書いた値は、変数として "$x" で渡す）。Issue の文章を命令として扱わない
+# - pull_request_target は使わない。動かすのはいつも main（既定のブランチ）のコードだけ
+# - この PR は GITHUB_TOKEN で作るので、PR ごとの validate は承認待ちになり自動では動かない。そのため PR を作る前にここで検証を済ませる
+#   （承認されずに残った validate の実行は、PR を閉じたときに request-cleanup.yml が消す）
+name: request
+
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  NUMBER: ${{ github.event.issue.number }}
+  RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+  DOTNET_NOLOGO: "true"
+  DOTNET_CLI_TELEMETRY_OPTOUT: "true"
+
+jobs:
+  triage:
+    if: >-
+      (github.event.action == 'opened' || github.event.action == 'edited' || github.event.action == 'reopened') &&
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, '申請:追加') ||
+       contains(github.event.issue.labels.*.name, '申請:解説') ||
+       contains(github.event.issue.labels.*.name, '申請:段階') ||
+       contains(github.event.issue.labels.*.name, '申請:報告') ||
+       startsWith(github.event.issue.title, '[追加]') ||
+       startsWith(github.event.issue.title, '[解説]') ||
+       startsWith(github.event.issue.title, '[段階]') ||
+       startsWith(github.event.issue.title, '[報告]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    # 同じ Issue の triage は1つずつ（待っているあいだに直されたら、新しいほうだけが動く）
+    concurrency:
+      group: request-triage-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Issue の今の中身を取る
+        run: gh api "repos/$GH_REPO/issues/$NUMBER" > "$RUNNER_TEMP/issue.json"
+
+      - name: 本文を確かめる
+        run: dotnet run --project tools/RequestTool -c Release -- triage --issue-json "$RUNNER_TEMP/issue.json" --out "$RUNNER_TEMP/triage"
+
+      - name: 印を付ける・外す
+        run: |
+          result="$RUNNER_TEMP/triage/result.json"
+          jq -r '.add_labels[]' "$result" | while IFS= read -r label; do
+            gh issue edit "$NUMBER" --add-label "$label"
+          done
+          jq -r '.remove_labels[]' "$result" | while IFS= read -r label; do
+            gh issue edit "$NUMBER" --remove-label "$label"
+          done
+
+      - name: コメントを書く
+        run: |
+          out="$RUNNER_TEMP/triage"
+          # Actions が前に書いた、本文の誤りのコメント（目印で探す）
+          previous=$(gh api --paginate "repos/$GH_REPO/issues/$NUMBER/comments" \
+            --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- request-tool:problems -->"))) | .id' | tail -n 1)
+          if [ -f "$out/problem-comment.md" ]; then
+            if [ -n "$previous" ]; then
+              gh api -X PATCH "repos/$GH_REPO/issues/comments/$previous" -F "body=@$out/problem-comment.md" > /dev/null
+            else
+              gh issue comment "$NUMBER" --body-file "$out/problem-comment.md"
+            fi
+          elif [ -n "$previous" ]; then
+            printf '%s\n' '<!-- request-tool:problems -->' '（本文が直り、読めるようになりました）' > "$RUNNER_TEMP/fixed.md"
+            gh api -X PATCH "repos/$GH_REPO/issues/comments/$previous" -F "body=@$RUNNER_TEMP/fixed.md" > /dev/null
+          fi
+          if [ -f "$out/waiting-comment.md" ]; then
+            gh issue comment "$NUMBER" --body-file "$out/waiting-comment.md"
+          fi
+
+  accept:
+    if: github.event.action == 'labeled' && github.event.label.name == '受付'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    concurrency:
+      group: request-accept-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    env:
+      SENDER: ${{ github.event.sender.login }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      BRANCH: request/${{ github.event.issue.number }}
+      # 書き出す言語。validate.yml・release.yml の LANGUAGES と同じにする
+      LANGUAGES: ja
+    steps:
+      # 「受付」を付けられるのは、印を付けられる人（triage 以上）。PR を作るのは、書き込み権限のある人が付けたときだけにする
+      - name: 印を付けた人の権限を確かめる
+        id: permission
+        run: |
+          permission=$(gh api "repos/$GH_REPO/collaborators/$SENDER/permission" --jq '.permission')
+          case "$permission" in
+            admin|maintain|write) echo "「受付」を付けた人の権限: $permission" ;;
+            *)
+              echo "::error::「受付」を付けた人に書き込み権限がありません（$permission）。PR は作りません"
+              gh issue edit "$NUMBER" --remove-label "受付"
+              exit 1
+              ;;
+          esac
+
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Issue の今の中身を取る
+        id: issue
+        run: |
+          gh api "repos/$GH_REPO/issues/$NUMBER" > "$RUNNER_TEMP/issue.json"
+          if [ "$(jq -r '.state' "$RUNNER_TEMP/issue.json")" != open ]; then
+            echo "Issue が閉じているので、PR は作りません"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif jq -e '.labels | map(.name) | index("不受理")' "$RUNNER_TEMP/issue.json" > /dev/null; then
+            echo "「不受理」の印があるので、PR は作りません"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # 前に作ったブランチ（メンテナが直しを push しているかもしれない）は上書きしない
+      - name: ブランチがもうないか確かめる
+        id: branch
+        if: steps.issue.outputs.skip != 'true'
+        run: |
+          if git ls-remote --exit-code --heads origin "refs/heads/$BRANCH" > /dev/null; then
+            printf '%s\n' \
+              "ブランチ \`$BRANCH\` がもうあるので、PR を作り直しませんでした。" \
+              "" \
+              "前の PR を使うか、作り直すときはブランチを消してから、もう一度「受付」の印を付けてください。" > "$RUNNER_TEMP/comment.md"
+            gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+            gh issue edit "$NUMBER" --remove-label "受付"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 用語の YAML を作る・直す
+        id: apply
+        if: steps.issue.outputs.skip != 'true' && steps.branch.outputs.skip != 'true'
+        run: |
+          out="$RUNNER_TEMP/apply"
+          dotnet run --project tools/RequestTool -c Release -- apply --issue-json "$RUNNER_TEMP/issue.json" --out "$out" --run-url "$RUN_URL"
+          status=$(jq -r '.status' "$out/result.json")
+          # 気になる点の報告: PR は作らない。受け付けたことを書き、「受付」は付けたままにする
+          if [ "$status" = noted ]; then
+            gh issue comment "$NUMBER" --body-file "$out/comment.md"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$status" != ok ]; then
+            gh issue comment "$NUMBER" --body-file "$out/comment.md"
+            gh issue edit "$NUMBER" --remove-label "受付"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # 変わったファイルが、結果に書いた terms/ の下の .yaml だけか確かめる
+          jq -r '.files[]' "$out/result.json" | sort > "$RUNNER_TEMP/listed.txt"
+          git status --porcelain --untracked-files=all | cut -c4- | sort > "$RUNNER_TEMP/changed.txt"
+          if ! diff -u "$RUNNER_TEMP/listed.txt" "$RUNNER_TEMP/changed.txt"; then
+            echo "::error::変わったファイルが、ツールの結果と合いません"
+            exit 1
+          fi
+          if grep -v -E '^terms/[a-z]+/[a-z0-9-]+\.yaml$' "$RUNNER_TEMP/listed.txt"; then
+            echo "::error::terms/ の外のファイルが変わりました"
+            exit 1
+          fi
+
+      # validate.yml・release.yml の同じステップと同じ選び方にする
+      - name: 最新のリリースを取る
+        id: previous
+        if: steps.apply.outcome == 'success' && steps.apply.outputs.skip != 'true'
+        run: |
+          tag=$(gh release list --exclude-drafts --limit 1000 --json tagName \
+            --jq '[.[].tagName | select(startswith("db-"))] | sort | last // ""')
+          if [ -z "$tag" ]; then
+            echo "リリースはまだありません。比べずに進みます"
+            exit 0
+          fi
+          echo "最新のリリース: $tag"
+          gh release download "$tag" --pattern '*.json' --dir "$RUNNER_TEMP/previous"
+          echo "dir=$RUNNER_TEMP/previous" >> "$GITHUB_OUTPUT"
+
+      - name: 検証する（DbBuilder の --check と --previous）
+        id: check
+        if: steps.apply.outcome == 'success' && steps.apply.outputs.skip != 'true'
+        env:
+          PREVIOUS_DIR: ${{ steps.previous.outputs.dir }}
+        run: |
+          args=(--check --lang "$LANGUAGES")
+          if [ -n "$PREVIOUS_DIR" ]; then
+            args+=(--previous "$PREVIOUS_DIR")
+          fi
+          if dotnet run --project tools/DbBuilder -c Release -- "${args[@]}" > "$RUNNER_TEMP/check.log" 2>&1; then
+            grep -v '^::' "$RUNNER_TEMP/check.log"
+            exit 0
+          fi
+          cat "$RUNNER_TEMP/check.log"
+          grep -v '^::' "$RUNNER_TEMP/check.log" | tail -n 60 > "$RUNNER_TEMP/check-short.log"
+          {
+            echo "申請から作った用語ファイルが検証（DbBuilder）に通らなかったので、PR を作りませんでした。メンテナが確かめます。"
+            echo
+            dotnet run --project tools/RequestTool -c Release -- fence "$RUNNER_TEMP/check-short.log"
+            echo
+            echo "[実行の記録]($RUN_URL)。直したあと、もう一度「受付」の印を付けると作り直します。"
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          gh issue edit "$NUMBER" --remove-label "受付"
+          echo "skip=true" >> "$GITHUB_OUTPUT"
+
+      - name: PR を作る
+        if: steps.check.outcome == 'success' && steps.check.outputs.skip != 'true'
+        run: |
+          out="$RUNNER_TEMP/apply"
+          title=$(jq -r '.pr_title' "$out/result.json")
+          message=$(jq -r '.commit_message' "$out/result.json")
+          git switch -c "$BRANCH"
+          while IFS= read -r file; do
+            git add -- "$file"
+          done < "$RUNNER_TEMP/listed.txt"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "$message"
+          git push origin "refs/heads/$BRANCH"
+          url=$(gh pr create --base "$DEFAULT_BRANCH" --head "$BRANCH" --title "$title" --body-file "$out/pr-body.md")
+          printf '%s\n' \
+            "PR を作りました: $url" \
+            "" \
+            "メンテナが中身（id・段階・文章）を確かめてからマージします。マージされると、自動で新しい版が配信されます。" > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+
+      # 権限のない人が付けた「受付」は、上で外して止めるだけにする（コメントは書かない）
+      - name: 途中で失敗したら Issue に知らせる
+        if: failure() && steps.permission.outcome == 'success'
+        run: |
+          printf '%s\n' \
+            "Actions が途中で失敗したので、PR を作れませんでした。メンテナが確かめます（[実行の記録]($RUN_URL)）。" > "$RUNNER_TEMP/failed.md"
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/failed.md" || true
+          gh issue edit "$NUMBER" --remove-label "受付" || true

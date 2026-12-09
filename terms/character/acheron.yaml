@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: acheron
+category: character
+name:
+  ja: 黄泉
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        「巡海レンジャー」を名乗る旅人。長い刀を持ち、一人で銀河を旅する、淡白で
+        寡黙な人物。戦うときは鞘を使い、刀を抜かない。大切なことをすぐに忘れてしまう。
+  - from: penacony-2
+    # HoYoWiki の所属が「鳩たちの中の猫 - 墓場を往く死の影」のクリアで自滅者に変わる（ロード画面 Ver.2.1）
+    text:
+      ja: |
+        実は、「虚無」の星神IXの影から戻ってきた自滅者である。
+  - from: penacony-3
+    # penacony-3「列車大強盗」で確かめた（ローカルの wikiwiki の写し）。penacony-1・2 では、アベンチュリンの推測として「使令」の語が出るだけ
+    text:
+      ja: |
+        「虚無」の使令である。
+related: [galaxy-rangers, self-annihilator, emanator, ix, nihility]
+match:
+  mode: strict   # 2文字の名前。ふつうの言葉（よみ）とも重なる

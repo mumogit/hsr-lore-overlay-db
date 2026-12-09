@@ -1,0 +1,98 @@
+# 用語DBのリリース（docs/design.md の7章）。main に用語・段階・スキーマ・DbBuilder の変更が入ったら、
+# 検証してから GitHub Releases にリリースを作る。アプリは releases/latest/download/manifest-v1.json を取る。
+# 検証に通らないとき、前のリリースから段階・用語の id が消えているとき（removed.yaml に書いた id を除く）、版が大きくなっていないときはリリースしない。
+name: release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "terms/**"
+      - "stages.yaml"
+      - "schema/**"
+      - "tools/DbBuilder/**"
+  # 試すための手動の実行（Actions の画面の「Run workflow」、または gh workflow run release.yml --ref main）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# リリースは1つずつ作る（後から始まった実行は、前の実行が終わるまで待つ）
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  release:
+    # 手動の実行でも、main 以外からはリリースしない
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      # 書き出す言語。言語を足すときは、ここと validate.yml の LANGUAGES に足す（例: ja,en）
+      LANGUAGES: ja
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      # validate.yml の同じステップと同じ選び方にする
+      - name: 前のリリースを取る
+        id: previous
+        run: |
+          # タグが db- で始まるリリースのうち、一番新しいもの。db_version は桁数が固定なので、文字列の順で新旧が決まる
+          tag=$(gh release list --exclude-drafts --limit 1000 --json tagName \
+            --jq '[.[].tagName | select(startswith("db-"))] | sort | last // ""')
+          if [ -z "$tag" ]; then
+            echo "前のリリースはありません。最初のリリースなので、比べずに進みます"
+            exit 0
+          fi
+          echo "前のリリース: $tag"
+          gh release download "$tag" --pattern '*.json' --dir "$RUNNER_TEMP/previous"
+          echo "dir=$RUNNER_TEMP/previous" >> "$GITHUB_OUTPUT"
+
+      - name: 検証してリリース用のファイルを作る
+        env:
+          PREVIOUS_DIR: ${{ steps.previous.outputs.dir }}
+        run: |
+          db_version=$(date -u +%Y.%m.%d.%H%M)
+          args=(--release --lang "$LANGUAGES" --db-version "$db_version" --out "$RUNNER_TEMP/release")
+          if [ -n "$PREVIOUS_DIR" ]; then
+            args+=(--previous "$PREVIOUS_DIR")
+          fi
+          dotnet run --project tools/DbBuilder -c Release -- "${args[@]}"
+          echo "DB_VERSION=$db_version" >> "$GITHUB_ENV"
+
+      - name: manifest と添付するファイルを照合する
+        working-directory: ${{ runner.temp }}/release
+        run: |
+          if ! jq -e --arg v "$DB_VERSION" '.db_version == $v' manifest-v*.json > /dev/null; then
+            echo "::error::manifest の db_version が $DB_VERSION ではありません"
+            exit 1
+          fi
+          jq -r '.files[] | [.name, (.size | tostring), .sha256] | @tsv' manifest-v*.json |
+            while IFS=$'\t' read -r name size sha256; do
+              actual_size=$(stat -c %s "$name")
+              actual_sha256=$(sha256sum "$name" | cut -d ' ' -f 1)
+              if [ "$actual_size" != "$size" ] || [ "$actual_sha256" != "$sha256" ]; then
+                echo "::error::$name が manifest と合いません（manifest: $size バイト $sha256、実際: $actual_size バイト $actual_sha256）"
+                exit 1
+              fi
+              echo "$name: $size バイト、SHA-256 $sha256（manifest と一致）"
+            done
+
+      - name: リリースを作る
+        run: |
+          gh release create "db-$DB_VERSION" "$RUNNER_TEMP"/release/*.json \
+            --target "$GITHUB_SHA" \
+            --title "用語DB $DB_VERSION" \
+            --notes "用語DBの自動リリース（db_version $DB_VERSION、コミット $GITHUB_SHA）" \
+            --latest

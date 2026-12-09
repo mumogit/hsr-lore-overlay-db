@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: sigonia
+category: place
+name:
+  ja: ツガンニヤ
+stages:
+  - from: penacony-1
+    # 物語で名前が出るのは penacony-1「優しさという名の夜」（アベンチュリンの血筋として。ローカルの wikiwiki の写しで確かめた）。中身はアベンチュリンのロード画面から
+    text:
+      ja: |
+        デネス、プルーチェン、ドナウの3つの星系に接する、主のいない星域。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典はアベンチュリンのロード画面）
+    text:
+      ja: |
+        惑星ツガンニヤ-IVには、先住民のエヴィキン人が暮らしていた。
+related: [avgin, aventurine]

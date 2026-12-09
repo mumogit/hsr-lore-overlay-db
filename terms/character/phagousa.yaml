@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Phagousa（HoYoWiki 英語版の「星座の声」）。二つ名「満たされた杯」は "Chalice of Plenty"
+id: phagousa
+category: character
+name:
+  ja: ファジェイナ
+aliases:
+  ja:
+    - 「満たされた杯」
+stages:
+  - from: amphoreus-4
+    # 名前は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-4（ファジェイナの秘術の霊水の門）で確かめた。ほかは HoYoWiki の「星座の声」から
+    text:
+      ja: |
+        海と嵐、蜜の酒「メーレ」と宴を司るタイタンで、「満たされた杯」と呼ばれる。
+        その祝福を受けた浴場は、身を清めるとされる。
+  - from: amphoreus-6
+    text:
+      ja: |
+        セイレンスは、ファジェイナの眷属で、「海洋」の火種を持つ黄金裔である。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        支柱の三タイタンの1柱で、ジョーリアとは仲が悪い。
+related: [hysilens, styxia, marmoreal-palace, three-titans-of-foundation, titan-ocean, georios]

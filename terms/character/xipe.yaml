@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Xipe（HoYoWiki の英語版の星神の一覧で確認）
+# 表記: HoYoWiki の日本語版は「シぺ」（「ぺ」がひらがな）の所と「シペ」の所がある。誤記とみて「シペ」にした
+id: xipe
+category: character
+name:
+  ja: シペ
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「調和」の運命を司る星神。
+  - from: penacony-3
+    # 段階: 「秩序」と「調和」の関係は、運命の用語（order）と同じく penacony-3 に置いた（メンテナの判断）。
+    #       この関係が語られる節は確かめていない
+    text:
+      ja: |
+        「秩序」の星神エナをのみ込み、一つになったとされる。
+related: [harmony, aeon, ena, the-family]
+match:
+  mode: strict   # 2文字の名前（報告に書いた）

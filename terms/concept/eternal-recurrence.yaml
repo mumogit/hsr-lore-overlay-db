@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eternal Recurrence（HoYoWiki 英語版の記録 "Experimental Records of δ-me13 (Part III)" ほか）
+id: eternal-recurrence
+category: concept
+name:
+  ja: 永劫回帰
+stages:
+  - from: amphoreus-5
+    # 開拓探遊「永劫回帰」の名で出る。回の数（第23570000回目など）も 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5
+    text:
+      ja: |
+        オンパロスの歴史が、何度もくり返されてきたこと。くり返しの回数は2千万回を超える。
+  - from: amphoreus-7
+    text:
+      ja: |
+        くり返しは3千万回におよぶ。
+related: [amphoreus, cyrene, great-tomb]

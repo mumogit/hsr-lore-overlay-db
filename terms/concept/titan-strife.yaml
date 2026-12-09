@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Strife（HoYoWiki 英語版のモーディスの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-strife
+category: concept
+name:
+  ja: 「紛争」
+stages:
+  - from: amphoreus-1
+    text:
+      ja: |
+        タイタンの司るものの一つで、戦と競い合いを指す。「紛争」のタイタンはニカドリー。
+        その火種も「紛争」の火種と呼ばれる。
+  - from: amphoreus-2
+    text:
+      ja: |
+        モーディスは、「紛争」の火種を持つ黄金裔である。
+related: [titan, nikador, mydei, coreflame]

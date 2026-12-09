@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: asdana
+category: place
+name:
+  ja: アスデナ星系
+aliases:
+  ja:
+    - アスデナ
+stages:
+  - from: penacony-1
+    # 物語で名前が出るのは penacony-2「愚かな国々」（ローカルの wikiwiki の写しで確かめた）。
+    #         ピノコニーの解説（場所がどこか）に名前が出るので、ピノコニーと同じ段階に置いた
+    text:
+      ja: |
+        ピノコニーがある星系。
+related: [penacony]

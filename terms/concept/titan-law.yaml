@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Law（HoYoWiki 英語版のケリュドラの項目の火種）
+# id: タイタンの種類の英語名は一般的な英語なので、前に titan- を付けた（"Titan of Strife" の形）
+id: titan-law
+category: concept
+name:
+  ja: 「法」
+stages:
+  - from: amphoreus-1
+    # 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1で確かめた
+    text:
+      ja: |
+        タイタンの司るものの一つで、法と公正を指す。「法」のタイタンはタレンタム。
+        その火種は「法」の火種と呼ばれ、すでに創世の渦心に返されている。
+  - from: amphoreus-6
+    # 「法」の黄金裔ケリュドラは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-6
+    text:
+      ja: |
+        「法」の火種を持つ黄金裔は、ケリュドラである。
+related: [titan, talanton, cerydra, coreflame]

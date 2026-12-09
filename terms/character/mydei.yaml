@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mydei（HoYoWiki 英語版のキャラクターの一覧）
+id: mydei
+category: character
+name:
+  ja: モーディス
+aliases:
+  ja:
+    - text: メデイモス   # HoYoWiki の「フルネーム」の欄（英語 Mydeimos）
+      from: amphoreus-2   # 正体として明かされる amphoreus-2「玉座よ、長年の孤独を終わらせよう」
+stages:
+  - from: amphoreus-1
+    text:
+      ja: |
+        黄金裔の一人。
+  - from: amphoreus-2
+    # 先王を倒して王権を得たことは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた
+    #（物語が始まる前の身の上。CONTRIBUTING.md の「内容」の決まり）
+    text:
+      ja: |
+        正体は、滅んだ国クレムノスの王子で、「不死のメデイモス」と呼ばれる。タイタン・
+        ニカドリーの使命を継ぐ、「紛争」の火種を持つ黄金裔。父である先王を倒して、
+        王権を得た。
+  - from: amphoreus-5
+    text:
+      ja: |
+        「最後のクレムノス人」「国なき君主」とも呼ばれる。
+related: [castrum-kremnos, nikador, titan-strife]

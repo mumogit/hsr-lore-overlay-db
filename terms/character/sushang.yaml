@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: sushang
+category: character
+name:
+  ja: 素裳
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の雲騎軍で訓練を受けている新兵。家に伝わる剣を携えている。
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        大道芸人の桂乃芬とは親友で、「桂乃芬」という仙舟での名前を付けた。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、この事実に出てくる仙舟「曜青」が初めて出る幕間の最後の段階に置いた。
+    #       キャラクターの紹介文から
+    text:
+      ja: |
+        仙舟「曜青」の生まれ。
+related: [cloud-knights, guinaifen, xianzhou-yaoqing]
+match:
+  mode: strict   # 2文字の固有の名前

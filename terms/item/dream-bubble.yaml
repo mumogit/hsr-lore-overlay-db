@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dream-bubble
+category: item
+name:
+  ja: 夢の泡
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        夢の中で使う、仮想現実を体験するための装置。夢境の店で売られている。
+related: [dreamscape]

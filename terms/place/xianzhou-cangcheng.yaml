@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: xianzhou-cangcheng
+category: place
+name:
+  ja: 仙舟「蒼城」
+aliases:
+  ja:
+    - 蒼城
+stages:
+  - from: luofu-3
+    # 段階: 名前が出る段階を確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        九つあった仙舟の一つ。星暦6300年、「呑界羅睺」に呑み込まれて失われた。
+related: [xianzhou-alliance]
+match:
+  mode: strict   # 別名「蒼城」は2文字の固有の名前

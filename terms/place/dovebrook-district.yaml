@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dovebrook District（HoYoWiki の火花・不死途のキャラクターストーリーを日英で突き合わせて確認。項目の名前ではない）
+id: dovebrook-district
+category: place
+name:
+  ja: 鳩川区
+aliases:
+  ja:
+    - 鳩川
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園の地区の一つ。シンウィッシュ・マフィアの本部や、仮面の愚者がアジトにする
+        パブ「ワールドエンド」、不死途の探偵事務所などがある。
+related: [synwish-syndicate, worlds-end-tavern, ashveil]
+match:
+  mode: strict   # 別名「鳩川」は2文字の固有の名前

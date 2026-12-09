@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Terravox（HoYoWiki 英語版の書物 "Amphoreus Trailblaze Log: Before the Era Nova"・検索）
+id: terravox
+category: character
+name:
+  ja: 荒笛
+stages:
+  - from: amphoreus-7
+    text:
+      ja: |
+        山の民で、「大地」の半神。丹恒は、荒笛から大地の神権を継いだ。
+related: [mountain-dwellers, titan-earth, dan-heng, georios]
+match:
+  mode: strict   # 2文字の固有の名前

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Phantasmoon（HoYoWiki のパール・緋英のキャラクターストーリーの英語版で確認）
+id: phantasmoon
+category: species
+name:
+  ja: 幻月
+stages:
+  - from: planarcadia-1
+    # 幻月の性質は、書物『世紀末における「幻月」豹変危機』『基礎願力学序説』から。用語が何かを言う部分なので最初の段階に置いた
+    text:
+      ja: |
+        二相楽園の空に浮かぶ笑顔の月。昼も夜も光を注ぎ、その光の下では人々の願いが
+        形を持つ。人々は星神アッハの数多い表情の一つだと考えており、幻月の表情が
+        変わるときには、社会に大きな出来事が起きるといわれる。
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「なんと神聖な笑い声！」で、幻月が幻月遊儀の報酬を告げる）
+    text:
+      ja: |
+        幻月は言葉を話す。
+related: [planarcadia, imagenae, imagenesis, phantasmoon-games, wishpower, yogetsu, aha]
+match:
+  mode: strict   # 2文字の固有の名前

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: six-charioteers
+category: faction
+name:
+  ja: 六御
+stages:
+  - from: interlude-luofu-3
+    # 要確認: 羅浮の機関か、仙舟同盟の機関か（書物は「羅浮六御」、台詞は同盟の上の機関のように語る）
+    text:
+      ja: |
+        仙舟の政の上に立つ機関。重い罪を公に裁く場ともなる。
+related: [vidyadhara-preceptors, xianzhou-alliance]
+match:
+  mode: strict   # 2文字の固有の名前

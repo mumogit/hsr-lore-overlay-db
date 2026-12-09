@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: hanya
+category: character
+name:
+  ja: 寒鴉
+stages:
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の十王司の判官で、「問」の役目を担い、「冥兆天筆」で裁きを下す。
+        同じく判官の雪衣の妹。
+related: [ten-lords-commission, xueyi, huohuo]
+match:
+  mode: strict   # 2文字の固有の名前

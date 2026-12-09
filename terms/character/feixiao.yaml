@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: feixiao
+category: character
+name:
+  ja: 飛霄
+aliases:
+  ja:
+    - 天撃将軍
+    - 大捷将軍
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟「曜青」の将軍で、帝弓七天将の一人。「天撃将軍」の称号を持ち、「大捷将軍」と
+        呼ばれて慕われている。
+  - from: interlude-luofu-3
+    # 「紅月を飲み込んだ」は後編の最後の節の英語版の台詞から
+    text:
+      ja: |
+        「月狂い」の病を抱えており、空に「紅月」が現れると狂気に陥る。かつて紅月を
+        飲み込んだことがある。
+related: [xianzhou-yaoqing, seven-arbiter-generals, borisin, jiaoqiu, moze]
+match:
+  mode: strict   # 2文字の固有の名前

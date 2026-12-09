@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: luminary-wardance
+category: event
+name:
+  ja: 演武典礼
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟同盟の武の催し。各地の仙舟から賓客が集まり、武芸を競う。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        羅浮で開かれる典礼の会場は、競鋒艦である。
+related: [skysplitter, xianzhou-alliance, jing-yuan]

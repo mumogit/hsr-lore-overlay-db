@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: imbibitor-lunae
+category: title
+name:
+  ja: 飲月君
+aliases:
+  ja:
+    - 飲月
+stages:
+  - from: luofu-1
+    # 名前は luofu-1 で出る（ゲームで確認）
+    # luofu-1 の本文はこれで問題ない（ゲームで確認）
+    text:
+      ja: |
+        仙舟「羅浮」に伝わる称号。
+  - from: luofu-2
+    text:
+      ja: |
+        仙舟「羅浮」の龍尊の称号で、代々受け継がれる。不死の神木「建木」を見守る役目を
+        負う。丹恒は、先代の飲月君の生まれ変わりである。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        先代の飲月君・丹楓が起こした乱は「羅浮飲月の乱」と呼ばれる。この乱のあと、
+        持明族の数は減った。
+related: [high-elder, dan-feng, dan-heng, ambrosial-arbor, vidyadhara, long]
+match:
+  mode: strict   # 別名「飲月」は2文字の固有の名前

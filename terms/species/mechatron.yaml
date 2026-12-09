@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mechatron（HoYoWiki のパールのキャラクターストーリーの英語版で確認）
+id: mechatron
+category: species
+name:
+  ja: メカヨロイ
+stages:
+  - from: planarcadia-1
+    # 名前と生まれた時期は、wikiwiki の開拓行路の planarcadia-1（「幻造都市のトポロジー構造」）。
+    #   性質と仕事は、書物『一般教養読本』から。用語が何かを言う部分なので最初の段階に置いた
+    text:
+      ja: |
+        願いの力でできた、ロボットの姿の幻造種。15年ほど前、前回の幻月遊儀のあとに
+        カンパニーのもとで生まれた新しい種である。スターピースカンパニーのオムニックとは
+        別のもので、運搬や治安、機械の管理などの仕事を担う。大型のものは、二相楽園を
+        守る務めにも就いている。
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「スペクタルの社会とその敵」）
+    text:
+      ja: |
+        珠星グループが作っており、大量に作ることのできるただ一つの幻造種である。
+related: [imagenae, pearluxe-corp, pearl, daybreak-squadron]

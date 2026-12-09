@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: scalegorge-waterscape
+category: place
+name:
+  ja: 鱗淵境
+stages:
+  - from: luofu-2
+    text:
+      ja: |
+        仙舟「羅浮」の区域の一つ。持明族の殿である顕龍大雩殿や、いにしえの持明族の
+        廃墟がある。その先に広がる古海の奥には、建木の根「建木の玄根」がある。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        持明族の長老である龍師たちがいる。
+related: [xianzhou-luofu, vidyadhara, dragonvista-rain-hall, ambrosial-arbor, vidyadhara-preceptors]

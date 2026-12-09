@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: warp-trotter
+category: species
+name:
+  ja: 次元プーマン
+# 要確認: 次元プーマンが何かを説明する公式の文を見つけられなかった（HoYoWiki で読めたのは敵の図鑑とトパーズの紹介だけ）。イノシシのような体つきで、おとなしいことは、ピクシブ百科事典の写しだけで確かめた
+# 要確認: 敵としては序章のころから出ているかもしれない。用語としては、カブが出る幕間に置いた
+stages:
+  - from: interlude-jarilo-vi
+    text:
+      ja: |
+        銀河の各地で見かける、イノシシのような体つきの小さな生き物。おとなしい
+        性質で、トパーズの相棒のカブも次元プーマンである。
+related: [numby, topaz]

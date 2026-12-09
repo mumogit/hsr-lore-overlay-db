@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: fyxestroll-garden
+category: place
+name:
+  ja: 綏園
+stages:
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の金人巷から入る廃園。
+related: [aurum-alley, ten-lords-commission, heliobus]
+match:
+  mode: strict   # 2文字の固有の名前

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: profnana-primon
+category: character
+name:
+  ja: バナフェッサー・プリモン
+aliases:
+  ja:
+    - プリモン教授
+stages:
+  - from: interlude-penacony
+    text:
+      ja: |
+        原始博士に育てられた研究用の猿。ピノコニー折り紙大学の代理学長「プリモン教授」
+        として振る舞う。
+related: [dr-primitive, paperfold-university]

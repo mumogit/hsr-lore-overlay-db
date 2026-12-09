@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: destruction
+category: concept
+name:
+  ja: 「壊滅」
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        運命の一つで、破壊を司る道。ぶつかり合いや怒り、破壊が、この運命の表れとされる。
+        「壊滅」の運命を司る星神はナヌークで、反物質レギオンはナヌークに従う軍勢とされる。
+        開拓者も、この運命の力を使う。
+related: [antimatter-legion, path, aeon, trailblazer, nanook]

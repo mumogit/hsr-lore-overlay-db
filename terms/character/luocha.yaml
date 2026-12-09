@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: luocha
+category: character
+name:
+  ja: 羅刹
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟の外から来た行商人（殊俗の民）。棺を背負って旅をしており、医術に優れる。
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        羅浮に星核を置いたと仙舟「玉殿」で自白し、鏡流とともに取り調べを受けていた。
+        その自白は偽りで、本当の狙いは雲騎元帥に会い、「繁殖」の星神の亡骸の欠片を
+        使って寿瘟禍祖を討つ策を示すことだった。
+related: [outworlders, jingliu, stellaron, yaoshi, xianzhou-yuque]
+match:
+  mode: strict   # 2文字の固有の名前

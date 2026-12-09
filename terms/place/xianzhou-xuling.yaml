@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: xianzhou-xuling
+category: place
+name:
+  ja: 仙舟「虚陵」
+aliases:
+  ja:
+    - 虚陵
+stages:
+  - from: luofu-3
+    # 段階: 名前が出る段階を確かめられないので、初めて出る惑星の章の最後の段階に置いた。
+    #       アーカイブ（仙舟「羅浮」「仙舟同盟」の項目）の文から書いた
+    text:
+      ja: |
+        仙舟同盟の6隻の旗艦の一つ。この船にも十王司がある。星暦2600年代のはじめに
+        大きな災害に見舞われたが、各仙舟の救援を受けて立て直した。
+related: [xianzhou-alliance, ten-lords-commission]
+match:
+  mode: strict   # 別名「虚陵」は2文字の固有の名前

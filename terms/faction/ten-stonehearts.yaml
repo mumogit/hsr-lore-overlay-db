@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: ten-stonehearts
+category: faction
+name:
+  ja: 十の石心
+stages:
+  - from: interlude-jarilo-vi
+    # 要確認: 物語で名前が出るのが確かめられたのは penacony-2「墓場を往く死の影」。
+    #         トパーズの所属（最初の段階に残す部分）に合わせて、トパーズが出るこの幕間に置いた
+    text:
+      ja: |
+        スターピースカンパニー「戦略投資部」の部長に直属する精鋭。カンパニーの中での
+        正式な名は「不良資産清算エキスパート」。
+  - from: penacony-2
+    text:
+      ja: |
+        一人一人が、「存護」の力を宿す基石を授かっている。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は HoYoWiki のアーカイブ）
+    text:
+      ja: |
+        戦略投資部の部長はダイヤモンドで、十の石心は部長に抜擢されて
+        基石を授かる。
+  - from: planarcadia-2
+    # 開拓行路の planarcadia-2「スペクタルの社会とその敵」（調査の案）
+    text:
+      ja: |
+        二相楽園の CEO のパールも、その一人である。
+related: [interastral-peace-corporation, cornerstone, topaz, aventurine, jade, diamond, pearl]

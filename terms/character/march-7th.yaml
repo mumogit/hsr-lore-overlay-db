@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: march-7th
+category: character
+name:
+  ja: 三月なのか
+aliases:
+  ja:
+    - text: 三月なのか・巡狩
+      from: interlude-luofu-1   # 「巡狩」の姿。羅浮の幕間の1つ目で出る（ゲームで確認）
+    - text: 霞空のメイデン
+      from: amphoreus-1   # オクヘイマの人々の呼び名。amphoreus-1「異邦の客よ、この世の祈りを聞け」
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星穹列車の乗組員の少女。明るく好奇心旺盛で、カメラで写真を撮るのが好き。
+        宇宙を漂う「恒氷」の中で眠っていたところを列車に救われたが、それ以前の記憶がない。
+        目覚めた日にちなんで「三月なのか」と名乗っている。
+related: [astral-express, dan-heng, trailblazer, preservation, evernight]

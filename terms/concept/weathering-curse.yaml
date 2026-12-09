@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Weathering Curse（HoYoWiki の書物「Weathering Curse Record」〈『「風化の呪い」に関する記録』entry 5292〉で確認）
+id: weathering-curse
+category: concept
+name:
+  ja: 風化の呪い
+stages:
+  - from: planarcadia-2
+    # 名前は wikiwiki の開拓行路の planarcadia-2（「ある壮年芸術家の肖像」）から出る。
+    #   症状は書物『「風化の呪い」に関する記録』から。用語が何かを言う部分なので最初の段階に置いた
+    text:
+      ja: |
+        グラフィエ一族の血筋に代々伝わる病。女性は体が朽ち、肌がひび割れて塵となる。
+        男性は心を蝕まれ、正気を失う。
+  - from: planarcadia-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた。書物『「風化の呪い」に関する記録』から
+    text:
+      ja: |
+        原因には、世界を絵の中に封じた代価、反物質レギオンとの戦いで受けた「壊滅」の
+        侵蝕、遺伝などの説があるが、どれも確かめられていない。
+related: [graphia-family, graphia]

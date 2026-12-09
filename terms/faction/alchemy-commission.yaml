@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: alchemy-commission
+category: faction
+name:
+  ja: 丹鼎司
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の役所の一つで、医療を受け持つ。同じ名前の区域もある。
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        長は「司鼎」と呼ばれ、霊砂が新しくその座に就いた。
+related: [lingsha, dan-shu, disciples-of-sanctus-medicus, jiaoqiu, liusi]

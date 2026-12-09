@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Long（HoYoWiki の英語版の星神の一覧で確認）
+# 表記: HoYoWiki の飲月君・崑岡君などの項目は「龍」とかぎ括弧つきで書く。名前もかぎ括弧つきにした（「龍尊」などに当たらないように）
+id: long
+category: character
+name:
+  ja: 「龍」
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「不朽」の運命を司る星神。
+  - from: luofu-2
+    # 段階: 持明族の用語（vidyadhara）にそろえて luofu-2 に置いた
+    text:
+      ja: |
+        すでに亡く、巨大な龍の姿をしていたとされる。仙舟の持明族は、その末裔とされる。
+related: [permanence, aeon]

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: path
+category: concept
+name:
+  ja: 運命
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星神が歩む道のこと。「開拓」「壊滅」「存護」など、星神ごとに異なる運命がある。
+        人も、ある運命を強く信じて歩むことで、その運命の力を使えるようになる。
+        戦いに加わる仲間たちも、それぞれいずれかの運命に属している。
+related: [aeon, trailblaze, destruction, preservation, abundance, beauty, elation, enigmata, equilibrium, erudition, finality, harmony, nihility, order, permanence, propagation, remembrance, the-hunt, voracity]
+match:
+  mode: strict   # 2文字の言葉。誤検出を減らすため厳密な照合にする

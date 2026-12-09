@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: oak-family
+category: faction
+name:
+  ja: オーク家
+stages:
+  - from: penacony-2
+    text:
+      ja: |
+        ピノコニーを治めるファミリーの家の一つで、政治と管理を受け持ち、ほかの家を
+        率いる。
+related: [five-lineages, the-family, sunday, robin, dewlight-pavilion]

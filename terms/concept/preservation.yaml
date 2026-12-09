@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: preservation
+category: concept
+name:
+  ja: 「存護」
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        運命の一つで、守ることを重んじる道。耐え忍ぶこと、自らを犠牲にすること、
+        守り抜くことが、この運命の表れとされる。「存護」の運命を司る星神はクリフォト。
+        星穹列車の三月なのかも、この運命に属している。
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ヤリーロ-VIの都市ベロブルグは「存護」の加護のもとで築かれたとされ、
+        人々はクリフォトを深く敬っている。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        開拓者も、この運命の力に目覚める。
+related: [qlipoth, path, aeon, march-7th, belobog, trailblazer, interastral-peace-corporation, ten-stonehearts, cornerstone, diamond]

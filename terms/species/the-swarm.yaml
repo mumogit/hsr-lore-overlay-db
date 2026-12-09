@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: the-swarm
+category: species
+name:
+  ja: スウォーム
+stages:
+  - from: interlude-penacony
+    # 物語で名前が確かめられたのは interlude-penacony「アンバナシアのサル」。もっと前に名前が出るかもしれない
+    text:
+      ja: |
+        「繁殖」の星神タイズルスが生んだ、自分を複製し続ける虫の群れ。星神が亡んだ
+        あとも増え続け、巣にした世界に災いをもたらす。
+related: [firefly, glamoth, tayzzyronth, propagation]

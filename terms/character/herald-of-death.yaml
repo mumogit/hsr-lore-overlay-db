@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Herald of Death（HoYoWiki の書物「Clipping of the Herald of Death Incident」〈『「死告魔事件」に関する新聞の切り抜き』〉と、
+#   姫子・旅立ちのキャラクターストーリーを日英で突き合わせて確認）
+id: herald-of-death
+category: character
+name:
+  ja: 死告魔
+real_name:
+  ja:
+    text: マーカス・アンチアリ
+    from: planarcadia-7   # planarcadia-7「人工の楽園、脳髄の地獄」で明かされる（英語 Marcus Antali。書物『マーカス・アンチアリに関するファイル』entry 5306）
+stages:
+  - from: planarcadia-1
+    # wikiwiki の開拓行路の planarcadia-1（「ライバー女子の慎ましやかな魅力」）
+    text:
+      ja: |
+        15年前の血塗られた遊儀に加わった請謁者の一人で、多くの学生や市民の命を奪った
+        殺人鬼。現場に血の手形を残したことから、メディアに「死告魔」と呼ばれた。
+  - from: planarcadia-7
+    # planarcadia-7「人工の楽園、脳髄の地獄」（wikiwiki の開拓行路）。学派のことは書物『マーカス・アンチアリに関するファイル』から
+    text:
+      ja: |
+        本名はマーカス・アンチアリで、博識学会の「完全進化学派」の学者だった。千星シティの
+        ヒーロー「ライトハウス」の正体でもある。
+related: [bloodstained-games, supplicant, dovebrook-district, lighthouse, school-of-evolutionary-perfection, yabuli]

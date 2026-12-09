@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: numby
+category: character
+name:
+  ja: カブ
+stages:
+  - from: interlude-jarilo-vi
+    text:
+      ja: |
+        トパーズの相棒の次元プーマン。富のありかを感じ取ることができ、警備や債権の
+        回収、保険数理までこなす。
+related: [topaz, warp-trotter]
+match:
+  mode: strict   # 2文字の名前。ふつうの言葉（野菜のカブなど）とも重なる（報告に書いた）

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Council of Elders（HoYoWiki 英語版のトリビーの項目）
+id: council-of-elders
+category: faction
+name:
+  ja: 元老院
+stages:
+  - from: amphoreus-1
+    # 元老院と元老カイニスの名は、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1で出る
+    text:
+      ja: |
+        オンパロスの元老たちの集まり。元老カイニスもその一人。
+  - from: amphoreus-4
+    # 粛清者が元老院に属することは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-4 で確かめた
+    text:
+      ja: |
+        暗殺者の集団「粛清者」は、元老院に属する。
+related: [caenis, cleaners, dawncloud]

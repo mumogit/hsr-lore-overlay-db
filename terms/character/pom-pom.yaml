@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: pom-pom
+category: character
+name:
+  ja: パム
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星穹列車の車掌。小さな体で列車の運行や乗客の世話を取り仕切り、
+        乗組員たちからも頼りにされている。列車に強い誇りを持ち、
+        車内の決まりごとには厳しい。
+related: [astral-express]
+match:
+  mode: strict   # 2文字の固有の名前

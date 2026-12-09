@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cleaners（HoYoWiki 英語版のトリビーの項目）
+id: cleaners
+category: faction
+name:
+  ja: 粛清者
+stages:
+  - from: amphoreus-4
+    # 名前は 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） と 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-4「金糸よ、救世主の預言を教え給え」で出る（元老院に属する刺客）。
+    # 代々受け継がれることなどは HoYoWiki の項目から（用語が何かを言う部分なので、最初の段階に置いた）
+    text:
+      ja: |
+        元老院に忠実な暗殺者たち。その名は代々受け継がれる。雲石の天宮などから、
+        黄金裔を見張っている。
+related: [council-of-elders, marmoreal-palace, chrysos-heirs]

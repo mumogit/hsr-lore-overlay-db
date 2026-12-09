@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: gopher-wood
+category: character
+name:
+  ja: ゴフェル
+stages:
+  - from: penacony-5
+    # 名前は penacony-5「去る者は必ず帰る」の英語版の台詞（Mr. Gopher Wood）で確かめた。日本語の名前「ゴフェル」は penacony-finale の文でも確かめた
+    # 要確認: サンデーが子どものころに師事したことは、英語版の台詞だけで確かめた
+    text:
+      ja: |
+        ピノコニーの名士の一人で、サンデーが子どものころに師事した人物。
+  - from: penacony-finale
+    # penacony-finale「2つに分かれた夢」の文（「夢の主」ゴフェル）で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        ファミリーの夢の主である。
+related: [sunday, dreammaster, oak-family]

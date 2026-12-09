@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 要確認: 英語の公式名（Sugilite とみられるが、HoYoWiki の英語版で確かめていない。id は英語の宝石の名前で付けた）
+id: sugilite
+category: character
+name:
+  ja: スギライト
+stages:
+  - from: interlude-planarcadia
+    # 幕間「見知らぬインフルエンサーからの挑戦」「チャレンジ終了、そして…」（wikiwiki の開拓行路）
+    text:
+      ja: |
+        十の石心の一人で、基石は「接収」の杉石。十の石心の審査を務めている。
+related: [ten-stonehearts, interastral-peace-corporation, cornerstone]

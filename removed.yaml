@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=schema/removed.schema.json
+#
+# 一度リリースしたあとで消した段階・用語の id の一覧（docs/design.md の7章）。
+# 前のリリースにあった id が消えていると、自動チェックはエラーにする。ここに書いた id だけは、消えていてもエラーにしない。
+# - 消すかどうかはメンテナが決める。段階を消すと、その段階を進行度にしていたユーザーには、アプリが進行度を聞き直す
+# - 書いた行は消さない。消した id を別の意味で使い直すと、自動チェックはエラーにする
+# - kind は stage（段階）か term（用語）。date は消した日、reason は消した理由
+
+- id: underworld
+  kind: term
+  date: 2026-12-07
+  reason: 「上層部」を用語にしないのに合わせて、「下層部」も用語にしないことにした
+
+- id: interlude-holy-grail
+  kind: stage
+  date: 2026-12-07
+  reason: コラボの幕間（「美しき夢と聖杯」）は、進行度の段階に含めないことにした

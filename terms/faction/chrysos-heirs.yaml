@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chrysos Heirs（HoYoWiki 英語版の検索・地名の項目 entry 3385）
+id: chrysos-heirs
+category: faction
+name:
+  ja: 黄金裔
+stages:
+  - from: amphoreus-1
+    # 火種を返した黄金裔が半神になることは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた
+    text:
+      ja: |
+        オンパロスの英雄たち。タイタンを倒して火種を取り戻し、世界を救うことを使命と
+        する。オクヘイマに集まり、その指導者はアグライアである。火種を創世の渦心に
+        返した黄金裔は半神となり、そのタイタンの務めを代わりに担う。
+related: [titan, coreflame, demigod, flame-chase-journey, okhema, aglaea]

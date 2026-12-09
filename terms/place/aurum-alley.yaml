@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: aurum-alley
+category: place
+name:
+  ja: 金人巷
+stages:
+  - from: luofu-3
+    text:
+      ja: |
+        仙舟「羅浮」の区域の一つ。
+  - from: interlude-luofu-1
+    text:
+      ja: |
+        廃園の綏園へは、ここから入る。
+related: [xianzhou-luofu, fyxestroll-garden, guinaifen]

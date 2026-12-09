@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dreamflux-reef
+category: place
+name:
+  ja: ドリームリーフ
+stages:
+  - from: penacony-3
+    text:
+      ja: |
+        ファミリーが作った美しい夢境の外、ファミリーの目の届かない原始の夢境にある
+        記憶域。ファミリーは、ここを「悪夢」と呼ぶ。
+related: [memory-zone, dreamscape, the-family, misha]

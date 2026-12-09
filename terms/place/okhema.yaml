@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Okhema（HoYoWiki 英語版の地名の項目 entry 3385）
+id: okhema
+category: place
+name:
+  ja: オクヘイマ
+aliases:
+  ja:
+    - 「永遠の聖都」
+    - text: 「黄昏に沈む城」
+      from: amphoreus-4   # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） の amphoreus-4「黎明よ、万象の終焉に輝きを」の場所の欄
+stages:
+  - from: amphoreus-1
+    # ケファレの名は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で出る
+    text:
+      ja: |
+        オンパロスの聖なる都市で、「永遠の聖都」と呼ばれる。永い夜に包まれたオンパロスで、
+        ただ一つ昼が続く地。黄金裔が集まる地で、その指導者アグライアが治めている。
+        宮殿の雲石の天宮や、雲石市場がある。世を背負うタイタン・ケファレを崇める。
+  - from: amphoreus-4
+    text:
+      ja: |
+        「黄昏に沈む城」とも呼ばれるようになる。
+related: [amphoreus, aglaea, chrysos-heirs, marmoreal-palace, kephale]

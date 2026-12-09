@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: dan-heng
+category: character
+name:
+  ja: 丹恒
+aliases:
+  ja:
+    - text: 丹恒・飲月
+      from: luofu-2   # 持明族の本来の姿。luofu-2 で明かされる（調査の案）
+    - text: 丹恒・騰荒
+      from: amphoreus-7   # 「大地」の神権を継いだ姿。amphoreus-7「大地よ、万物の苦を背負え」（調査の案）
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星穹列車の乗組員の青年で、列車の護衛を務める。口数が少なく冷静で、
+        槍を手に戦う。
+  - from: luofu-1
+    # 要確認: 「追われた身」は英語版の台詞の exiled から。日本語の言い方
+    text:
+      ja: |
+        故郷は仙舟「羅浮」で、羅浮を追われた身である。星核ハンターの刃とは因縁がある。
+  - from: luofu-2
+    text:
+      ja: |
+        持明族の龍尊・飲月君の生まれ変わりで、前世では建木を見張る務めを負っていた。
+        前世の力を受け入れて、持明族の本来の姿「丹恒・飲月」になることができる。
+  - from: amphoreus-7
+    text:
+      ja: |
+        「大地」の神権を継ぐ黄金裔としての姿「丹恒・騰荒」も持ち、「大地」の火種を守る。
+related: [astral-express, march-7th, trailblazer, blade, dan-feng, imbibitor-lunae, vidyadhara, xianzhou-luofu, terravox, titan-earth, georios]
+match:
+  mode: strict   # 2文字の固有の名前

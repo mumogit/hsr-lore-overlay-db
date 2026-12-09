@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: jade
+category: character
+name:
+  ja: ジェイド
+stages:
+  - from: penacony-2
+    # 物語で名前が出るのは penacony-2「すべての悲しい物語」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        スターピースカンパニー「戦略投資部」の高級幹部で、十の石心の一人。基石は
+        「貸付の翡翠」。冷たく優雅な貸金業者で、人の心を読むのが得意。趣味で
+        「ポーンショップヒスイ」という質屋を営む。
+related: [ten-stonehearts, cornerstone, interastral-peace-corporation, topaz, aventurine]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: alfalfa-family
+category: faction
+name:
+  ja: ルーサン家
+stages:
+  - from: penacony-4
+    # 物語で名前が出るのは penacony-4「征服されざる者」（当主のオーディとともに。ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        ピノコニーを治めるファミリーの五大クランの一つで、市場や競売、交易、通貨の
+        発行など、経済を受け持つ。当主はオーディ。
+related: [five-lineages, the-family]

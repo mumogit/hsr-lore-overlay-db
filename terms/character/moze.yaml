@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: moze
+category: character
+name:
+  ja: モゼ
+stages:
+  - from: interlude-luofu-3
+    text:
+      ja: |
+        仙舟「曜青」の影護衛。
+related: [xianzhou-yaoqing, feixiao]
+match:
+  mode: strict   # 2文字の固有の名前

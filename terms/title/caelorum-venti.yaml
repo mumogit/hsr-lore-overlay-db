@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: caelorum-venti
+category: title
+name:
+  ja: 天風君
+stages:
+  - from: interlude-luofu-3
+    # 段階: 名前が出る段階を確かめられないので、この龍尊の仙舟（曜青）が初めて出る幕間の最後の段階に置いた。
+    #       アーカイブの文から書いた
+    text:
+      ja: |
+        仙舟「曜青」の龍尊の称号。応龍の伝承を受け継ぎ、風と雷を操り、「胎動する月」を
+        見守る。先代の天風君は、忌み物の砦獣「百腕」を倒した。丹楓の罪を、死罪では
+        なく脱鱗輪廻の刑にしたのは、天風君と仙舟同盟の決議による。
+related: [high-elder, xianzhou-yaoqing, dan-feng]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Supplicant（HoYoWiki の火花・姫子・旅立ちのキャラクターストーリーを日英で突き合わせて確認。項目の名前ではない）
+id: supplicant
+category: title
+name:
+  ja: 請謁者
+stages:
+  - from: planarcadia-1
+    # wikiwiki の開拓行路の planarcadia-1（「幻月は慈悲深き女王」「幻造都市のトポロジー構造」）
+    text:
+      ja: |
+        二相楽園で行われる「幻月遊儀」に加わる者の呼び名。古い仮面をかぶった8人が
+        請謁者となり、人々の注目から願力を集めて競い合う。
+related: [phantasmoon-games, herald-of-death, wishpower]

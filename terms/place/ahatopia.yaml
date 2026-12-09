@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ahatopia（HoYoWiki のパール・緋英のキャラクターストーリーの英語版で確認）
+id: ahatopia
+category: place
+name:
+  ja: アハトピア
+stages:
+  - from: planarcadia-1
+    # 名前は wikiwiki の第五章の planarcadia-1 の導入文から出る。星の名であることは、開拓行路の planarcadia-4
+    #   （「アハトピアに墜落」「星の奥底」）から。海と海流のことは書物『一般教養読本』から。用語が何かを言う部分なので最初の段階に置いた
+    text:
+      ja: |
+        二相楽園がある星。海に囲まれ、海流が星の全域を巡っている。
+  - from: planarcadia-4
+    # wikiwiki の開拓行路の planarcadia-4（「終わりの幻想」「世界に別れを告げる最善策」）
+    text:
+      ja: |
+        燼土時代の終わりに、星ごと絵の中に描き写された。星の内部には「貪慾」が封じられて
+        いる。
+related: [planarcadia, world-in-canvas, graphia]

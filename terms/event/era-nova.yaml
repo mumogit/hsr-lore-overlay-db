@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Era Nova（HoYoWiki の書物「オンパロス開拓日誌・再創世の前に」の英語版の題 "Before the Era Nova"）
+id: era-nova
+category: event
+name:
+  ja: 再創世
+aliases:
+  ja:
+    - 再創紀   # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） の amphoreus-4 で「再創世」と同じものを指して使われる
+stages:
+  - from: amphoreus-1
+    # 「再創紀」の名と、火種を創世の渦心に返すことは、開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた。
+    # 「再創世」の表記が出るのは amphoreus-4
+    text:
+      ja: |
+        黄金裔が火を追う旅で目指す、世界を新しく創り直すこと。タイタンの火種をすべて
+        取り戻し、創世の渦心に返すことで成るとされる。
+  - from: amphoreus-3
+    # 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3で確かめた
+    text:
+      ja: |
+        火種を背負う黄金裔は新しい世界のタイタンとなり、「世負い」のタイタンがその記憶
+        をもとに新しい世界を築くとされる。
+related: [coreflame, deliverer, vortex-of-genesis, titan]

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Astropolis（HoYoWiki の項目「千星シティ（地名）」entry 10234 の日英）
+id: astropolis
+category: place
+name:
+  ja: 千星シティ
+stages:
+  - from: planarcadia-6
+    # 名前は planarcadia-6「なぜ、すべてが消滅しなかったのか」で出る（wikiwiki の開拓行路）。
+    # 何かを言う部分は、HoYoWiki の遺物の説明と Ver.4.5 の告知（英語）から
+    text:
+      ja: |
+        スターピースカンパニーの本拠地で、カンパニーの事業の中心。次元界オーブの中に
+        封じられた「スターピースエンターテインメント」の巨大な本部で、多くのスターを
+        生んだメディアの都として、宇宙じゅうに娯楽を届けている。銀河の交易の使節や
+        富豪が訪れる保養地でもある。治安は千星ガードが守り、ヒーローのライトハウスが
+        いる。
+  - from: planarcadia-7
+    # planarcadia-7「人工の楽園、脳髄の地獄」（wikiwiki の開拓行路）と Ver.4.6 の告知（英語）
+    text:
+      ja: |
+        街の中では願力が循環しており、幻造種も暮らす。千星シティの幻造種は、すべて
+        生命科学研究院から生まれたとされる。
+related: [interastral-peace-corporation, lodestar-tower, life-sciences-institute, lighthouse, arita, planarcadia]

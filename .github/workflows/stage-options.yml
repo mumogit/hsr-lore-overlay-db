@@ -1,0 +1,79 @@
+# 段階の選択肢の作り直し（docs/design.md の10章）。main の stages.yaml が変わったら、
+# Issue のフォーム（.github/ISSUE_TEMPLATE/*.yml）の段階の選択肢と、Google フォーム（メンテナの Apps Script）が読む
+# requests/stage-options.json を作り直し、変わっていれば PR にする（ブランチは request/stage-options。自動でマージはしない）。
+# この PR は GITHUB_TOKEN で作るので validate は承認待ちになり自動では動かないが、変えるのはフォームと一覧だけで、用語DBの中身は変えない
+# （承認されずに残った validate の実行は、PR を閉じたときに request-cleanup.yml が消す）。
+name: stage-options
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "stages.yaml"
+      - ".github/ISSUE_TEMPLATE/**"
+      - "requests/**"
+      - "tools/RequestTool/**"
+  # 試すための手動の実行（Actions の画面の「Run workflow」、または gh workflow run stage-options.yml --ref main）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: stage-options
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BRANCH: request/stage-options
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      DOTNET_NOLOGO: "true"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "true"
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: 段階の選択肢を作り直す
+        run: dotnet run --project tools/RequestTool -c Release -- stage-options
+
+      - name: 変わっていれば PR にする
+        run: |
+          if [ -z "$(git status --porcelain --untracked-files=all -- .github/ISSUE_TEMPLATE requests)" ]; then
+            echo "段階の選択肢は今のままでよいので、PR は作りません"
+            exit 0
+          fi
+          git switch -c "$BRANCH"
+          git add -- .github/ISSUE_TEMPLATE requests
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "段階の選択肢を stages.yaml に合わせる（Actions）"
+          # このブランチは Actions だけが使う。前の PR がまだあれば、作り直した中身で上書きする
+          git push --force origin "refs/heads/$BRANCH"
+          existing=$(gh pr list --head "$BRANCH" --state open --json url --jq '.[0].url // ""')
+          if [ -n "$existing" ]; then
+            echo "前の PR を更新しました: $existing"
+            exit 0
+          fi
+          printf '%s\n' \
+            "\`stages.yaml\` が変わったので、Actions（stage-options.yml）が段階の選択肢を作り直しました。" \
+            "" \
+            "- Issue のフォーム（\`.github/ISSUE_TEMPLATE/add.yml\`・\`edit.yml\`・\`stage.yml\`・\`report.yml\`）の段階の選択肢" \
+            "- Google フォームの Apps Script が読む一覧（\`requests/stage-options.json\`）" \
+            "" \
+            "用語DBの中身（\`terms/\`・\`stages.yaml\`）は変えていないので、リリースのきっかけにはなりません。" \
+            "マージすると、Issue のフォームに新しい段階が出ます。Google フォームの選択肢は、Apps Script で作り直してください。" > "$RUNNER_TEMP/pr-body.md"
+          gh pr create --base "$DEFAULT_BRANCH" --head "$BRANCH" \
+            --title "段階の選択肢を stages.yaml に合わせる" --body-file "$RUNNER_TEMP/pr-body.md"

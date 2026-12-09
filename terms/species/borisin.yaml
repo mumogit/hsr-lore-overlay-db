@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: borisin
+category: species
+name:
+  ja: 歩離人
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟同盟の最も古い大敵で、豊穣の民の主な一角をなす種族。首領（「戦首」）は呼雷。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    text:
+      ja: |
+        狐族と祖先を同じくする。長命種の中でも治癒の力が抜きん出ており、「月狂い」と
+        呼ぶ、姿を変える力を持つ。仙舟とは3度の大きな戦争を起こしてきた。
+related: [hoolay, foxian, denizens-of-abundance, xianzhou-yaoqing, feixiao]

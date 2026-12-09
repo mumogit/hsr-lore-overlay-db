@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: clockie
+category: character
+name:
+  ja: クロックボーイ
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        ピノコニーで人気のキャラクター。黄金の刻のクロックボーイ広場に像がある。
+  - from: penacony-2
+    # penacony-2「愚かな国々」で確かめた（ローカルの wikiwiki の写し）
+    text:
+      ja: |
+        ピノコニーの歴史をもとに作られたキャラクターである。
+  - from: interlude-penacony
+    text:
+      ja: |
+        時計屋が生み出した漫画のキャラクターである。
+related: [watchmaker, clock-studios-theme-park, golden-hour, misha]

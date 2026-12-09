@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: herta
+category: character
+name:
+  ja: ヘルタ
+aliases:
+  ja:
+    - text: マダム・ヘルタ
+      from: amphoreus-1   # HoYoWiki のキャラクター名。amphoreus-1「魔女の科学的余剰」（調査の案）
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の主で、天才クラブの会員（#83）。名高い天才だが、
+        自分の興味のあること以外には関心を示さない気まぐれな人物として知られる。
+        ステーションの運営はアスターら研究員に任せており、本人は人形の姿で
+        人前に現れる。天才クラブの仲間とともに「模擬宇宙」を開発した。
+  - from: amphoreus-1
+    text:
+      ja: |
+        「魔女」とも呼ばれる。ヌースへの謁見の実験を続けている。
+related: [herta-space-station, genius-society, asta, ruan-mei, screwllum, nous]

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: cloudford
+category: place
+name:
+  ja: 流雲渡し
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の区域の一つで、港がある。
+related: [xianzhou-luofu, starskiff]

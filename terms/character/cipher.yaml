@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cipher（HoYoWiki 英語版のキャラクターの一覧）
+# 別名「ニャンコ」は、ふつうの言葉と同じ形なので入れていない（CONTRIBUTING.md の「別名」の決まり）
+id: cipher
+category: character
+name:
+  ja: サフェル
+aliases:
+  ja:
+    - セファリア   # HoYoWiki の「フルネーム」の欄（英語 Cifera）
+    - 怪盗ニャンコ
+stages:
+  - from: amphoreus-3
+    # 「詭術」の半神であることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3 で確かめた
+    text:
+      ja: |
+        オンパロスでいちばん名高い怪盗。「詭術」のタイタン・ザグレウスの神権を継いだ
+        半神で、「ザグレウスの半神」と呼ばれる。
+  - from: amphoreus-4
+    # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） の amphoreus-4「石板よ、なぜ灯火に耳を傾けない」で確かめた
+    text:
+      ja: |
+        タイタン・ケファレの火種を守っていた。
+  - from: amphoreus-5
+    text:
+      ja: |
+        都市国家ドロスの出身。
+related: [zagreus, dolos, titan-trickery, demigod]

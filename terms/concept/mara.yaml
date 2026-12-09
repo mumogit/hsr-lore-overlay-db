@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: mara
+category: concept
+name:
+  ja: 魔陰
+aliases:
+  ja:
+    - 魔陰の身
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟の長命の人々が、長く生きるうちに理性を失い、狂気に堕ちてしまう症状。
+        この状態に陥った者を「魔陰の身」と呼ぶ。
+  - from: luofu-2
+    text:
+      ja: |
+        長命種は魔陰に侵されやすい。薬王秘伝は、人々を魔陰の身に陥れて羅浮に広めていた。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        魔陰の身を捕らえるのは、十王司の役目である。
+related: [long-life-species, xianzhou-natives, ten-lords-commission, disciples-of-sanctus-medicus]
+match:
+  mode: strict   # 2文字の固有の言葉

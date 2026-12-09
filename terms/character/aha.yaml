@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aha（HoYoWiki の英語版の星神の一覧で確認）
+id: aha
+category: character
+name:
+  ja: アッハ
+stages:
+  - from: herta-space-station
+    # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
+    text:
+      ja: |
+        「愉悦」の運命を司る星神。
+  - from: planarcadia-1
+    text:
+      ja: |
+        二相楽園は、アッハの祝福を受けた世界とされる。
+  - from: planarcadia-6
+    # 虚照の正体が明かされる段階。wikiwiki の開拓行路の planarcadia-6 の最後の節「神話の哲学と正義のゲーム」（確かめた）
+    text:
+      ja: |
+        二相楽園の漫画家・虚照の正体は、アッハ――少なくともその一部である。
+related: [elation, aeon, masked-fools, planarcadia, phantasmoon, phantasmoon-games, nihilux]

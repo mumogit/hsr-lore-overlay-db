@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: kafka
+category: character
+name:
+  ja: カフカ
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        星核ハンターの一員の女性。主人公の体に星核を埋め込んだ人物だが、その目的や、
+        なぜ主人公を選んだのかはわかっていない。
+related: [stellaron-hunters, stellaron, silver-wolf, trailblazer, blade]

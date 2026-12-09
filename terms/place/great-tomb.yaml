@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Great Tomb（HoYoWiki 英語版の開拓クエスト "Great Tomb, Hide the Secrets of Incarnations"
+#   ＝「大墓、輪廻の秘密を隠して」）
+id: great-tomb
+category: place
+name:
+  ja: 大墓
+aliases:
+  ja:
+    - 無名のタイタンの大墓   # amphoreus-8 の場所の欄の表記
+stages:
+  - from: amphoreus-7
+    text:
+      ja: |
+        名のないタイタンの墓。奥には「デミウルゴス・マトリクス」がある。
+related: [titan, cyrene, eternal-recurrence]
+match:
+  mode: strict   # 2文字の固有の名前

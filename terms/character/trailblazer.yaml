@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: trailblazer
+category: character
+name:
+  ja: 開拓者
+aliases:
+  ja:
+    - text: 開拓者・愉悦
+      from: planarcadia-3   # 運命の姿の名前は別名にしない決まりの例外。Ver.4.2
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        物語の主人公で、名前はプレイヤーが決める。宇宙ステーション「ヘルタ」で
+        目覚めるより前の記憶を持たない。体には、星核ハンターのカフカによって
+        星核が埋め込まれている。「壊滅」の運命の力を使う。星穹列車の乗組員とともに
+        星々を旅している。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        「存護」の運命の力にも目覚め、「壊滅」と「存護」の二つの運命を
+        使い分けられるようになる。
+  - from: amphoreus-1
+    # 開拓行路の写しの amphoreus-1 で、浮黎に一瞥されミュリオンが現れる（調査の案）
+    text:
+      ja: |
+        「記憶」の運命の道も歩む。浮黎に一瞥されてその道を歩み出した姿で、記憶の精霊
+        「ミュリオン」を召喚して共に戦う。
+  - from: planarcadia-3
+    # 別名「開拓者・愉悦」と同じ段階
+    text:
+      ja: |
+        「愉悦」の運命の道も歩む。
+related: [stellaron, kafka, astral-express, destruction, preservation, remembrance, fuli, elation]

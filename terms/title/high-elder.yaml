@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: high-elder
+category: title
+name:
+  ja: 龍尊
+stages:
+  - from: luofu-2
+    text:
+      ja: |
+        持明族の長で、不朽の星神「龍」の伝承を受け継ぐ者。仙舟「羅浮」の龍尊は
+        「飲月君」と呼ばれ、建木を見守る役目を負う。
+  - from: interlude-luofu-3
+    # 段階: ほかの龍尊のことは確かめられないので、ほかの仙舟が初めて出る幕間の最後の段階に置いた
+    text:
+      ja: |
+        龍尊はほかの仙舟にもおり、それぞれが仙舟に残る「寿禍の跡」を見守っている。
+        曜青の天風君、朱明の炎庭君、方壺の冱淵君、玉殿の崑岡君を合わせて、龍尊は5人いる。
+related: [vidyadhara, imbibitor-lunae, caelorum-venti, ardens-regia, glaciator-marum, mons-grandis, long]
+match:
+  mode: strict   # 2文字の固有の名前

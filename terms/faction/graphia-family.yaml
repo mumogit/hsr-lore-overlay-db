@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Graphia Family（HoYoWiki の書物『グラフィエ一族史』〈History of Graphia Family〉で確認）
+id: graphia-family
+category: faction
+name:
+  ja: グラフィエ一族
+aliases:
+  ja:
+    - グラフィエ家
+stages:
+  - from: planarcadia-1
+    # 一族の成り立ちは、書物『グラフィエ一族史』から。用語が何かを言う部分なので最初の段階に置いた。
+    #   仮面のことは、wikiwiki の開拓行路の planarcadia-1（「機械コピー時代の芸術作品」「幻造アートの基本原理」）
+    text:
+      ja: |
+        幻造の技を体系立てた絵師グラフィエを祖とする一族。血を引く者と、一族のもとで
+        学んだ幻造師たちを合わせて、グラフィエの一族と呼ぶ。一族には、幻月遊儀の仮面が
+        代々伝わる。
+  - from: planarcadia-2
+    # wikiwiki の開拓行路の planarcadia-2（「ある壮年芸術家の肖像」）
+    text:
+      ja: |
+        一族の血筋には「風化の呪い」が代々伝わる。
+related: [graphia, graphia-academy, imagenesis, weathering-curse]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: five-lineages
+category: faction
+name:
+  ja: 五大クラン
+stages:
+  - from: penacony-4
+    # 物語で名前が出るのは penacony-4「征服されざる者」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから
+    text:
+      ja: |
+        ファミリーがピノコニーを治めるための5つの家。夢の主の統率のもと、オーク家が
+        政治と管理、ルーサン家が経済、ハウンド家が警備、アイリス家が文化と娯楽、
+        カタルス家が建設を受け持つ。
+related: [the-family, dreammaster, oak-family, alfalfa-family, bloodhound-family, iris-family, nightingale-family]

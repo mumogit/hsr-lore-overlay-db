@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: School of Evolutionary Perfection（HoYoWiki の書物『マーカス・アンチアリに関するファイル』entry 5306 の日英）
+id: school-of-evolutionary-perfection
+category: faction
+name:
+  ja: 完全進化学派
+stages:
+  - from: planarcadia-7
+    # 名前は planarcadia-7「利他的な遺伝子」で出る（wikiwiki の開拓行路）。学派のことは上の書物から
+    text:
+      ja: |
+        博識学会の学派の一つで、資金難のために活動をやめた。死告魔ことマーカス・
+        アンチアリが属していた。アポリと組んで、二相楽園の幻造種に「豊穣」の血肉を
+        使った。
+related: [intelligentsia-guild, herald-of-death, yabuli, imagenae]

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pearluxe Corp（HoYoWiki の書物『珠星グループ成り上がりの軌跡』〈The Rise of Pearluxe Corp〉で確認）
+id: pearluxe-corp
+category: faction
+name:
+  ja: 珠星グループ
+stages:
+  - from: planarcadia-2
+    text:
+      ja: |
+        二相楽園の企業グループで、パールが率いる。拠点は珠星ビルにある。
+related: [pearl, mechatron, planarcadia]

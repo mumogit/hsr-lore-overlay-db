@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aglaea（HoYoWiki 英語版のキャラクターの一覧）
+id: aglaea
+category: character
+name:
+  ja: アグライア
+stages:
+  - from: amphoreus-1
+    # 半神であること、指先の金糸で世界を感じ取ることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた。
+    # 心の内を見通すことは開拓日誌（amphoreus-1 の範囲の書物）から
+    text:
+      ja: |
+        黄金裔の指導者で、オクヘイマを治める半神。金糸を織り、目ではなく指先の金糸で
+        世界を感じ取る。金糸を通して、人の心の内も見通す。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        タイタン・モネータの「浪漫」の火種を持ち、その一族はモネータの司祭の家系
+        である。トリビーはアグライアの師。
+related: [okhema, chrysos-heirs, mnestia, tribbie, titan-romance, demigod]

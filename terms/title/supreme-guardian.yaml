@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: supreme-guardian
+category: title
+name:
+  ja: 大守護者
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグを治める最高指導者の称号。代々受け継がれてきた地位で、シルバーメインを
+        率い、街の存続に責任を負う。今の大守護者はカカリアで、その養女のブローニャが
+        後継者として育てられている。歴代の大守護者は、ヤリーロ-VIの災いの原因が
+        星核であることを知りながら隠してきた。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        カカリアに代わり、ブローニャが新たな大守護者となる。
+related: [belobog, cocolia, bronya, silvermane-guards]
