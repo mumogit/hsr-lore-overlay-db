@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 申請 #1 から Actions が作った。id は仮。メンテナが英語の公式名を確かめて、id とファイル名を決める
+id: request-1
+category: other   # 要確認: 申請で種類が分からなかったので other に置いた
+name:
+  ja: 公開前の試し
+stages:
+  - from: planarcadia-8
+    text:
+      ja: |
+        公開前の試しの申請です。あとで消します。
