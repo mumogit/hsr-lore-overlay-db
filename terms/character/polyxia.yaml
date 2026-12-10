@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Polyxia（HoYoWiki 英語版の書物 "Pollux's Underworld Postcard" entry 3997）
+# 別名にしなかった理由: 名前は amphoreus-3 でキャストリスの妹として出るので、名前そのものはネタバレではない。タナトスの別名にすると、
+#                       妹として名前が出る場面でタナトスの本文が出てしまうので、単独の用語にした
+id: polyxia
+category: character
+name:
+  ja: ボリュシア
+stages:
+  - from: amphoreus-3
+    # amphoreus-3「安眠の地の花海を歩いて」の中の節 #1〜#9、「渡船よ、ステュクスの向こうへと運べ」#21・#28（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        キャストリスの双子の妹。「死」のタイタン・タナトスになった人で、死竜
+        ボリュクスはその竜の姿である。
+related: [castorice, thanatos, pollux, titan-death]
