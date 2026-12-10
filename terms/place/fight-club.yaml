@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fight Club（HoYoWiki の書物「ボクサー募集広告」entry 772 と、ルカの項目 entry 801 の英語版）
+id: fight-club
+category: place
+name:
+  ja: ファイトクラブ
+stages:
+  - from: jarilo-vi-1
+    # jarilo-vi-1「かくれんぼ」#8・#9、「ルールその8、それが最後の1つ」#1（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
+    text:
+      ja: |
+        ボルダータウンにある格闘の場で、ロボットと戦う試合もある。モグラ党の縄張りにある。
+  - from: jarilo-vi-2
+    # ルカの用語の最初の段階にそろえた。ルカがチャンピオンであることは HoYoWiki のルカの紹介文（entry 801）から
+    text:
+      ja: |
+        ルカが、ここで勝ち続けているチャンピオンである。
+related: [boulder-town, moles, luka]
+match:
+  ocr: false   # ふつうの言葉（ファイトクラブ）と重なる

@@ -14,6 +14,6 @@ stages:
     text:
       ja: |
         上層部と下層部の行き来が封じられていたあいだも、地髄の運搬路だけは動いていた。
-related: [belobog, great-mine]
+related: [belobog, great-mine, geomarrow-development-group]
 match:
   mode: strict   # 2文字の固有の言葉

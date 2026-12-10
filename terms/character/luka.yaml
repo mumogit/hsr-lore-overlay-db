@@ -13,6 +13,6 @@ stages:
         義手のボクサーで、地炎の一員。ベロブルグの下層部、ボルダータウンのファイトクラブのチャンピオンで、
         オレグの弟子。ハンマータウンの鍛冶屋で育った。明るく、細かいことにこだわらない。
         ある防衛戦で片腕を失い、機械の義肢を付けている。
-related: [wildfire, seele, oleg, boulder-town, belobog]
+related: [wildfire, seele, oleg, boulder-town, belobog, fight-club, moltammerville]
 match:
   mode: strict   # 2文字の名前

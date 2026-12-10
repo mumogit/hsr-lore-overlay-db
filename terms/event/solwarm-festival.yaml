@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Solwarm Festival（HoYoWiki の書物「太陽の日の式典に関する取り決め」entry 358 の英語版「Solwarm Festival Celebration Plans」）
+id: solwarm-festival
+category: event
+name:
+  ja: 太陽の日
+stages:
+  - from: interlude-jarilo-vi
+    # interlude-jarilo-vi「フューチャーズマーケット・序」#1（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）。
+    # 春分を祝うことは HoYoWiki のブローニャのボイスから
+    text:
+      ja: |
+        ベロブルグの祝日で、春分を祝う。
+related: [belobog, bronya]

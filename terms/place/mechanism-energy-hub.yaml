@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mechanism Energy Hub（HoYoWiki の「古写真：機関エネルギー中枢」entry 1021 の英語版「Old Photo: Mechanism Energy Hub」）
+id: mechanism-energy-hub
+category: place
+name:
+  ja: 機関エネルギー中枢
+stages:
+  - from: jarilo-vi-2
+    # jarilo-vi-2「アイドルを創ることなかれ」#4・#5（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
+    text:
+      ja: |
+        シルバーメイン禁区全体にエネルギーを送る施設。警備が厳しく、暗号キーがないと入れない。
+related: [silvermane-guard-restricted-zone]

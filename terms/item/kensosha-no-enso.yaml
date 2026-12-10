@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: kensosha-no-enso
+category: item
+name:
+  ja: 建創者の炎槍
+stages:
+  - from: jarilo-vi-2
+    # jarilo-vi-2「過去の道は閉ざされた」#9（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
+    text:
+      ja: |
+        開拓者が「運命の狭間」で手にする、炎の槍。
+related: [trailblazer, qlipoth, architects]

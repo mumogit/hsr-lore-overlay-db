@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Geomarrow Development Group（HoYoWiki の敵「スヴァローグ」entry 94 の英語版の説明。日本語版の同じ所は「地髄開拓団」）
+id: geomarrow-development-group
+category: faction
+name:
+  ja: 地髄開拓団
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「「炉心」基地全員への手紙」（HoYoWiki entry 166）と、敵のスヴァローグの説明に出る。本編の節には出ない。
+    #   確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        寒波のあと、地上の地髄の蓄えがすぐに尽きたため、アリサ・ランドの導きで地下へ進むために作られた組織。大守護者に認められて建創者の下部の組織になり、地髄を地上へ運ぶことと、地下に暮らしの場を作ることを務めとした。
+related: [geomarrow, architects, alisa-rand, supreme-guardian, svarog, furnace-core]
