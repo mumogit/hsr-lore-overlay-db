@@ -24,6 +24,6 @@ stages:
     text:
       ja: |
         鉄騎は「繁殖」の運命の行人で、その力の源は「繁殖」である。
-related: [glamoth, firefly, the-swarm]
+related: [glamoth, firefly, the-swarm, ar-214]
 match:
   mode: strict   # 別名「鉄騎」が2文字

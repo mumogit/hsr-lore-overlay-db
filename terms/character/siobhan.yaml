@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Siobhan（HoYoWiki 英語版の NPC の項目 entry 2441）
+id: siobhan
+category: character
+name:
+  ja: シヴォーン
+stages:
+  - from: penacony-2
+    # penacony-2「愚かな国々」#9（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。penacony-4「帰らざる河」と終焉にも出る
+    text:
+      ja: |
+        夢境のホテル・レバリーにある「バー・ナイトメア」のバーテンダー。アイリス家から、
+        舞台に戻るよう望まれている。
+related: [the-reverie, gallagher, iris-family]

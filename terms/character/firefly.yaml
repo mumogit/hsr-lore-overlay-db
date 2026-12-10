@@ -31,6 +31,6 @@ stages:
     text:
       ja: |
         「繁殖」の運命の行人である。
-related: [stellaron-hunters, iris-family, the-swarm, glamoth, iron-cavalry]
+related: [stellaron-hunters, iris-family, the-swarm, glamoth, iron-cavalry, ar-214]
 match:
   mode: strict   # 別名「サム」が2文字

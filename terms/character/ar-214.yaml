@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: AR-214（HoYoWiki 英語版のホタルのキャラクターストーリー）
+id: ar-214
+category: character
+name:
+  ja: AR-214
+stages:
+  - from: penacony-finale
+    # penacony-finale「いるはずのない鉄騎」#9、「2つに分かれた夢」#9（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        グラモスの鉄騎の一人で、ホタルと思い出を共にした仲間。眼鏡をかけている。
+        戦場で死ぬ運命を拒んで逃げた。
+related: [firefly, iron-cavalry, glamoth]

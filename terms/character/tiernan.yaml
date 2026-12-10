@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Tiernan（HoYoWiki 英語版の開拓クエスト entry 2629 の台詞）
+id: tiernan
+category: character
+name:
+  ja: ティエルナン
+stages:
+  - from: penacony-1
+    # penacony-1「この夜の果てへ」#1（ラザリナと同じ。名前は英語版の台詞で確かめた）
+    text:
+      ja: |
+        星穹列車のナナシビトで、ピノコニーに残った一人。
+  - from: penacony-3
+    # penacony-3「民たちの敵」#3、「ブレットとブレイン」#9、「そして、8日目…」#10（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。その段階で明かされる関係
+    text:
+      ja: |
+        墓がドリームリーフにある。のちに巡海レンジャーになり、黄泉のかつての仲間
+        だった。
+related: [nameless, astral-express, razalina, galaxy-rangers, acheron, boothill, dreamflux-reef]

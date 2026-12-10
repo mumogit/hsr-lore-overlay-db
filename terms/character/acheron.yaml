@@ -19,6 +19,6 @@ stages:
     text:
       ja: |
         「虚無」の使令である。
-related: [galaxy-rangers, self-annihilator, emanator, ix, nihility]
+related: [galaxy-rangers, self-annihilator, emanator, ix, nihility, tiernan]
 match:
   mode: strict   # 2文字の名前。ふつうの言葉（よみ）とも重なる
