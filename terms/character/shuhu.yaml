@@ -14,10 +14,12 @@ stages:
         「豊穣」の使令。かつて仙舟同盟と戦い、雲上の五騎士が離ればなれになるきっかけと
         なった戦いの相手だった。
   - from: planarcadia-3
+    # 仮面の請謁者のことは planarcadia-3「スーパーヒーローのジレンマ」の導入・#9（wikiwiki「開拓行路/二相楽園」のローカルの写し）。その段階で明かされる正体
     text:
       ja: |
         その体はすでにばらばらにされている。倏忽の細胞は「ハッピー・オペ」に使われ、
-        手術を受けた人の体の中に寄生して生きている。
-related: [abundance, yaoshi, emanator, high-cloud-quintet]
+        手術を受けた人の体の中に寄生して生きている。「八つ足の蛸」の仮面をかぶった
+        請謁者の正体は、倏忽そのものである。
+related: [abundance, yaoshi, emanator, high-cloud-quintet, happiness-surgery]
 match:
   mode: strict   # 2文字の名前

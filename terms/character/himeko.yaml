@@ -18,6 +18,11 @@ stages:
     text:
       ja: |
         故郷は二相楽園で、父はグラフィエ学院の校長の隆介である。
+  - from: planarcadia-5
+    # planarcadia-5「間違いの喜劇」#12・#13（wikiwiki「開拓行路/二相楽園」のローカルの写し）。その段階で明かされる関係
+    text:
+      ja: |
+        若いころ、理想の自分の姿を描いて、願力で少女「素子」を幻造した。
 related: [astral-express, welt, trailblazer, planarcadia, ryusuke, starblazer, motoko, roan]
 match:
   mode: strict   # 2文字の固有の名前

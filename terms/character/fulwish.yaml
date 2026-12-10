@@ -15,6 +15,6 @@ stages:
     text:
       ja: |
         二相楽園で「人々に愛される娘」と呼ばれ、海原テレビ局の責任者も務める。
-related: [smiles-society, seafeld-tv, bloodstained-games]
+related: [smiles-society, seafeld-tv, bloodstained-games, happiness-surgery]
 match:
   mode: strict   # 2文字の固有の名前

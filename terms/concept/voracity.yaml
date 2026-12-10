@@ -12,10 +12,10 @@ stages:
       ja: |
         運命の一つで、尽きることなくすべてを呑み込もうとする道。この運命を司る星神は
         ウロボロスで、古の獣とも、考えるブラックホールともいわれる。
-  - from: planarcadia-4
-    # planarcadia-4 の「終わりの幻想」の台詞（ローカルの wikiwiki の写しで確かめた）
-    # 要確認: 運命の「貪慾」そのものか、その名で呼ばれる何か（ウロボロスの一部など）か
+  - from: planarcadia-3
+    # planarcadia-3「嵐の去った楽園」#10（wikiwiki「開拓行路/二相楽園」のローカルの写し）。planarcadia-4 の「終わりの幻想」の台詞にも出る
     text:
       ja: |
-        二相楽園には、「貪慾」と呼ばれる、星神にも並ぶ災厄が封じられている。
-related: [path, aeon, oroboros, planarcadia]
+        二相楽園には、幻月遊儀によって、「貪慾」の星神ウロボロスの神骸が封じられて
+        いる。
+related: [path, aeon, oroboros, planarcadia, phantasmoon-games]

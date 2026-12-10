@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Happiness Surgery（HoYoWiki 英語版の書物 "Happiness Surgery Notice"〈『ハッピー・オペのしおり』〉entry 5294）
+id: happiness-surgery
+category: concept
+name:
+  ja: ハッピー・オペ
+stages:
+  - from: planarcadia-2
+    # planarcadia-2「正しき罪人の懺悔」の導入・#11・#12、「なんと神聖な笑い声！」#2（wikiwiki「開拓行路/二相楽園」のローカルの写し）
+    text:
+      ja: |
+        スマイル研究会に正式に入るために受ける手術。受けた人は痛みを感じなくなるが、
+        感情のありようもゆがめられる。
+  - from: planarcadia-3
+    # planarcadia-3「スーパーヒーローのジレンマ」の導入・#9（同じ写し）。その段階で明かされる正体
+    text:
+      ja: |
+        手術に使われる「豊穣」の細胞は、豊穣の使令・倏忽のものである。
+related: [smiles-society, fulwish, shuhu, daybreak-squadron, abundance]
