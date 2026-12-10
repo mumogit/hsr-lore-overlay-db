@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Sol（HoYoWiki 英語版の書物 "Memory Zone Meme Victim List Snippet" ほか）
 id: moment-of-sol
 category: place
 name:
