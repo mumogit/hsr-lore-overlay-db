@@ -27,10 +27,12 @@ stages:
         探している。任務に忠実で粘り強い。培養カプセルで生まれ、識別番号は
         AR-26710。
   - from: penacony-finale
-    # penacony-finale「2つに分かれた夢」で、鉄騎が「繁殖」の運命の行人だと明かされる（ローカルの wikiwiki の写しで確かめた）
+    # penacony-finale「2つに分かれた夢」で、鉄騎が「繁殖」の運命の行人だと明かされる（ローカルの wikiwiki の写しで確かめた）。
+    # 「終焉」とエリオのことは「2つに分かれた夢」#10・#15、「世界に訪れるすべての朝」#19（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）
     text:
       ja: |
-        「繁殖」の運命の行人である。
+        「繁殖」の運命の行人である。星核ハンターとしては「終焉」の運命を歩み、エリオに
+        「虚無」の「最後の生き残り」として選ばれた。
 related: [stellaron-hunters, iris-family, the-swarm, glamoth, iron-cavalry, ar-214]
 match:
   mode: strict   # 別名「サム」が2文字

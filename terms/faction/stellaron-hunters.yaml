@@ -18,4 +18,9 @@ stages:
     text:
       ja: |
         ホタルも一員である。
-related: [kafka, silver-wolf, stellaron, blade, firefly]
+  - from: penacony-4
+    # penacony-4「兵士の報酬」#11 でジェイドが言う（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        星核ハンターは「終焉」の運命を歩む。
+related: [kafka, silver-wolf, stellaron, blade, firefly, finality]

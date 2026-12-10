@@ -12,4 +12,9 @@ stages:
         無頓着で怠惰に見えるが、客には礼儀正しく、警戒心が強い。複雑な過去が
         ありそうだが、自分からは語らない。実は「神秘」の手先で、ファミリーの52人の
         特徴を寄せ集めて作られた、架空の人物である。
-related: [bloodhound-family, nemuri, siobhan]
+  - from: penacony-3
+    # penacony-3「民たちの敵」#4（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。その段階で明かされる関係
+    text:
+      ja: |
+        時計屋の助手で、各派閥にピノコニーへの招待状を送った当人。
+related: [bloodhound-family, nemuri, siobhan, watchmaker]

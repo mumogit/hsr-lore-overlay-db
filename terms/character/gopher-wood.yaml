@@ -11,8 +11,10 @@ stages:
       ja: |
         ピノコニーの名士の一人で、サンデーが子どものころに師事した人物。
   - from: penacony-finale
-    # penacony-finale「2つに分かれた夢」の文（「夢の主」ゴフェル）で確かめた（ローカルの wikiwiki の写し）
+    # penacony-finale「2つに分かれた夢」の文（「夢の主」ゴフェル）で確かめた（ローカルの wikiwiki の写し）。
+    # 夢の中でしか生きられないことは「樹上にある災いの兆し」#2（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）
     text:
       ja: |
-        ファミリーの夢の主である。
+        ファミリーの夢の主である。すでに命を落としており、夢の中でしか生きられない
+        存在だった。
 related: [sunday, dreammaster, oak-family]
