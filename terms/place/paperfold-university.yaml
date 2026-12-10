@@ -8,6 +8,8 @@ aliases:
     - 折り紙大学
 stages:
   - from: interlude-penacony
+    # ハーモニー学部（英語 Charmony Academy。HoYoWiki entry 3290）は、イベント「フレームレートの間に…」（Ver.2.7）と「レンジャーの影」（Ver.2.6）
+    #   （wikiwiki のローカルの写し）から。イベントは第一章から遊べるが、折り紙大学が初めて出るこの段階に置いた
     # 図書館の地下の記憶域ミームと時計屋の寄付は HoYoWiki の英語版のアーカイブから。段階は確かめられないので、この幕間（1段階だけ）に置いた
     text:
       ja: |
@@ -15,5 +17,5 @@ stages:
         カタルス家の当主グラークスがドリームメーカーの養成所として作り、のちに
         アイリス家とルーサン家も運営に加わって3つの学院になった。図書館の地下には、
         人に似た姿と知恵をもつ記憶域ミームが封じられている。時計屋は、大学の夢境の
-        建設に多く寄付した。
+        建設に多く寄付した。学部の一つに「ハーモニー学部」がある。
 related: [nightingale-family, dreamweaver, memory-zone-meme, watchmaker, the-family, moment-of-sol]
