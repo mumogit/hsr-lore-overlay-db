@@ -14,14 +14,17 @@ stages:
       ja: |
         死と滅びを司る「死」のタイタンで、「暗澹たる手」と呼ばれる。
   - from: amphoreus-3
+    # キャストリスの妹ボリュシアであること、竜の姿のことは amphoreus-3「渡船よ、ステュクスの向こうへと運べ」#21・#28、
+    # 「安眠の地の花海を歩いて」の中の節 #5（wikiwiki「開拓行路/オンパロス」のローカルの写し）
     text:
       ja: |
         冥界へ続く川ステュクスで、死者の魂を舟で向こう岸へ渡す。災厄の三タイタンの
-        1柱。キャストリスは、「死」の火種を求める黄金裔である。
+        1柱。キャストリスは、「死」の火種を求める黄金裔である。今のタナトスは、
+        キャストリスの妹ボリュシアがなったタイタンで、巨竜の姿をとる。
   - from: amphoreus-8
     # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
     text:
       ja: |
         死者の魂を次の世へ送るため、ヤーヌスと契りを結んだ。冥界の花海で、アンティリン
         の花を守っている。
-related: [castorice, river-of-souls, janus, three-titans-of-calamity, titan-death, amphoreus-underworld]
+related: [castorice, river-of-souls, janus, three-titans-of-calamity, titan-death, amphoreus-underworld, polyxia, pollux]
