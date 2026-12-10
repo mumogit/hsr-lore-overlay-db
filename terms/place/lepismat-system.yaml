@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lepismat System（HoYoWiki の宇宙の蝗害の開拓秘話「「蟲星系 - 虐殺紀」・その3」entry 8589 の英語版「Lepismat System: Massacre Saga (III)」）
+id: lepismat-system
+category: place
+name:
+  ja: 蟲星
+aliases:
+  ja:
+    - 蟲星系
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「宇宙の蝗害」の開拓秘話「蟲星系-虐殺紀」（wikiwiki のローカルの写し）に出る。「宇宙の蝗害」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        スウォームが生まれた星系。タイズルスは、そこで起きた虫の大虐殺のさなかに星神になった。
+related: [the-swarm, tayzzyronth, swarm-disaster]
+match:
+  mode: strict   # 2文字の名前

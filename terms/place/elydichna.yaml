@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Elydichna（HoYoWiki の宇宙の蝗害の項目 entry 1835 の英語版の「Lepismat System: Massacre Saga (VI)」。日本語版の同じ所は「イライディシーナ」）
+id: elydichna
+category: place
+name:
+  ja: イライディシーナ
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「宇宙の蝗害」の開拓秘話「砂の王-タイズルス」「蟲星系-虐殺紀」（wikiwiki のローカルの写し）に出る。「宇宙の蝗害」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        タイズルスが生まれ、そこで死ぬと定められていた星域。
+related: [tayzzyronth, lepismat-system, the-swarm]

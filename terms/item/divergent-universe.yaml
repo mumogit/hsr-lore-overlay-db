@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Divergent Universe（HoYoWiki entry 9967 ほかの英語版）
+id: divergent-universe
+category: item
+name:
+  ja: 階差宇宙
+stages:
+  - from: jarilo-vi-2
+    # 段階: 階差宇宙（wikiwiki のローカルの写し）は「模擬宇宙・第三世界」（jarilo-vi-2 の途中のあとに遊べる）のクリアで開くので、
+    #   第一章の最後の段階に置いた。スクリューガムの本文（interlude-herta）にも名前がある
+    text:
+      ja: |
+        天才クラブのスクリューガムが、模擬宇宙とは別の、独立した計画として立ち上げた演算。テーマが入れ替わり、星空の下の「人間界」、オンパロスの神話、二相楽園の幻月などを演算する。
+related: [simulated-universe, screwllum, genius-society]

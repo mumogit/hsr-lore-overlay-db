@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の博識学会の項目の英語版に学派の欄がない。id はローマ字にした
+id: shokutan-gakuha
+category: faction
+name:
+  ja: 燭炭学派
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」の開拓秘話（wikiwiki のローカルの写し）に出る。「不可知域」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた。
+    # HoYoWiki の博識学会の項目 entry 954 の日本語版の「学派」の欄にもある
+    text:
+      ja: |
+        博識学会の学派の一つ。
+related: [intelligentsia-guild, permanence]

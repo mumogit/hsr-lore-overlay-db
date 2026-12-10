@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Izmael（HoYoWiki の不可知域の開拓秘話「イスマイールのデモ・その1」entry 8631 の英語版「Izmael Protest (I)」）
+id: izmael
+category: place
+name:
+  ja: イスマイール
+aliases:
+  ja:
+    - 銀河図書館「イスマイール」
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「黄金と機械」の秘話「血色の弔い」（wikiwiki のローカルの写し）に出る。「黄金と機械」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた。不可知域の開拓秘話「イスマイールのデモ」にも出る
+    text:
+      ja: |
+        スターピースカンパニーの資金で、博識学会が建てた銀河の図書館。
+related: [intelligentsia-guild, interastral-peace-corporation]
