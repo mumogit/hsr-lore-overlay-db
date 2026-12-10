@@ -9,6 +9,6 @@ stages:
     text:
       ja: |
         シルバーメインの隊長。セーバルの昔なじみで、かつて一緒にバンドを組んでいた。
-related: [silvermane-guards]
+related: [silvermane-guards, serval]
 match:
   mode: strict   # 2文字の名前

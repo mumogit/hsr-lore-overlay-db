@@ -11,6 +11,6 @@ stages:
       ja: |
         義手のボクサーで、地炎の一員。ボルダータウンのファイトクラブのチャンピオンで、
         オレグの弟子。ハンマータウンの鍛冶屋で育った。明るく、細かいことにこだわらない。
-related: [wildfire, seele]
+related: [wildfire, seele, oleg]
 match:
   mode: strict   # 2文字の名前
