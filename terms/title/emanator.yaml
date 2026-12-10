@@ -21,6 +21,6 @@ stages:
     text:
       ja: |
         スターピースカンパニーのダイヤモンドは、「存護」の使令とされる数少ない人物。
-related: [aeon, path, cornerstone, diamond, acheron, lord-ravager]
+related: [aeon, path, cornerstone, diamond, acheron, lord-ravager, pathstrider]
 match:
   mode: strict   # 2文字の名前

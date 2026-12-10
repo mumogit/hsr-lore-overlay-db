@@ -8,6 +8,6 @@ stages:
     text:
       ja: |
         歩離人の首領で、「戦首」と呼ばれる。仙舟「羅浮」の幽囚獄に捕らえられていた。
-related: [borisin, shackling-prison, feixiao]
+related: [borisin, shackling-prison, feixiao, crimson-moon]
 match:
   mode: strict   # 2文字の固有の名前

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: pathstrider
+category: concept
+name:
+  ja: 運命の行人
+stages:
+  - from: amphoreus-5
+    # 段階: 言葉が出ることを確かめられた中で、いちばん早い段階に置いた（もっと早い段階で出ると分かれば下げる）
+    text:
+      ja: |
+        運命の道に踏み込み、その力を使う者。強い信念や欲望に突き動かされて、星神と
+        同じ運命を歩む。星神がふだん目を向けることはないが、まれに向けられるまなざしは、
+        信奉者にとって何よりの宝とされる。使令とは、扱える運命の力の大きさが違う。
+related: [path, aeon, emanator]

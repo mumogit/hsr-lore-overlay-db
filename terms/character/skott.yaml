@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: skott
+category: character
+name:
+  ja: スコート
+stages:
+  - from: interlude-luofu-2
+    # 要確認: カンパニーでの立場（「専任担当」と書かれる）
+    text:
+      ja: |
+        スターピースカンパニーの社員。尊大なふるまいが目立つ。
+related: [interastral-peace-corporation]

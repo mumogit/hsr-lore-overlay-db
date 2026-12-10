@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: amber-era
+category: concept
+name:
+  ja: 琥珀紀
+stages:
+  - from: jarilo-vi-1
+    # 段階: スターピースカンパニーの解説が、この段階で琥珀紀に触れているのにそろえた
+    text:
+      ja: |
+        銀河で広く使われている暦で、スターピースカンパニーが定めて広めた。「存護」の
+        星神クリフォトが生まれたとされる時を起点とする。クリフォトが鎚を振るうたびに
+        新しい紀が始まるため、1紀の長さは決まっていない。
+related: [interastral-peace-corporation, qlipoth, preservation]
