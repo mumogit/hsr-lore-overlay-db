@@ -13,6 +13,6 @@ stages:
     text:
       ja: |
         朱明の将軍・懐炎の孫娘。
-related: [xianzhou-zhuming, huaiyan, luminary-wardance]
+related: [xianzhou-zhuming, huaiyan, luminary-wardance, hanguang]
 match:
   mode: strict   # 2文字の固有の名前

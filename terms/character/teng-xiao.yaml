@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Teng Xiao（HoYoWiki 英語版の書物『十王司重罪人名簿』entry 1689）
+id: teng-xiao
+category: character
+name:
+  ja: 騰驍
+stages:
+  - from: interlude-luofu-1
+    # interlude-luofu-1「游園驚夢」#22（wikiwiki の開拓行路の写し）。HoYoWiki 英語版の書物『綏園夜譚のページ』entry 1701 でも確かめた
+    text:
+      ja: |
+        昔の羅浮の将軍。千年前、綏園で大歳陽「燎原」と戦って打ち砕いた。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    #       歩離の軍と戦ったことは丹恒・飲月と雪衣のキャラクターストーリー、呼雷のことは書物『十王司重罪人名簿』（HoYoWiki）から
+    # 要確認: 景元の前の将軍であることは、pixiv大百科のローカルの写し（「帝弓七天将」）でしか確かめていない
+    text:
+      ja: |
+        景元より前の羅浮の将軍で、歩離の軍とも戦った。十王司の重罪人名簿には、呼雷の
+        前でその名を出してはならないとある。
+related: [jing-yuan, ignamar, fyxestroll-garden, hoolay, seven-arbiter-generals, xianzhou-luofu]
+match:
+  mode: strict   # 2文字の固有の名前

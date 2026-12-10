@@ -5,11 +5,19 @@ category: character
 name:
   ja: 倏忽
 stages:
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    #       使令であることは同行クエスト「流雲無痕」#11（wikiwiki の開拓行路の写し）。同行クエストの段階は決まっていない。
+    #       雲上の五騎士が離ればなれになった戦いの相手であることは、HoYoWiki 英語版の雲上の五騎士の項目（entry 1328）から
+    text:
+      ja: |
+        「豊穣」の使令。かつて仙舟同盟と戦い、雲上の五騎士が離ればなれになるきっかけと
+        なった戦いの相手だった。
   - from: planarcadia-3
     text:
       ja: |
-        「豊穣」の使令。その体はすでにばらばらにされている。倏忽の細胞は「ハッピー・
-        オペ」に使われ、手術を受けた人の体の中に寄生して生きている。
-related: [abundance, yaoshi]
+        その体はすでにばらばらにされている。倏忽の細胞は「ハッピー・オペ」に使われ、
+        手術を受けた人の体の中に寄生して生きている。
+related: [abundance, yaoshi, emanator, high-cloud-quintet]
 match:
   mode: strict   # 2文字の名前

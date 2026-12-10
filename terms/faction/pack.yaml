@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pack（HoYoWiki 英語版の書物 "Yaoqing Recruit Handbook: Borisin Pack Overview"。いくつもの猟群の連合は Great Pack）
+id: pack
+category: faction
+name:
+  ja: 猟群
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「折獄を論じる是非」で「犀犬猟群」の名が出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）
+    text:
+      ja: |
+        歩離人の部族の呼び名。犀犬猟群などがある。
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    #       HoYoWiki の書物『大敵名簿』『曜青新兵一般教養マニュアル：歩離猟群概説』（日英）から
+    text:
+      ja: |
+        いくつもの猟群の連合を「大猟群」、猟群の長を「巣父」と呼ぶ。歩離の世界は主に
+        6つの大きな猟群が治める。蝕月猟群は略奪に最も長け、白狼猟群は歩離人ではなく
+        狐族が率いる。
+related: [borisin, warmuhtar, hoolay, mok-tok, feixiao]
+match:
+  mode: strict   # 2文字の固有の言葉

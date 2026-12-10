@@ -8,6 +8,13 @@ stages:
     text:
       ja: |
         歩離人の首領で、「戦首」と呼ばれる。仙舟「羅浮」の幽囚獄に捕らえられていた。
-related: [borisin, shackling-prison, feixiao, crimson-moon]
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    #       HoYoWiki の書物『十王司重罪人名簿』（日英）から
+    text:
+      ja: |
+        十王司の重罪人名簿に載り、侵略と戦争の罪、狐族を長く奴隷にした罪に問われて
+        いる。
+related: [borisin, shackling-prison, feixiao, crimson-moon, warmuhtar, duran, teng-xiao, mok-tok]
 match:
   mode: strict   # 2文字の固有の名前

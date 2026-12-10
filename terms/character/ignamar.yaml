@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ignamar（HoYoWiki 英語版の書物『綏園夜譚のページ』entry 1701）
+id: ignamar
+category: character
+name:
+  ja: 燎原
+stages:
+  - from: interlude-luofu-1
+    # interlude-luofu-1「游園驚夢」#22（wikiwiki の開拓行路の写し）。
+    # 浮煙が欠片であることは、wikiwiki「アーカイブ/敵対種」のローカルの写しから（同じ幕間の敵）
+    text:
+      ja: |
+        大歳陽。千年前に将軍・騰驍と戦って砕け、欠片の大半は造化洪炉に封じられた。
+        浮煙はその欠片の一つ。
+related: [heliobus, teng-xiao, fyxestroll-garden, cirrus, creation-furnace]
+match:
+  mode: strict   # 2文字の名前。「燎原の火」のようなふつうの言葉と重なる

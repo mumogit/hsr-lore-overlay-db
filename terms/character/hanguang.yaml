@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hanguang（HoYoWiki 英語版の書物 "Sword Hunt Journal: Crimson Thorn"、雲璃の項目）
+id: hanguang
+category: character
+name:
+  ja: 含光
+stages:
+  - from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    #       雲璃の同行クエスト「争いの剣は命吹き込む鋤へ」#9・#11（wikiwiki の開拓行路の写し）。同行クエストの段階は決まっていない
+    text:
+      ja: |
+        雲璃の父で、懐炎に学んだ刀匠。名声に溺れ、歳陽を鋳込んだ「魔剣」を何百も
+        作った。
+related: [yunli, huaiyan, xianzhou-zhuming, heliobus]
+match:
+  mode: strict   # 2文字の固有の名前

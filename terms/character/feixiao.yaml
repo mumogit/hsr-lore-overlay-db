@@ -7,6 +7,13 @@ aliases:
   ja:
     - 天撃将軍
     - 大捷将軍
+real_name:
+  ja:
+    text: 薩蘭
+    from: interlude-luofu-3
+    # 段階: 確かめられないので、初めて出る幕間（風起雲湧、相見える鋒鋩）の最後の段階に置いた
+    # 英語版の本名の欄は Saran（HoYoWiki 英語版の飛霄の項目）。日本語の表記は、キャラクターストーリー・1 で仲間が呼ぶ名前（wikiwiki「飛霄」のローカルの写し）
+    # 要確認: 日本語の「薩蘭」が英語の Saran と同じ名前か
 stages:
   - from: interlude-luofu-2
     text:
@@ -14,11 +21,12 @@ stages:
         仙舟「曜青」の将軍で、帝弓七天将の一人。「天撃将軍」の称号を持ち、「大捷将軍」と
         呼ばれて慕われている。
   - from: interlude-luofu-3
-    # 「紅月を飲み込んだ」は後編の最後の節の英語版の台詞から
+    # 「紅月を飲み込んだ」は後編の最後の節の英語版の台詞から。戦奴と歩離人の血は interlude-luofu-3「囲師必闕、赤血の檄」#9・#12 で呼雷が言う（wikiwiki の開拓行路の写し）
     text:
       ja: |
         「月狂い」の病を抱えており、空に「紅月」が現れると狂気に陥る。かつて紅月を
-        飲み込んだことがある。
-related: [xianzhou-yaoqing, seven-arbiter-generals, borisin, jiaoqiu, moze, moon-rage, crimson-moon, verdant-knights]
+        飲み込んだことがある。かつては歩離人の戦奴だった狐族で、歩離人の血も
+        流れている。
+related: [xianzhou-yaoqing, seven-arbiter-generals, borisin, jiaoqiu, moze, moon-rage, crimson-moon, verdant-knights, yueyu, pack]
 match:
   mode: strict   # 2文字の固有の名前

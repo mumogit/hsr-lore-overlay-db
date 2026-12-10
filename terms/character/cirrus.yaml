@@ -5,9 +5,11 @@ name:
   ja: 浮煙
 stages:
   - from: interlude-luofu-1
+    # 燎原の欠片であることは wikiwiki「アーカイブ/敵対種」のローカルの写しから（同じ幕間の敵）
     text:
       ja: |
-        造化洪炉から逃げ出した歳陽の一つ。
-related: [heliobus, creation-furnace, huohuo]
+        造化洪炉から逃げ出した歳陽の一つ。大歳陽「燎原」の欠片で、ほかの歳陽の
+        欠片を取り込んで燎原の力を取り戻そうとしている。
+related: [heliobus, creation-furnace, huohuo, ignamar]
 match:
   mode: strict   # 2文字の固有の名前

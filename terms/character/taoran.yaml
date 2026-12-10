@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Taoran（HoYoWiki 英語版の開拓クエストの会話）
+id: taoran
+category: character
+name:
+  ja: 涛然
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「切り結ぶ刃と止戈の勇将」#1（wikiwiki の開拓行路の写し）
+    text:
+      ja: |
+        持明族の龍師の一人。
+  - from: interlude-luofu-3
+    # interlude-luofu-3「旧恨霧消、矢を射て波は凪ぐ」#2（wikiwiki の開拓行路の写し、HoYoWiki 英語版の開拓クエスト）。その段階で明かされる関係
+    text:
+      ja: |
+        薬王秘伝や絶滅大君とつながっていた龍師。
+related: [vidyadhara-preceptors, vidyadhara, lingsha, disciples-of-sanctus-medicus]
+match:
+  mode: strict   # 2文字の固有の名前

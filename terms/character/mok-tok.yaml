@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mok Tok（HoYoWiki 英語版の開拓クエスト "Inquisition to Rectitude" の会話）
+id: mok-tok
+category: character
+name:
+  ja: 末度
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「折獄を論じる是非」#14（wikiwiki の開拓行路の写し）。英語版では "a humble counselor of the Rhinohound Pack"
+    # 要確認: 呼雷の子孫であることは、pixiv大百科のローカルの写し（「歩離人」）でしか確かめていない
+    text:
+      ja: |
+        歩離人の犀犬猟群の「策問官」。呼雷の子孫。
+related: [pack, borisin, hoolay, jiaoqiu]
+match:
+  mode: strict   # 2文字の固有の名前

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yueyu（HoYoWiki 英語版の開拓クエストの会話 "General Yueyu"、飛霄と椒丘のキャラクターストーリー）
+id: yueyu
+category: character
+name:
+  ja: 月御
+aliases:
+  ja:
+    - 月御将軍
+stages:
+  - from: interlude-luofu-3
+    # interlude-luofu-3「囲師必闕、赤血の檄」#11（wikiwiki の開拓行路の写し）。
+    # 要確認: 曜青の先代の将軍であることは、pixiv大百科のローカルの写し（「帝弓七天将」）でしか確かめていない
+    text:
+      ja: |
+        仙舟「曜青」の先代の将軍。歩離人が仙舟「方壺」に攻め込んだ戦いで、「瞰雲鏡」
+        を命に代えて守ると誓った。飛霄と椒丘にゆかりがある。
+related: [feixiao, jiaoqiu, xianzhou-yaoqing, xianzhou-fanghu, seven-arbiter-generals, borisin]
+match:
+  mode: strict   # 2文字の固有の名前
