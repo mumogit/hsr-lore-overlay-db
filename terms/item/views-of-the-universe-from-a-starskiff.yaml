@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Views of the Universe from a Starskiff（HoYoWiki の書物 entry 1434 の英語版）
+id: views-of-the-universe-from-a-starskiff
+category: item
+name:
+  ja: 涯海星槎勝覧
+stages:
+  - from: luofu-3
+    # 段階: 同行クエスト「流雲無痕」#10（wikiwiki の開拓行路の写し）と書物に出る。同行クエストは第二章のあとに遊べるので、
+    #   第二章の最後の段階に置いた
+    text:
+      ja: |
+        白珠が書いた、宇宙の見聞録。
+related: [baiheng, starskiff]

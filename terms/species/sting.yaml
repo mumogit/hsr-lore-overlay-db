@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sting（HoYoWiki の敵「幼蟄虫」entry 1532「Juvenile Sting」、「蟄虫の王」entry 9831「Imperial Sting」、
+# 「スウォーム・真蟄虫」entry 1395「Swarm: True Sting」の英語版から。「蟄虫」だけの形は確かめていない）
+id: sting
+category: species
+name:
+  ja: 蟄虫
+stages:
+  - from: jarilo-vi-2
+    # 段階: 三月なのかの同行クエスト「宇宙幻覚の夜」#12・#13・#18（wikiwiki の開拓行路の写し）。パンクロードと同じく、
+    #   発生条件が開拓レベルだけとみて、そのレベルに届く第一章の最後の段階に置いた
+    text:
+      ja: |
+        鱗粉で幻覚を見せる虫。鱗粉を吸うと、その人の「個人の欲求」が見える。大きなものに「巨大真蟄虫」がいる。
+related: [the-swarm, march-7th]
+match:
+  mode: strict   # 2文字の名前
