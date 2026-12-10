@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chartonus（HoYoWiki 英語版の NPC の項目。二つ名は "Grand Craftsman"）
+id: chartonus
+category: character
+name:
+  ja: ハートヌス
+aliases:
+  ja:
+    - 大工匠
+stages:
+  - from: amphoreus-1
+    text:
+      ja: |
+        山の民の鍛冶屋で、「大工匠」と呼ばれる。オクヘイマに工房をもち、その腕は
+        よく知られている。
+related: [mountain-dwellers, okhema]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Era Chrysea（HoYoWiki 英語版）
+id: era-chrysea
+category: concept
+name:
+  ja: 黄金紀
+stages:
+  - from: amphoreus-3
+    text:
+      ja: |
+        オンパロスの遠い昔の時代。タイタンの栄光が輝き、都市国家が栄え、人々は長く
+        生きたとされる。黄金紀が終わってから、死と戦いが続いている。この時代を
+        取り戻そうとする「黄金紀復興」を唱える人々もいる。
+related: [amphoreus, dawncloud]
