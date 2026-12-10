@@ -18,6 +18,6 @@ stages:
       ja: |
         かつての雲上の五騎士の一人。羅浮の剣首だった鏡流に剣を学んだが、剣の腕によって
         名を上げたわけではない。
-related: [cloud-knights, seat-of-divine-foresight, seven-arbiter-generals, high-cloud-quintet, jingliu, yanqing]
+related: [cloud-knights, seat-of-divine-foresight, seven-arbiter-generals, high-cloud-quintet, jingliu, yanqing, teng-xiao]
 match:
   mode: strict   # 2文字の固有の名前
