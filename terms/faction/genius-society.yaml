@@ -18,4 +18,11 @@ stages:
     text:
       ja: |
         原始博士（#64）も会員である。
+  - from: penacony-5
+    # 段階: 冒険クエスト「樹海は静謐に帰す」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。発生条件を確かめられないので、
+    #   第三章の最後の段階に置いた。番号は HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の会員の一覧から
+    # 要確認: カルデロン・チャドウィックの英語名
+    text:
+      ja: |
+        カルデロン・チャドウィック（#79）も会員である。
 related: [herta, ruan-mei, screwllum, dr-primitive, simulated-universe]

@@ -17,4 +17,10 @@ stages:
     text:
       ja: |
         時計屋が生み出した漫画のキャラクターである。
+  - from: penacony-5
+    # 段階: イベント『クロックボーイ：往日の美しき夢』（Ver.2.2）と書物『往日の美しき夢外伝』（HoYoWiki entry 2594）から。
+    #   イベントの発生条件は第三章の終わり近くの節のクリアで、第三章の最後の段階に置いた
+    text:
+      ja: |
+        クラークフィルムが作るアニメのシリーズの名は『クロックボーイ：ドリームタウン』。
 related: [watchmaker, clock-studios-theme-park, golden-hour, misha]
