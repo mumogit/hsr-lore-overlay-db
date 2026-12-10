@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: "Shush"（HoYoWiki の NPC の項目 entry 3297 の英語版。日本語版の名前は「シャラップ」、肩書は「バーテンダーロボット」）
+id: shush
+category: character
+name:
+  ja: シャラップ
+aliases:
+  ja:
+    - 「シャラップ」
+stages:
+  - from: jarilo-vi-2
+    # 段階: 常設になったイベント「コズミック・ハウジングガイド」（Ver.2.7。参加の条件は開拓レベル21だけ）で出る
+    #   （wikiwiki のローカルの写し）。決まりどおりそのレベルに届く第一章の最後の段階に置いた。
+    #   本編では planarcadia-4「姫子：今夕何の夕べぞ」#6・#7（wikiwiki「開拓行路/二相楽園」のローカルの写し）に出るが、イベントのほうが早い
+    # 要確認: 何琥珀紀も前に作られたことは、HoYoWiki の英語版の説明だけにある（日本語版の項目には説明がない）。
+    #   英語版は、列車が再び走り出したあと Void Archives が直した、とも書くが、Void Archives の日本語名を確かめられないので入れなかった
+    text:
+      ja: |
+        星穹列車のパーティー車両にいる、バーテンダーのロボット。何琥珀紀も前に作られた。
+related: [astral-express]

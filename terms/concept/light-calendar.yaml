@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Light Calendar（HoYoWiki の書物『大地獣宿駅の帳簿』entry 3514 の日英の同じ所。
+#   日本語「光歴4930年歓喜の月」、英語「Light Calendar Year 4930 — Month of Joy」）
+id: light-calendar
+category: concept
+name:
+  ja: 光歴
+stages:
+  - from: penacony-5
+    # 段階: イベント「晨昏の巻物」（Ver.3.0。参加の条件は開拓レベル21だけ）の巻物の年（wikiwiki のローカルの写し）と、
+    #   オンパロスの書物に出る。本編で出る節は確かめていない。決まりどおりなら開拓レベル21に届く第一章になるが、
+    #   オンパロス（`amphoreus`）が初めて出る段階より前には、オンパロスのことを書けないので、その段階に置いた
+    text:
+      ja: |
+        オンパロスで使われている暦。年は「光歴4930年」のように数える。
+related: [amphoreus]
+match:
+  mode: strict   # 2文字の名前
