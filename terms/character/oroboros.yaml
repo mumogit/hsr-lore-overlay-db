@@ -10,9 +10,14 @@ stages:
     text:
       ja: |
         「貪慾」の運命を司る星神。
+  - from: planarcadia-3
+    # planarcadia-3「嵐の去った楽園」#10（wikiwiki「開拓行路/二相楽園」のローカルの写し）
+    text:
+      ja: |
+        二相楽園に、その神骸が封じられている。
   - from: planarcadia-6
     # planarcadia-6〜7（wikiwiki の開拓行路）。英語 husk（Ver.4.6 の告知）
     text:
       ja: |
         二相楽園に封じられていた「貪慾」は、ウロボロスの抜け殻と呼ばれる。
-related: [voracity, aeon, leviathan]
+related: [voracity, aeon, leviathan, planarcadia]
