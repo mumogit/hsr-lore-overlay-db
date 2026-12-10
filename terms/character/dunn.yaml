@@ -6,9 +6,11 @@ name:
   ja: ダン
 stages:
   - from: jarilo-vi-2
+    # 禁区と演習のことは、冒険クエスト「凡人の容器・その2」（第一章の途中）・「冬兵進行曲」（wikiwiki の冒険クエストのローカルの写し）
     text:
       ja: |
         シルバーメインの隊長。セーバルの昔なじみで、かつて一緒にバンドを組んでいた。
+        シルバーメイン禁区を管理し、軍事演習の指揮もとる。
 related: [silvermane-guards, serval]
 match:
   mode: strict   # 2文字の名前

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Belobog History and Culture Museum（HoYoWiki の NPC「エリス」entry 1011 の英語版の説明）
+id: belobog-history-and-culture-museum
+category: place
+name:
+  ja: ベロブルグ歴史文化博物館
+aliases:
+  ja:
+    - text: 博物館
+      ocr: false   # 一般語
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「冬城博物珍奇簿」（Ver.1.1）から常設になった冒険クエストで出る（wikiwiki「開拓行路/ヤリーロ-VI」のローカルの写し）。
+    #   発生条件を確かめられないので、第一章の最後の段階に置いた。本編では幕間（interlude-jarilo-vi）で出る。
+    #   場所は HoYoWiki の「ヤリーロ-VI（地名）」entry 997 と NPC「エリス」entry 1011 から
+    text:
+      ja: |
+        ベロブルグの行政区にある博物館。歴代の大守護者の肖像画や、アリサ・ランドの槍の
+        レプリカなどが展示されている。
+related: [belobog, supreme-guardian, alisa-rand, cyrille]
