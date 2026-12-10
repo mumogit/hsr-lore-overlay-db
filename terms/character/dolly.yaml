@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dolly（HoYoWiki のイベント「開拓伝説～星間旅行スゴロク～」entry 2381 の英語版の「Navigator Profile」）。
+#   日本語の名前「ドリコ」とは形が違うので、id は英語の公式名にした
+id: dolly
+category: character
+name:
+  ja: ドリコ
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「開拓伝説～星間旅行スゴロク～」（Ver.2.1）の「ナビゲーターファイル」（wikiwiki のローカルの写し、HoYoWiki entry 2381）。
+    #   参加の条件は開拓レベル21だけなので、決まりどおりそのレベルに届く第一章の最後の段階に置いた。
+    #   本編では planarcadia-4「姫子：今夕何の夕べぞ」#5（wikiwiki「開拓行路/二相楽園」のローカルの写し）で名前が出るが、イベントのほうが早い
+    text:
+      ja: |
+        星穹列車のかつてのナビゲーターで、「結晶」と呼ばれる。ティヤフ出身の音楽家で、
+        アキヴィリが生きていたころにナビゲーターになった。
+related: [astral-express, akivili, granholm, himeko]

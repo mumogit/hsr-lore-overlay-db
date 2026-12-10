@@ -14,4 +14,11 @@ stages:
         天才クラブの一員ヘルタが持つ宇宙ステーション。各地から集めた「奇物」と
         呼ばれる珍しい品々を収め、多くの研究員が研究を進めている。運営は所長の
         アスターが任されており、防衛課の責任者はアーランが務める。
+  - from: jarilo-vi-2
+    # 段階: イベント「ステーション特派」（Ver.1.3）の依頼の一覧（wikiwiki のローカルの写し）。参加の条件は開拓レベル21だけなので、
+    #   決まりどおりそのレベルに届く第一章の最後の段階に置いた
+    text:
+      ja: |
+        ステーションには、光淵密巻課・星域界種課・万有応物課・メンテナンス課・宇宙地理課・
+        防衛課・銀河法政課・医療課などの課がある。
 related: [herta, asta, arlan, antimatter-legion, curio, master-control-zone, storage-zone, supply-zone, base-zone, ecology, voidranger]
