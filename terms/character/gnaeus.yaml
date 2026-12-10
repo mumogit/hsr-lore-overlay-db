@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Gnaeus（HoYoWiki 英語版の書物 "Amphoreus Trailblaze log" entry 3512）
+# 前世の人物なので、ニカドリーの別名にせず別の用語にした（CONTRIBUTING.md の「別の姿・別の人物」）
+id: gnaeus
+category: character
+name:
+  ja: ゴーナウス
+stages:
+  - from: amphoreus-1
+    # amphoreus-1「クレムノスよ、錆びた血を拭え・下」の前書きと #8（wikiwiki「開拓行路/オンパロス」のローカルの写し）。その段階で明かされる正体
+    text:
+      ja: |
+        クレムノスの寡黙な剣闘士。じつは、ニカドリーの失われた神性の最後の欠片だった。
+  - from: amphoreus-3
+    # amphoreus-3「夢後よ、前世の響きをもたらせ」#5〜#7（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        前の世界の黄金裔の一人。アナイクスは、こうした英雄が、神になる前のタイタンの
+        姿だと考える。
+related: [nikador, castrum-kremnos, titan-strife, anaxa]
