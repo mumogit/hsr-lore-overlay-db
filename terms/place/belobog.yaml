@@ -7,16 +7,19 @@ stages:
   - from: jarilo-vi-1
     text:
       ja: |
-        ヤリーロ-VIで人類が暮らす最後の都市。「存護」の星神クリフォトの加護のもとで
-        築かれたとされる。地上の街「上層部」と、その地下に広がる「下層部」に
+        ヤリーロ-VIで人類が暮らす最後の都市。700年前、建創者たちが「存護」の星神
+        クリフォトの加護のもとで築いた。ジェパードは「存護の都」と呼ぶ。地上の街
+        「上層部」と、その地下に広がる「下層部」に
         分かれている。上層部は大守護者が治め、シルバーメインが守っている。
         上層部と下層部の行き来は厳しく制限されており、両者のあいだには深い溝がある。
   - from: jarilo-vi-2
     text:
       ja: |
-        大守護者がブローニャに代わり、上層部と下層部の行き来の封鎖は解かれた。
+        大守護者がブローニャに代わり、10年以上続いた上層部と下層部の行き来の封鎖は
+        解かれた。
   - from: interlude-jarilo-vi
     text:
       ja: |
-        スターピースカンパニーから多額の借金をしている。
+        スターピースカンパニーから多額の借金をしている。そのもとは、700年以上前に
+        カンパニーが建創者たちに出した、星核の災いと戦うための資金である。
 related: [jarilo-vi, supreme-guardian, silvermane-guards, qlipoth, interastral-peace-corporation, topaz, architects, alisa-rand, defense-of-belobog, engine-of-creation, furnace-core, automaton]
