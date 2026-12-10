@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cosmicon（HoYoWiki のイベント「Cosmicon, Roll On!」〈『サイコロ最高！コズミック・フォース！』entry 4772〉の英語版。
+#   書物「Old Sampo's Quick Guide to the Cosmicon Collective」〈entry 4910〉の英語版では Cosmicon Collective）
+# 区分: ゲームの名前なので item にした
+id: cosmicon
+category: item
+name:
+  ja: コズミック・フォース
+stages:
+  - from: planarcadia-8
+    # 段階: イベント「サイコロ最高！コズミック・フォース！」（Ver.4.0）と冒険クエスト「コズミック・フォース伝説」（発生条件は空欄）、
+    #   書物「サンポ先生の3分でわかる「コズミック・フォース」」（entry 4910）で出る。本編で出る節を確かめていないので、
+    #   第五章の最後の段階に置いた
+    text:
+      ja: |
+        二相楽園でいちばん人気の対戦ゲームで、キャラクターのカードとサイコロで戦う。
+        天才クラブの#84 スティーブン・ロイドが考えた「銀河戦力演算システム」を、
+        仮面の愚者のジョヴァンニが簡単にしてゲームにしたものである。
+related: [planarcadia, giovanni, genius-society, masked-fools]
