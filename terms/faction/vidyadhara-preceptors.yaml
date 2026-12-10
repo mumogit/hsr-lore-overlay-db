@@ -20,6 +20,6 @@ stages:
       ja: |
         薬王秘伝と絶滅大君が手を組んだこと、羅浮への星核の持ち込み、建木の復活には、
         龍師たちが関わっていた。
-related: [vidyadhara, high-elder, dragonvista-rain-hall, disciples-of-sanctus-medicus, six-charioteers, stellaron]
+related: [vidyadhara, high-elder, dragonvista-rain-hall, disciples-of-sanctus-medicus, six-charioteers, stellaron, taoran]
 match:
   mode: strict   # 2文字の固有の名前

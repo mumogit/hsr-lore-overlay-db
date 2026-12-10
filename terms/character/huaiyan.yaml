@@ -16,6 +16,6 @@ stages:
     text:
       ja: |
         雲璃の祖父。
-related: [xianzhou-zhuming, seven-arbiter-generals, yunli]
+related: [xianzhou-zhuming, seven-arbiter-generals, yunli, hanguang]
 match:
   mode: strict   # 2文字の固有の名前
