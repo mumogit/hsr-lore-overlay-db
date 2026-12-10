@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Skyfolk（HoYoWiki の書物「イカルンの観察レポート」entry 3878 の英語版。日本語版の同じ所は「天空の民」）
+id: skyfolk
+category: faction
+name:
+  ja: 天空の民
+aliases:
+  ja:
+    - 天空の一族
+stages:
+  - from: amphoreus-4
+    # amphoreus-4「巻物よ、刃を振り向かせたことはあるか」#11 で名前が出る。何かは「詩人よ、天空を語れ・上」の前書き・#6・#11（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        晨昏の目を故郷とした一族で、名もない黄金裔の末裔。「天空」のタイタンを信じ、輝きの民と雨の民がいる。
+related: [eye-of-twilight, titan-sky, hyacine, chrysos-heirs]

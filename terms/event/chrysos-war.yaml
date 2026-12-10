@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chrysos War（HoYoWiki の「火追い同盟」entry 9734 の英語版）
+id: chrysos-war
+category: event
+name:
+  ja: 黄金戦争
+stages:
+  - from: amphoreus-1
+    # amphoreus-1「移ろう火追いの英雄記」の「クレムノスよ、錆びた血を拭え・下」#7（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        オンパロスで、黄金裔どうしが争った戦争。
+related: [chrysos-heirs, amphoreus, castrum-kremnos]
