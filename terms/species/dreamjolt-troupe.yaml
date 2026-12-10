@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamjolt Troupe（HoYoWiki の敵の項目「Dreamjolt Troupe's Mr. Domescreen」entry 2165 などの英語版）
+# 区分: 何体もいる機械の総称なので species にした
+id: dreamjolt-troupe
+category: species
+name:
+  ja: ナイトメア劇団
+stages:
+  - from: penacony-5
+    # 段階: 本編のピノコニーの敵の分類（アーカイブ）と、イベント「ナイトメアテレビ局」（Ver.2.0）・「杯の中の逸話」（Ver.2.1、常設）に出る。
+    #   本編で名前が出る節を確かめていないので、第三章の最後の段階に置いた。
+    #   何かは HoYoWiki の敵の項目（entry 2165）の説明から
+    text:
+      ja: |
+        ピノコニーのサービス用の機械が、夢境で感情に干渉されて暴走したもの。もとは
+        スラーダの配達や、卓上の遊び道具などとして使われていた。
+related: [penacony, dreamscape]
