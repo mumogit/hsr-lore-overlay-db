@@ -11,9 +11,10 @@ stages:
     text:
       ja: |
         ベロブルグを治める大守護者で、ブローニャの養母。威厳のある指導者として人々に
-        敬われている。
+        敬われている。少女のころに星核の声を聞き、星核は代々の守護者の盟友で、願いを
+        かなえる助けになると告げられた。
   - from: jarilo-vi-2
     text:
       ja: |
         実は星核に心を蝕まれており、星核の声に従って、その力を利用しようとしていた。
-related: [supreme-guardian, bronya, belobog, stellaron]
+related: [supreme-guardian, bronya, belobog, stellaron, engine-of-creation, serval, qlipoth-fort]

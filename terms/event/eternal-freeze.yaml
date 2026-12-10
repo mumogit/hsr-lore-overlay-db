@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eternal Freeze（HoYoWiki 英語版の書物 "Belobog Chronicles: Before the Eternal Freeze"）
+id: eternal-freeze
+category: event
+name:
+  ja: 寒波
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ヤリーロ-VIを襲い、地表を雪と氷に閉ざした寒さの災い。原因は星核である。
+        700年前に空の外から侵攻してきた反物質レギオンも、寒波に埋もれた。
+related: [jarilo-vi, stellaron, belobog, defense-of-belobog]
+match:
+  mode: strict   # 2文字の名前。ふつうの言葉（天気の寒波）とも重なるが、ヤリーロ-VIの話ではこの災いを指す

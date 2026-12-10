@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Strategic Investment Department（HoYoWiki 英語版）
+id: strategic-investment-department
+category: faction
+name:
+  ja: 戦略投資部
+stages:
+  - from: interlude-jarilo-vi
+    text:
+      ja: |
+        スターピースカンパニーの部門の一つ。部長に直属する精鋭「十の石心」がいて、
+        トパーズもその一人である。
+  - from: penacony-5
+    # ダイヤモンドの用語と同じ段階
+    text:
+      ja: |
+        部長はダイヤモンド。
+related: [interastral-peace-corporation, ten-stonehearts, topaz, diamond]

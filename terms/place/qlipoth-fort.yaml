@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Qlipoth Fort（HoYoWiki 英語版の書物・キャラクターの項目）
+id: qlipoth-fort
+category: place
+name:
+  ja: クリフォト城
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの上層部にある、大守護者の住まい。
+related: [supreme-guardian, cocolia, belobog, qlipoth]

@@ -7,6 +7,7 @@ stages:
   - from: jarilo-vi-1
     text:
       ja: |
-        下層部で生まれ育った少女で、地炎の一員。大鎌を手に戦う腕利きで、気が強く、
-        下層部を顧みない上層部に強い反感を抱いている。
-related: [wildfire, natasha, bronya]
+        下層部で生まれ育った少女で、地炎の幹部。大鎌を手に戦う腕利きで、気が強く、
+        下層部を顧みない上層部に強い反感を抱いている。幼いころオレグに拾われ、
+        孤児院に送られた。
+related: [wildfire, natasha, bronya, oleg, rivet-town]

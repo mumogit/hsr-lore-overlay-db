@@ -33,6 +33,6 @@ stages:
     text:
       ja: |
         羅浮への星核の持ち込みには、持明族の龍師が関わっていた。
-related: [stellaron-hunters, kafka, trailblazer, fragmentum, jarilo-vi, xianzhou-luofu, vidyadhara-preceptors]
+related: [stellaron-hunters, kafka, trailblazer, fragmentum, jarilo-vi, xianzhou-luofu, vidyadhara-preceptors, eternal-freeze]
 match:
   mode: strict   # 2文字の固有の言葉

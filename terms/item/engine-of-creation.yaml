@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Engine of Creation（HoYoWiki 英語版）
+id: engine-of-creation
+category: item
+name:
+  ja: 造物エンジン
+stages:
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        建創者が作った、古代の巨大な機械。
+related: [architects, belobog, cocolia]
