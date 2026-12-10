@@ -10,6 +10,6 @@ stages:
         何でも「忍法」に結びつける、自称忍者の少女。巡海レンジャーの一員で、悪党
         「御猿・忍邪」を追う。先祖返りの実験で作られた実験体で、原始博士に背いた
         科学者マスター・苦茶から忍術を教わった。
-related: [galaxy-rangers, dr-primitive, boothill, lan, the-hunt]
+related: [galaxy-rangers, dr-primitive, boothill, lan, the-hunt, narrator]
 match:
   mode: strict   # 2文字の名前

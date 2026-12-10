@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamscape Pass（HoYoWiki 英語版のアイテムの一覧）
+id: dreamscape-pass
+category: item
+name:
+  ja: 夢境パスポート
+stages:
+  - from: penacony-1
+    # penacony-1 のチェックインで受け取る（ローカルの wikiwiki「開拓行路/ピノコニー」の写し、HoYoWiki のアイテムの説明）
+    text:
+      ja: |
+        ホテル・レバリーでチェックインを済ませると受け取るもの。部屋の鍵であり、
+        ピノコニーの記念品でもある。夢の中のできごとを記録でき、ステッカーで飾れる。
+related: [the-reverie, dreamscape, dream-bubble]

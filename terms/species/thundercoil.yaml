@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Thundercoil（HoYoWiki 英語版の書物 "Thundercoil Operation Observation Handbook"）
+# 区分: 幻造種の一体だが、幻造種の種類の名前としても使われるので species にした
+id: thundercoil
+category: species
+name:
+  ja: 雷龍
+stages:
+  - from: planarcadia-5
+    # 物語で名前が出るのは planarcadia-5（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。
+    # 塔に鎮座することは wikiwiki「アーカイブ/固有名詞」の写し、願力を電気や通信に変えることは HoYoWiki の書物（願力学）、
+    # テレビの信号の中継は HoYoWiki の書物「海原テレビ沿革」から
+    text:
+      ja: |
+        二相楽園の塔に鎮座する幻造種。願力を電気や通信の帯域に変え、楽園の電力と
+        ネットワークを支えている。海原テレビの信号の中継も受け持つ。
+related: [wishpower, imagenae, planarcadia, seafeld-tv]
+match:
+  mode: strict   # 2文字の固有の名前

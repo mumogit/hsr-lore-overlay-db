@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Perdido Station（HoYoWiki 英語版の書物 "Flying Bird Gazes Upon the Beast"）
+id: perdido-station
+category: place
+name:
+  ja: ペルディード駅
+stages:
+  - from: planarcadia-1
+    # planarcadia-1「幻造都市のトポロジー構造」で出る。駅長のねこうねりも同じ節（ローカルの wikiwiki「開拓行路/二相楽園」「第五章」の写し）
+    text:
+      ja: |
+        二次元シティにある駅で、星穹列車が停まる。駅長はねこうねり。
+related: [duomension-city, astral-express, planarcadia]

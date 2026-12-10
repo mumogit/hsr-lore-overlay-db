@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Voidranger（HoYoWiki 英語版の敵の項目 "Voidranger: Reaver"）
+# 区分: 何体もいる兵の総称なので species にした。「ヴォイドレンジャー・略奪」のような種類の名前は、正式名で当たる
+id: voidranger
+category: species
+name:
+  ja: ヴォイドレンジャー
+stages:
+  - from: herta-space-station
+    # 序章「混乱は奥底に至る」で反物質レギオンの兵として出る（wikiwiki の開拓行路の序章）。
+    # 中身は wikiwiki「アーカイブ/敵対種」の写しと、HoYoWiki 英語版の敵の項目から
+    text:
+      ja: |
+        反物質レギオンの基本の兵で、「壊滅」の意志が形になったもの。壊す本能のままに
+        動く。まだ死にきっていない戦士を鋳直して作られる。
+related: [antimatter-legion, destruction, herta-space-station]

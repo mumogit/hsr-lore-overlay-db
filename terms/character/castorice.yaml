@@ -1,22 +1,9 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
 # 英語の公式名: Castorice（HoYoWiki 英語版のキャラクターの一覧）
-# 別名「死竜・ボリュクス」: 物語の出来事でなった姿の名前。表記はゲームの日本語のとおり
-# （HoYoWiki のキャラクターの項目・アチーブメントの「死竜・ボリュクス」）。照合では中黒を無視するので、「死竜ボリュクス」
-# にも当たる。英語は "Netherwing"（死竜）と "Pollux"（ボリュクス）。HoYoWiki 英語版の書物
-# "Pollux's Underworld Postcard"、敵 "Pollux, Netherwing Husk, Ferry of Souls" で確かめた
 id: castorice
 category: character
 name:
   ja: キャストリス
-aliases:
-  ja:
-    - text: 死竜・ボリュクス
-      from: amphoreus-8
-      # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
-      #       キャストリスが死竜の残骸の姿になることは、HoYoWiki の書物「ボリュクスの冥界幽便」（キャストリスの手紙）で
-      #       確かめた。その書物が手に入る段階は確かめられなかった。開拓行路の写しの amphoreus-6 に、キャストリスが
-      #       スティコシアと創世の渦心を結ぶ通路を見守り続けることにした話があるが、死竜の姿は出てこない。
-      #       amphoreus-3 の死竜ボリュクス（敵）は、その段階ではキャストリスとは別のものとして出る
 stages:
   - from: amphoreus-1
     # 触れた者を死なせることは、開拓日誌（amphoreus-1 の範囲の書物）から
@@ -24,15 +11,16 @@ stages:
       ja: |
         「死」の火種を求める黄金裔。触れた者を死なせてしまう。
   - from: amphoreus-3
-    # エイジリア・督戦の聖女・妹のボリュシアは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3 で確かめた
+    # エイジリア・督戦の聖女・妹のボリュシアは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-3 で確かめた。
+    # 妹がタナトスであることは同じ写しの「渡船よ、ステュクスの向こうへと運べ」#21
     text:
       ja: |
         「ステュクスの娘」と呼ばれる。死を敬う国エイジリアの行刑官で、「督戦の聖女」
-        を務めた。妹にボリュシアがいる。
+        を務めた。妹のボリュシアは、「死」のタイタン・タナトスである。
   - from: amphoreus-8
     # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
     #       物語が始まる前の身の上（CONTRIBUTING.md の「内容」の決まり）。キャラクターの紹介文とストーリー（wikiwiki「キャストリス」のローカルの写し）から
     text:
       ja: |
         幼いころから聖女として育った。
-related: [thanatos, aidonia, styxia, river-of-souls, titan-death, amphoreus-underworld]
+related: [thanatos, aidonia, styxia, river-of-souls, titan-death, amphoreus-underworld, pollux, polyxia]

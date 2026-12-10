@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 見つからなかった。ローマ字にした
+# 要確認: 英語の公式名。書物『終末の妖都からの便り』の英語が "A Family Letter from the Demon Capital" だが、同じ場所の名前かは確かめていない
+id: jukyosu-jakumetsu-no-yoto
+category: place
+name:
+  ja: 獣饗す寂滅の妖都
+stages:
+  - from: planarcadia-5
+    # planarcadia-5 で二相楽園が「終末の妖都」に塗り替えられる（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。
+    # この名前は、HoYoWiki のアイテム「似非覚者の期待」の入手方法（歴戦余韻）にも出る
+    text:
+      ja: |
+        空間が歪み、終末の姿に変わった二次元シティの呼び名。
+related: [duomension-city, asat-pramad, yogetsu, planarcadia]

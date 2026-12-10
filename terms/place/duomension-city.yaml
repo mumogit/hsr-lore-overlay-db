@@ -4,10 +4,6 @@ id: duomension-city
 category: place
 name:
   ja: 二次元シティ
-aliases:
-  ja:
-    - text: 獣饗す寂滅の妖都
-      from: planarcadia-5   # 終末の姿に変わったあとの呼び名。名前そのものがネタバレ
 stages:
   - from: planarcadia-1
     text:
@@ -17,4 +13,4 @@ stages:
     text:
       ja: |
         空間が歪み、終末の姿に変わった二次元シティは「獣饗す寂滅の妖都」と呼ばれる。
-related: [planarcadia, graphia-academy, asat-pramad]
+related: [planarcadia, graphia-academy, asat-pramad, perdido-station, jukyosu-jakumetsu-no-yoto]

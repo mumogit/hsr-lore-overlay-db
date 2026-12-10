@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Radiant Feldspar（HoYoWiki 英語版の書物 "Back to the Radiant Feldspar"、"VIP Itinerary Guide"）
+# 区分: 乗り物だが、物語では人が乗って過ごす場として出るので、星穹列車と同じく place にした
+id: radiant-feldspar
+category: place
+name:
+  ja: 暉長石号
+stages:
+  - from: penacony-4
+    # penacony-4「征服されざる者」でファミリーの会談の場として出る（ローカルの wikiwiki「開拓行路/ピノコニー」の写し）。
+    # 豪華な飛行艇で、しばらく航行を止めていたことは、同じ写しの penacony-4 の話と HoYoWiki の書物から。
+    # 星穹列車のものになったことは penacony-4「黎明に鳴り響く千の鈴」#9（同じ写し）。手に入れた経緯は書かない
+    text:
+      ja: |
+        ファミリーが持っていた、ピノコニーの豪華な飛行艇。客をもてなす船で、しばらく
+        航行を止めていた。今は星穹列車のもの。
+related: [the-family, penacony, astral-express]

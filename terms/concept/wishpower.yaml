@@ -16,7 +16,8 @@ stages:
   - from: planarcadia-5
     text:
       ja: |
-        妖月が放つ「負の願力」は、幻造種を狂わせる。
-related: [imagenae, imagenesis, phantasmoon, yogetsu, supplicant]
+        帰寂から生まれた妖月は、人々の恐怖を貪って「負の願力」を放つ。負の願力は、
+        幻造種を狂わせる。
+related: [imagenae, imagenesis, phantasmoon, yogetsu, supplicant, thundercoil]
 match:
   mode: strict   # 2文字の固有の言葉

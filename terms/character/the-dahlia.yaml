@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Dahlia（HoYoverse の Ver.3.8 の告知 "Memories are the Prelude to Dreams"。名乗る名は Constance）
+id: the-dahlia
+category: character
+name:
+  ja: ダリア
+aliases:
+  ja:
+    - コンスタンス
+stages:
+  - from: penacony-finale
+    # Ver.3.8「記憶は夢のプロローグ」で出る。コンスタンスと名乗り「ダリア」と呼ばれることは、公式 X（2025-10-21 の投稿）から。
+    # 「壊滅」と「記憶」にかかわることは HoYoWiki のキャラクターの紹介文、記憶に火をつけて作り変える力は Ver.3.8 の告知から。
+    # ガーデン・オブ・リコレクションにいたことは、HoYoWiki のブラックスワンのボイス「ダリアについて」から
+    # 要確認: アナイアレイトギャングの永火官邸の一員であることは、ニュースサイト（inside-games、2025-10-21）の記事でしか確かめていない
+    text:
+      ja: |
+        コンスタンスと名乗り、「ダリア」と呼ばれる女性。「壊滅」と「記憶」の両方に
+        かかわり、記憶に火をつけて作り変える力を持つ。アナイアレイトギャングの
+        永火官邸の一員。かつてガーデン・オブ・リコレクションにいて、ブラックスワン
+        とは古いなじみ。
+related: [black-swan, garden-of-recollection, memokeeper, destruction, remembrance]

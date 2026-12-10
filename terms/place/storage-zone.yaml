@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Storage Zone（HoYoWiki 英語版の地名の項目 "Herta Space Station (Location)" の見出し）
+id: storage-zone
+category: place
+name:
+  ja: 収容部分
+stages:
+  - from: herta-space-station
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    #       序章で開拓者が目覚める区画（wikiwiki の開拓行路の序章）。中身は HoYoWiki の地名の項目（公式サイトの文）から
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」で奇物を収める区画。届いた奇物は解析室で調べてから
+        収納場所へ送る。ヘルタだけが入れる収蔵室「シャドウギャラリー」がある。
+related: [herta-space-station, herta, curio]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Upside-Down Restaurant（HoYoWiki の書物『「アップサイド・ダウン」食事招待状』entry 10391 の英語版）
+id: upside-down-restaurant
+category: place
+name:
+  ja: アップサイド・ダウン
+stages:
+  - from: planarcadia-6
+    # planarcadia-6「他者の痛みへのまなざし」で出る（wikiwiki「開拓行路/二相楽園」）。バーに愚者や伶人が集まることは planarcadia-6・7 の話から
+    text:
+      ja: |
+        千星シティのレストラン。バーカウンターがあり、仮面の愚者や伶人が集まる。
+related: [astropolis, masked-fools, mourning-actors]

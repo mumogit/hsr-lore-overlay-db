@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Zhongshan（HoYoWiki 英語版の NPC の一覧。ピノコニーの「鐘珊」の項目で、所属は Masked Fools）
+# 名前: HoYoWiki と書物「パブ宣言」の表記「鐘珊」にした。仙舟「羅浮」の NPC「鍾珊」（放逐団導師）は別の人物
+id: zhongshan
+category: character
+name:
+  ja: 鐘珊
+stages:
+  - from: planarcadia-1
+    # planarcadia-1「阿呆船での医療トラブル」で出る（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。
+    # 仮面の愚者であることは HoYoWiki の NPC の項目（所属）から
+    text:
+      ja: |
+        仮面の愚者の一人。パブ「ワールドエンド」の奥の「危篤冗棟」で患者を診る。
+related: [masked-fools, worlds-end-tavern, sparkle]
+match:
+  mode: strict   # 2文字の固有の名前

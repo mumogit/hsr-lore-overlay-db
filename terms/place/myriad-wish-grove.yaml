@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Myriad Wish Grove（HoYoWiki 英語版の書物 "Ballad of Myriad Wish Grove"）
+id: myriad-wish-grove
+category: place
+name:
+  ja: 千願の木陰
+stages:
+  - from: planarcadia-4
+    # planarcadia-4「太古とそのほかの時間」で出る（ローカルの wikiwiki「第五章」の写し）。
+    # 遺跡の中心にあり、楽園の特別自然遺産であることは、HoYoWiki の書物「地域住民の皆さんへのお知らせ」「死とは憂いなき安眠である」から
+    text:
+      ja: |
+        渡画泉隠の遺跡の中心にある大きな木と、その木陰。楽園の特別自然遺産に
+        定められている。
+related: [inkford-hermitage, planarcadia]
