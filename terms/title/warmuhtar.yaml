@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Warmuhtar（HoYoWiki 英語版の書物『十王司重罪人名簿』entry 1689、『歩離人民謡集』entry 1692）
+id: warmuhtar
+category: title
+name:
+  ja: 戦首
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「凶狼の逃亡」で呼雷が「戦首」と呼ばれる（wikiwiki の幕間のページ）
+    text:
+      ja: |
+        歩離人の首領の呼び名。今の戦首は呼雷。
+  - from: interlude-luofu-3
+    # 紅月と継ぐ儀式は interlude-luofu-3「俎板の鯉、掌中の魂」（椒丘の視点）#12（wikiwiki の開拓行路の写し）。
+    # 最初の戦首が都藍であることは HoYoWiki の書物『歩離人民謡集』から
+    text:
+      ja: |
+        最初の戦首は都藍。代々の戦首の体の中では紅月が脈打ち、戦首を継ぐ者は先代の
+        心臓を食べる。
+related: [borisin, hoolay, duran, crimson-moon, pack]
+match:
+  mode: strict   # 2文字の固有の言葉

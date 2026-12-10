@@ -14,6 +14,6 @@ stages:
     text:
       ja: |
         仙舟「羅浮」の丹鼎司の名家の出。目が見えなくなっている。
-related: [feixiao, xianzhou-yaoqing, foxian, alchemy-commission]
+related: [feixiao, xianzhou-yaoqing, foxian, alchemy-commission, yueyu, mok-tok]
 match:
   mode: strict   # 2文字の固有の名前

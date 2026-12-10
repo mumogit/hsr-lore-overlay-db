@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Duran（HoYoWiki 英語版の書物『歩離人民謡集』entry 1692）
+id: duran
+category: character
+name:
+  ja: 都藍
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「凶狼の逃亡」の呼雷の台詞に「都藍の子孫」と出る（HoYoWiki の開拓クエストの会話）
+    text:
+      ja: |
+        歩離人の始祖。歩離人は自分たちを「都藍の子孫」と呼ぶ。
+  - from: interlude-luofu-3
+    # interlude-luofu-3「俎板の鯉、掌中の魂」（椒丘の視点）#12（wikiwiki の開拓行路の写し）。
+    # 最初の戦首で「父狼」と呼ばれることは HoYoWiki の書物『歩離人民謡集』『歩離猟群概説』から
+    text:
+      ja: |
+        最初の戦首で、「父狼」とも呼ばれる。「長生の主」から授かった泉の中で生んだ
+        紅月を、自分の心臓と取り替えた。
+related: [borisin, warmuhtar, crimson-moon, yaoshi, pack]
+match:
+  mode: strict   # 2文字の固有の名前
