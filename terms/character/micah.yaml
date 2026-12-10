@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Micah（HoYoWiki 英語版の NPC の項目）
+id: micah
+category: character
+name:
+  ja: ミカ
+stages:
+  - from: penacony-3
+    text:
+      ja: |
+        ドリームリーフの「墓守」の一人。迷い込んだ夢追い人を守り、元の場所へ帰したり、
+        そこで生きるすべを教えたりする。
+related: [dreamflux-reef, dreamscape]
+match:
+  mode: strict   # 2文字の名前

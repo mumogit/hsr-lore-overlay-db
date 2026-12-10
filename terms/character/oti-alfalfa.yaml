@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Oti Alfalfa（HoYoWiki 英語版の書物。"Old Oti" とも呼ばれる）
+id: oti-alfalfa
+category: character
+name:
+  ja: オーディ・アルファルファ
+stages:
+  - from: penacony-4
+    text:
+      ja: |
+        ファミリーのルーサン家の当主。黄金の刻のオーディ・ショッピングセンターを
+        建てた。
+related: [alfalfa-family, golden-hour, the-family]

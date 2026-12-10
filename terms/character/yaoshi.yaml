@@ -18,6 +18,6 @@ stages:
       ja: |
         すべての生き物を育み、朽ちることを許さないとされる。仙舟では「寿瘟禍祖」と
         呼ばれ、不死の苦しみをもたらした仇とされている。
-related: [lan, xianzhou-alliance, disciples-of-sanctus-medicus, ambrosial-arbor, aeon, abundance]
+related: [lan, xianzhou-alliance, disciples-of-sanctus-medicus, ambrosial-arbor, aeon, abundance, shuhu]
 match:
   mode: strict   # 2文字の固有の名前

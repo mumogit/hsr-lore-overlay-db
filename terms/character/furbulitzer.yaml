@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Furbulitzer（HoYoWiki 英語版の "Tabloid Journalist Furbulitzer"）
+id: furbulitzer
+category: character
+name:
+  ja: タヌッツァー
+stages:
+  - from: planarcadia-1
+    text:
+      ja: |
+        たぬきの姿をしたゴシップ記者で、『週刊タヌキ』に記事を書いている。
+related: [planarcadia]

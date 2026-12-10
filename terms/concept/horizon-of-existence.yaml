@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Horizon of Existence（HoYoWiki 英語版の用語「Horizon of Existence (Phenomenon)」）
+id: horizon-of-existence
+category: concept
+name:
+  ja: 存在の地平線
+stages:
+  - from: penacony-3
+    text:
+      ja: |
+        存在と無のあいだの境目で、理論の上での「現実の果て」。博識学会は「虚無の視界」
+        と呼ぶ。自滅者はこれを見ることができ、一度見ると止まることなく引き寄せられて
+        いく。
+related: [self-annihilator, nihility, intelligentsia-guild]

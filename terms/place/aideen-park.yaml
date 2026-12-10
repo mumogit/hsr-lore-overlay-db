@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aideen Park（HoYoWiki 英語版の "Aideen Park Investigatory Rules" ほか）
+id: aideen-park
+category: place
+name:
+  ja: エディオンパーク
+stages:
+  - from: penacony-1
+    text:
+      ja: |
+        夢境の黄金の刻にあるテーマパーク。ピノコニーのソーダ「スラーダ」の会社が
+        出資している。
+related: [golden-hour, soulglad, dreamscape]

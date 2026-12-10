@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Damionis（HoYoWiki 英語版の NPC の項目）
+id: damionis
+category: character
+name:
+  ja: ダミアノス
+stages:
+  - from: amphoreus-1
+    text:
+      ja: |
+        オクヘイマにいる、探検家を名乗る人物。あきらめが悪く、粘り強い。
+related: [okhema]
