@@ -18,6 +18,6 @@ stages:
       ja: |
         その体はすでにばらばらにされている。倏忽の細胞は「ハッピー・オペ」に使われ、
         手術を受けた人の体の中に寄生して生きている。
-related: [abundance, yaoshi, emanator, high-cloud-quintet]
+related: [abundance, yaoshi, emanator, high-cloud-quintet, happiness-surgery]
 match:
   mode: strict   # 2文字の名前

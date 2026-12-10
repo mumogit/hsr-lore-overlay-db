@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Gray（HoYoWiki 英語版の書物 "Daybreak Little Gray" Post Excerpts〈entry 5317〉の題から）
+# 要確認: 人物の項目が見つからず、英語の名前は書物の題でしか確かめていない
+id: gray
+category: character
+name:
+  ja: グレー
+aliases:
+  ja:
+    - レイメイグレー
+stages:
+  - from: planarcadia-2
+    # planarcadia-2「スペクタクルの社会とその敵」#10・#18、「似姿と模倣、正義を求めて」#33（wikiwiki「開拓行路/二相楽園」のローカルの写し）。
+    # planarcadia-2〜5 の7つの節に出る
+    text:
+      ja: |
+        払暁戦隊の隊員「レイメイグレー」。隊に入る前から開拓者のファンだった。隊の中で
+        ただ一人、「ハッピー・オペ」を受けていない。
+related: [daybreak-squadron, smiles-society, happiness-surgery, trailblazer]
+match:
+  ocr: false   # 色の名前と重なる
