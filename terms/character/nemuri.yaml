@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
 # 英語の公式名: 見つからなかった（敵の名前は Memory Zone Meme "Something Unto Death"。HoYoWiki 英語版の敵の項目）
 # 要確認: id はローマ字。英語の名前を確かめる
+# 区分: 名前を持つ1体の記憶域ミームなので character にした（記憶域ミームという種類の総称は species の memory-zone-meme）
 id: nemuri
 category: character
 name:
