@@ -13,6 +13,6 @@ stages:
     text:
       ja: |
         名のないタイタンの墓。奥には「デミウルゴス・マトリクス」がある。
-related: [titan, cyrene, eternal-recurrence]
+related: [titan, cyrene, eternal-recurrence, demiurge]
 match:
   mode: strict   # 2文字の固有の名前

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Demiurge（HoYoWiki 英語版のキュレネの項目。記憶の精霊の名前）
+id: demiurge
+category: concept
+name:
+  ja: デミウルゴス
+stages:
+  - from: amphoreus-7
+    # amphoreus-7「大墓、輪廻の秘密を隠して」で「デミウルゴス・マトリクス」の名が出る（ローカルの wikiwiki「第四章(2)」の写し）
+    text:
+      ja: |
+        大墓の奥にある「デミウルゴス・マトリクス」の名に出てくるもの。マトリクスには、
+        タイタンの紋章を集めると入れる。
+  - from: amphoreus-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    #       大墓で眠っていたこと、キュレネ（PhiLia093）がその心識であることは、HoYoWiki の書物「δ-me13」から。
+    #       記憶の精霊の名前は、キュレネのキャラクターの必殺技の説明から
+    text:
+      ja: |
+        大墓で眠っていた存在。キュレネは、実はデミウルゴスの心識だとされる。
+        キュレネが戦いで呼び出す記憶の精霊の名前でもある。
+related: [great-tomb, cyrene, eternal-recurrence, remembrance]
