@@ -10,6 +10,6 @@ stages:
         ベロブルグの下層部で、住民の暮らしを守るために活動する組織。上層部から
         顧みられない下層部の人々を支え、裂界の怪物などから街を守っている。
         ゼーレやナターシャらが所属し、オレグが指導者を務める。
-related: [seele, natasha]
+related: [seele, natasha, luka]
 match:
   mode: strict   # 2文字の固有の名前

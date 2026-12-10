@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Furnace Core（HoYoWiki 英語版の書物 "A Letter to All of Furnace Core Base" と、用語「Jarilo-VI (Location)」）
+id: furnace-core
+category: place
+name:
+  ja: 炉心
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの上層部と下層部をつなぐ柱。かつては人の通り道だったが、今は
+        使われていない。主のいないロボットたちが住みついている。
+related: [belobog, automaton]
+match:
+  mode: strict   # 2文字の固有の名前

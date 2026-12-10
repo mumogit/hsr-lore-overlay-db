@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Julian（HoYoWiki 英語版の NPC の項目）
+id: julian
+category: character
+name:
+  ja: ジュリアン
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        モグラ党の子どもで、「百面相のジュリアン」と呼ばれる。大人に化けるのが得意。
+related: [hook]

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Architects（HoYoWiki 英語版の模擬宇宙の「事象」の項目、書物 "Belobog Chronicles: Before the Eternal Freeze"）
+id: architects
+category: faction
+name:
+  ja: 建創者
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        「存護」の星神クリフォトを信じる人々。クリフォトにならい、星々に人を守る壁を
+        築く。なぜ壁を築くのかには諸説があり、本当のところは分からない。ヤリーロ-VIでは、
+        建創者たちがクリフォトの加護のもとでベロブルグを築いた。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        古代の巨大な機械「造物エンジン」も、建創者が作ったものである。
+  - from: interlude-jarilo-vi
+    text:
+      ja: |
+        700年以上前、スターピースカンパニーは、星核の災いと戦う建創者たちに多額の
+        資金を出した。
+related: [qlipoth, preservation, belobog, alisa-rand, defense-of-belobog, engine-of-creation]
