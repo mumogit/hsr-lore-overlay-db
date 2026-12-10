@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dawn Device（HoYoWiki 英語版の書物 "Ode to the Dawn Device" entry 3860）
+id: dawn-device
+category: item
+name:
+  ja: 黎明のミハニ
+stages:
+  - from: amphoreus-4
+    # 物語で名前が出るのは amphoreus-4「石板よ、なぜ灯火に耳を傾けない」#1。光が嘘の神託で保たれていたことは同じ節の #10・#12
+    # （wikiwiki「開拓行路/オンパロス」のローカルの写し）。その段階で明かされる正体。
+    # エーグルが造ったことは HoYoWiki の敵「サンライトグリフォン」の説明から（用語が何かを言う部分なので、最初の段階に置いた）
+    text:
+      ja: |
+        タイタン・エーグルが造り、聖都オクヘイマを照らしてきた光。その光は、司祭に
+        化けたサフェルが告げた「光は永久に消えない」という嘘の神託によって保たれて
+        いた。
+related: [okhema, aquila, cipher, kephale]
