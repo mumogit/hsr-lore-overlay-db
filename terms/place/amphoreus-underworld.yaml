@@ -7,15 +7,12 @@ name:
   ja: 冥界
 stages:
   - from: amphoreus-3
+    # 花海は amphoreus-3「渡船よ、ステュクスの向こうへと運べ」の中の開拓探遊「アンティリン花が咲き誇る冥界」（wikiwiki「第四章」のローカルの写し）
     text:
       ja: |
         オンパロスで、死んだ者の魂が行き着く世界。ステュクスが荒れた地へ流れ込んで、
         冥界への道になっている。魂はタイタン・タナトスが舟で向こう岸へ渡す。
-  - from: amphoreus-8
-    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（タナトスの用語と同じ）
-    text:
-      ja: |
-        アンティリンの花が咲く花海がある。
+        ステュクスの終わりに、アンティリンの花が咲く花海がある。
 related: [river-of-souls, thanatos, castorice, amphoreus]
 match:
   mode: strict   # 2文字の名前
