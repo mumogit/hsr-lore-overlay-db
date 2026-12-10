@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id は、英語名のある「仙舟「羅浮」」のほかをローマ字にした
+id: xianzhou-luofu-belobog-gokei-boeki-kyotei
+category: concept
+name:
+  ja: 仙舟「羅浮」-ベロブルグ互恵貿易協定
+stages:
+  - from: luofu-3
+    # 段階: イベント「星天演武典礼」（Ver.2.5）の冒険クエスト「喝采が鳴り止んだとしても」第5章の要約（wikiwiki のローカルの写し）にだけ出る。
+    #   発生条件が分からないので、羅浮の章の最後の段階に置いた
+    text:
+      ja: |
+        仙舟「羅浮」とベロブルグのあいだで結ばれた、貿易の協定。
+related: [xianzhou-luofu, belobog]

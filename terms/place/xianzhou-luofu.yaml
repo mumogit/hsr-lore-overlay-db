@@ -19,6 +19,6 @@ stages:
       ja: |
         仙舟同盟の今も残る6隻の旗艦の一つ。スターピースカンパニーと貿易の取り決めを
         結んでいる。
-related: [xianzhou-alliance, cloud-knights, seat-of-divine-foresight, ambrosial-arbor, central-starskiff-haven, jade-gate, jiemeng-yuzhao]
+related: [xianzhou-alliance, cloud-knights, seat-of-divine-foresight, ambrosial-arbor, central-starskiff-haven, jade-gate, jiemeng-yuzhao, xianzhou-luofu-belobog-gokei-boeki-kyotei]
 match:
   mode: strict   # 別名「羅浮」は2文字の固有の名前

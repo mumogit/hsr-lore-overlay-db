@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Furiae Archer（HoYoWiki の敵の項目 entry 3366 の英語版）
+id: furiae-archer
+category: species
+name:
+  ja: 天罰の狩人
+stages:
+  - from: amphoreus-8
+    # 段階: 冒険クエスト「かつて、アーカディアの地に」（wikiwiki のローカルの写し）と、敵の項目（HoYoWiki entry 3366）に出る。
+    #   本編で出る節は確かめていない。冒険クエストの発生条件が分からないので、オンパロスの章の最後の段階に置いた
+    text:
+      ja: |
+        「紛争」のタイタンが生み出した眷属で、体にニカドリーの黄金の血が流れる。クレムノスの軍のために、荒野の獣や戦場の敵を狩る。
+related: [titan-strife, nikador, castrum-kremnos]
