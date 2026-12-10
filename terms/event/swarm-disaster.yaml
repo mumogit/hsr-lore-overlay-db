@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Swarm Disaster（HoYoWiki 英語版の星神シペの項目 entry 894。模擬宇宙の拡張の名前も同じ）
+id: swarm-disaster
+category: event
+name:
+  ja: 宇宙の蝗害
+stages:
+  - from: penacony-finale
+    # 物語で語が出るのは penacony-finale「樹上にある災いの兆し」（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）。
+    # もっと前の段階で語が出るかは確かめていない。星神たちがタイズルスを討って終わらせたことは HoYoWiki 英語版のシペの項目から
+    text:
+      ja: |
+        「繁殖」の星神タイズルスのスウォームが宇宙に広がった大災害。シペなどの星神が
+        タイズルスを討って終わらせた。夢の主は、「秩序」の運命が最も栄えたのはこの
+        時代だったと語る。
+related: [the-swarm, tayzzyronth, propagation, xipe, order, dreammaster]

@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Razalina（HoYoWiki 英語版の開拓クエスト entry 2629 の台詞）
+id: razalina
+category: character
+name:
+  ja: ラザリナ
+stages:
+  - from: penacony-1
+    # penacony-1「この夜の果てへ」#1 で、パムがピノコニーに残ったナナシビトを探すよう頼む（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。
+    # 名前は英語版の台詞で確かめた
+    text:
+      ja: |
+        星穹列車のナナシビトで、ピノコニーに残った一人。
+  - from: penacony-3
+    # penacony-3「民たちの敵」#3、「小さな町の奇人」#9（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの「開拓」のために亡くなり、墓がドリームリーフにある。記憶域の流れを
+        測る「ラザリナの測量法」を残した。
+  - from: penacony-finale
+    # penacony-finale「自分の死に際」（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        遺した「憶質の航路」は、記憶域に迷い込んだ人を、願いのかなう場所へ流れ着かせる。
+related: [nameless, astral-express, tiernan, watchmaker, dreamflux-reef]

@@ -15,10 +15,10 @@ stages:
       ja: |
         実は、「虚無」の星神IXの影から戻ってきた自滅者である。
   - from: penacony-3
-    # penacony-3「列車大強盗」で確かめた（ローカルの wikiwiki の写し）。penacony-1・2 では、アベンチュリンの推測として「使令」の語が出るだけ
+    # penacony-3「ブレットとブレイン」の前書き、「列車大強盗」で確かめた（ローカルの wikiwiki の写し）。penacony-1・2 では、アベンチュリンの推測として「使令」の語が出るだけ
     text:
       ja: |
         「虚無」の使令である。
-related: [galaxy-rangers, self-annihilator, emanator, ix, nihility]
+related: [galaxy-rangers, self-annihilator, emanator, ix, nihility, tiernan]
 match:
   mode: strict   # 2文字の名前。ふつうの言葉（よみ）とも重なる
