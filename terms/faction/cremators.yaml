@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Cremators（HoYoWiki 英語版の派閥の項目 entry 972、ダリアの項目の所属の欄）
+id: cremators
+category: faction
+name:
+  ja: 焼却人
+stages:
+  - from: penacony-finale
+    # penacony-finale「2つに分かれた夢」でダリアが焼却人だと分かる（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）。
+    # メモキーパーを目指して欲に負けた者がなることは、HoYoWiki のブラックスワンのキャラクターストーリーから
+    text:
+      ja: |
+        メモキーパーを目指しながら欲に負けた者たち。記憶を焼いて書き換える。ダリアは
+        焼却人である。
+related: [the-dahlia, memokeeper, garden-of-recollection, black-swan, remembrance]

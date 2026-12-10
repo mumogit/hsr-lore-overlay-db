@@ -17,6 +17,6 @@ stages:
     text:
       ja: |
         「秩序」の星神エナをのみ込み、一つになったとされる。
-related: [harmony, aeon, ena, the-family, harmonic-strings]
+related: [harmony, aeon, ena, the-family, harmonic-strings, swarm-disaster]
 match:
   mode: strict   # 2文字の名前（報告に書いた）

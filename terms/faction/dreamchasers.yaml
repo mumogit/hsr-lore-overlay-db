@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamchasers（HoYoWiki 英語版の品物 "Dreamchaser's Letter"、書物 "Excerpts from Dreamscape Crime Files"）
+# 区分: 人の集まりなので faction にした
+id: dreamchasers
+category: faction
+name:
+  ja: 夢追い人
+stages:
+  - from: penacony-3
+    # penacony-3「小さな町の奇人」#13、「明日へ続く唯一の道」#3（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        夢を追ってピノコニーに来た人々。家財を売り払って美しい夢に入る客もいる。
+related: [penacony, dreamflux-reef, micah, dreamscape]
+match:
+  ocr: false   # ふつうの言葉と重なる

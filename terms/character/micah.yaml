@@ -10,6 +10,6 @@ stages:
       ja: |
         ドリームリーフの「墓守」の一人。迷い込んだ夢追い人を守り、元の場所へ帰したり、
         そこで生きるすべを教えたりする。
-related: [dreamflux-reef, dreamscape]
+related: [dreamflux-reef, dreamscape, dreamchasers]
 match:
   mode: strict   # 2文字の名前

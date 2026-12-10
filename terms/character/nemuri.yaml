@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 見つからなかった（敵の名前は Memory Zone Meme "Something Unto Death"。HoYoWiki 英語版の敵の項目）
+# 要確認: id はローマ字。英語の名前を確かめる
+id: nemuri
+category: character
+name:
+  ja: ネムリ
+aliases:
+  ja:
+    - 記憶域ミーム「死へ向かうのは何物」
+stages:
+  - from: penacony-3
+    # 名前は penacony-3「民たちの敵」#11 で出る（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。
+    # 「死」として出るのは penacony-1「鏡の中にある如く」から。飼いならされた「死」であることは penacony-3「小さな町の奇人」（wikiwiki「第三章」）。
+    # ミーシャは「ネム」と呼ぶ（短いので別名にしていない）
+    text:
+      ja: |
+        ドリームリーフで飼いならされた記憶域ミーム「死」。ギャラガーが使い、人を
+        ドリームリーフや夢境ショップへ送る。
+related: [memory-zone-meme, gallagher, dreamflux-reef]
