@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 要確認: 英語の公式名が見つからなかったので、id は「波月古海」のローマ字にした
+# 英語の公式名: Lunarescent Depths（HoYoWiki の書物『建木の玄根の観測記録碑』entry 1338 の同じ文で確認。
+#   日本語「波月古海の底に設置され」、英語「at the bottom of the Lunarescent Depths」）。
+#   id は英語名が分かる前に付けたローマ字のまま（一度リリースした id は変えられない）
 id: boyue-guhai
 category: place
 name:
