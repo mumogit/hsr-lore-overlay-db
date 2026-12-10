@@ -9,6 +9,6 @@ stages:
       ja: |
         銀河の各地から集められた、ふしぎな性質や力を持つ品。宇宙ステーション「ヘルタ」
         では、研究者たちが奇物を集めて番号を付けて収め、研究している。
-related: [herta-space-station, herta, simulated-universe]
+related: [herta-space-station, herta, simulated-universe, storage-zone]
 match:
   mode: strict   # 2文字の固有の言葉
