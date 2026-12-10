@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 種類: 工造司が作る道具（同じものがいくつもある）なので item にした
+id: diting
+category: item
+name:
+  ja: 諦聴
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の工造司が作った、人や物を探す機巧の犬。残された跡をたどって、
+        探す相手のもとへ導く。
+related: [artisanship-commission]
+match:
+  mode: strict   # 2文字の固有の名前

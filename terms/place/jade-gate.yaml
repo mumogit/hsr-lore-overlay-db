@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: jade-gate
+category: place
+name:
+  ja: 玉界門
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        仙舟「羅浮」の門。外から来る船はここを通って羅浮に出入りし、多くの星槎が
+        行き交う。この門を通って初めて、羅浮に着いたとみなされる。
+related: [xianzhou-luofu, starskiff]

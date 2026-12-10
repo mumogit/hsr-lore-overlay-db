@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 要確認: 英語の公式名が見つからなかったので、id は「波月古海」のローマ字にした
+id: boyue-guhai
+category: place
+name:
+  ja: 波月古海
+aliases:
+  ja:
+    - 古海
+stages:
+  - from: luofu-2
+    text:
+      ja: |
+        仙舟「羅浮」の鱗淵境に広がる海。奥には建木の根「建木の玄根」がある。持明族は
+        かつて古海の水を引いて鱗淵境を沈め、建木を封じ込める器にした。
+  - from: luofu-3
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        羅浮の持明族の聖地で、脱鱗の近い持明族はこの海に帰る。もとは羅浮の外にあった
+        海で、昔の龍尊が龍師たちを率いて、羅浮の洞天の中に移したとされる。
+related: [scalegorge-waterscape, vidyadhara, ambrosial-arbor, vidyadhara-preceptors]
+match:
+  mode: strict   # 別名「古海」は2文字の固有の名前

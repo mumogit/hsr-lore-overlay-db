@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: verdant-knights
+category: faction
+name:
+  ja: 青丘軍
+stages:
+  - from: interlude-luofu-2
+    text:
+      ja: |
+        仙舟「曜青」の精鋭部隊で、狐族が中心となっている。歩離人をはじめとする敵の
+        大軍に突撃し、退けてきた。
+related: [xianzhou-yaoqing, foxian, feixiao, borisin]
