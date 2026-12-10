@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Seliose（HoYoWiki 英語版の書物 "A True History of the Daythunder Knight" entry 3875。呼び名は Daythunder Knight）
+id: seliose
+category: character
+name:
+  ja: セネオス
+aliases:
+  ja:
+    - 「陽雷の騎士」
+    - 陽雷の騎士
+stages:
+  - from: amphoreus-4
+    # amphoreus-4「識院よ、悠々と今昔を見極めよ」#2、「詩人よ、天空を語れ・上」の前書き・#6・#26、「詩人よ、天空を語れ・下」#3・#4
+    # （wikiwiki「開拓行路/オンパロス」のローカルの写し）。エーグルと一つになったことは、その段階で明かされる正体
+    text:
+      ja: |
+        「陽雷の騎士」と呼ばれる、ヒアンシーの先祖の英雄。黄金裔で、父は輝きの民、
+        母は雨の民。「天空」のタイタンを倒して火を追う時代を始めたと伝わるが、じつは
+        人であることを捨て、エーグルと一つになった。
+related: [hyacine, aquila, eye-of-twilight, titan-sky, chrysos-heirs]

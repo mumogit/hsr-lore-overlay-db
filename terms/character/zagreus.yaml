@@ -7,6 +7,10 @@ name:
 aliases:
   ja:
     - 「飛翔する幣」
+    - text: 「シーフ」バトルズ   # 別の姿。英語 "Spirithief" Bartholos
+      from: amphoreus-4   # 正体が明かされる amphoreus-4「宝箱よ、過去を孤独で抱き締めよ」#13（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    - text: バトルズ
+      from: amphoreus-4
 stages:
   - from: amphoreus-1
     # 名前は「ザグレウスの手」として 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で出る
@@ -19,6 +23,12 @@ stages:
       ja: |
         怪盗サフェルは、ザグレウスの神権を継いだ「ザグレウスの半神」である。災厄の
         三タイタンの1柱。
+  - from: amphoreus-4
+    # amphoreus-4「宝箱よ、過去を孤独で抱き締めよ」#13（wikiwiki「開拓行路/オンパロス」のローカルの写し）。その段階で明かされる正体
+    text:
+      ja: |
+        オクヘイマで盗みをはたらく「シーフ」バトルズは、ザグレウスが姿を変えたもの
+        だった。
   - from: amphoreus-8
     # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
     text:

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Citizens' Assembly（HoYoWiki 英語版の書物 "A Study of the Citizens' Assembly" entry 3755）
+# 区分: オクヘイマの市民の集まりなので faction にした
+id: citizens-assembly
+category: faction
+name:
+  ja: 民会
+stages:
+  - from: amphoreus-3
+    # amphoreus-3「紡錘よ、歳月の経緯を紡げ」から出る。中身は「市民よ、激浪に耳を傾けよ」#7・#8・#13・#16（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        オクヘイマの市民が投票で物事を決める集まり。陶片を壺に投じて票を入れる。
+        神を冒涜した者の刑も、民会の「喝采投票」で決まる。
+related: [okhema, council-of-elders, lygus]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false     # ふつうの言葉と重なる

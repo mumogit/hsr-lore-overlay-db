@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Krateros（HoYoWiki 英語版の書物 "Worn Stone Letter Tablet" entry 3518）
+id: krateros
+category: character
+name:
+  ja: ケラウトルス
+stages:
+  - from: amphoreus-2
+    # amphoreus-2「栄光よ、飲み干した毒を退けよ」から出る（wikiwiki「第四章」「開拓行路/オンパロス」のローカルの写し）。amphoreus-4 まで何節にも出る。
+    # 「王の翼の精鋭」の呼び名は HoYoWiki の書物『参謀学入門（序文）』から（用語が何かを言う部分なので、最初の段階に置いた）
+    text:
+      ja: |
+        クレムノスの老将で、「王の翼の精鋭」と呼ばれた。
+related: [castrum-kremnos, mydei]
