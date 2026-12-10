@@ -10,5 +10,5 @@ stages:
   - from: jarilo-vi-1
     text:
       ja: |
-        シルバーメイン戍衛官。規律を重んじる誠実な軍人で、大守護者への忠誠心が厚い。
-related: [silvermane-guards, cocolia, bronya, lynx, serval]
+        ベロブルグのシルバーメイン戍衛官。規律を重んじる誠実な軍人で、大守護者への忠誠心が厚い。
+related: [silvermane-guards, cocolia, bronya, lynx, serval, belobog]

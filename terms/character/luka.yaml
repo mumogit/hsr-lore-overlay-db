@@ -9,8 +9,8 @@ stages:
     # 段階: 本編では確かめられないので、初めて出る惑星の章の最後の段階に置いた（出典は同行クエストとアーカイブ）
     text:
       ja: |
-        義手のボクサーで、地炎の一員。ボルダータウンのファイトクラブのチャンピオンで、
+        義手のボクサーで、地炎の一員。ベロブルグの下層部、ボルダータウンのファイトクラブのチャンピオンで、
         オレグの弟子。ハンマータウンの鍛冶屋で育った。明るく、細かいことにこだわらない。
-related: [wildfire, seele, oleg, boulder-town]
+related: [wildfire, seele, oleg, boulder-town, belobog]
 match:
   mode: strict   # 2文字の名前

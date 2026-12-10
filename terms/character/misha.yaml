@@ -7,7 +7,7 @@ stages:
   - from: penacony-1
     text:
       ja: |
-        ホテル・レバリーのドアボーイ。礼儀正しく聡明な少年で、働き者で機械の修理が
+        ピノコニーのホテル・レバリーのドアボーイ。礼儀正しく聡明な少年で、働き者で機械の修理が
         得意。祖父のような銀河の冒険家になるのが夢で、星穹列車の「開拓」の旅に
         あこがれている。
   - from: penacony-3
@@ -16,4 +16,4 @@ stages:
       ja: |
         正体は、時計屋ミハイルの子ども時代の夢「稚児の夢」の主人公。クロックボーイの
         親友で、若い見習いとして描かれ、ミハイルの人生を映した存在でもある。
-related: [the-reverie, watchmaker, a-childs-dream, clockie, astral-express]
+related: [the-reverie, watchmaker, a-childs-dream, clockie, astral-express, penacony]
