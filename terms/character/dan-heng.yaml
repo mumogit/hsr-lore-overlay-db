@@ -25,10 +25,16 @@ stages:
       ja: |
         持明族の龍尊・飲月君の生まれ変わりで、前世では建木を見張る務めを負っていた。
         前世の力を受け入れて、持明族の本来の姿「丹恒・飲月」になることができる。
+  - from: luofu-3
+    # 段階: 同行クエスト「流雲無痕」#3（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。遊べるのは luofu-3 のクリア後なので、
+    #   第二章の最後の段階に置いた
+    text:
+      ja: |
+        持明族の「雲吟の術」を使える。
   - from: amphoreus-7
     text:
       ja: |
         「大地」の神権を継ぐ黄金裔としての姿「丹恒・騰荒」も持ち、「大地」の火種を守る。
-related: [astral-express, march-7th, trailblazer, blade, dan-feng, imbibitor-lunae, vidyadhara, xianzhou-luofu, terravox, titan-earth, georios]
+related: [astral-express, march-7th, trailblazer, blade, dan-feng, imbibitor-lunae, vidyadhara, xianzhou-luofu, terravox, titan-earth, georios, cloudhymn]
 match:
   mode: strict   # 2文字の固有の名前

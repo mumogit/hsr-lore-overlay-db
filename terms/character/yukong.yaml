@@ -8,6 +8,12 @@ stages:
     text:
       ja: |
         仙舟「羅浮」の天舶司の長。狐族で、かつて名を馳せた飛行士であり、弓の名手でもある。
+  - from: luofu-3
+    # 段階: 同行クエスト「私はもう空に触れてしまった」#3（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。
+    #   写しでは luofu-2 の欄で、発生条件は分からないので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        晴霓という娘がいる。
 related: [sky-faring-commission, tingyun, foxian, palace-of-astrum]
 match:
   mode: strict   # 2文字の固有の名前

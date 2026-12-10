@@ -9,4 +9,9 @@ stages:
       ja: |
         星核ハンターの一員の女性。主人公の体に星核を埋め込んだ人物だが、その目的や、
         なぜ主人公を選んだのかはわかっていない。
-related: [stellaron-hunters, stellaron, silver-wolf, trailblazer, blade]
+  - from: luofu-1
+    # luofu-1「星は周り、未来を予知す」#2（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）で、言霊で雲騎軍を操る
+    text:
+      ja: |
+        「言霊」を使い、言葉で人を操ることができる。
+related: [stellaron-hunters, stellaron, silver-wolf, trailblazer, blade, xianzhou-luofu]
