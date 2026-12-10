@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Geomarrow（HoYoWiki 英語版の "Perfect Geomarrow Crystal" "Geomarrow Probe" ほか）
+id: geomarrow
+category: item
+name:
+  ja: 地髄
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの下層部で掘り出される鉱石で、明かりや暖房などに使われる。下層部の
+        鉱夫たちは、地髄を掘って暮らしを立てている。
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        上層部と下層部の行き来が封じられていたあいだも、地髄の運搬路だけは動いていた。
+related: [belobog]
+match:
+  mode: strict   # 2文字の固有の言葉
