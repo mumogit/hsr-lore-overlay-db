@@ -12,6 +12,6 @@ stages:
     text:
       ja: |
         星核ハンターの一員の少女。ゲームを好み、ハッキングの腕に長ける。
-related: [stellaron-hunters, kafka, screwllum]
+related: [stellaron-hunters, kafka, screwllum, punklorde, aether-cartridge]
 match:
   mode: strict   # 2文字の固有の名前

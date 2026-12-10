@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Punklorde（HoYoWiki の次元界オーナメント「ステージゼロ：パンクロード」entry 5012 の英語版〈Punklorde Stage Zero〉で確認）
+# 区分: ハッカーたちの世界とも、同じ名前のゲームとも書かれるので、場所ではなく concept にした
+id: punklorde
+category: concept
+name:
+  ja: パンクロード
+stages:
+  - from: jarilo-vi-2
+    # 段階: 同行クエスト「パンクロード精神」（Ver.1.1）#7・#14（wikiwiki「開拓行路/宇宙ステーション「ヘルタ」」のローカルの写し）。
+    #   発生条件は開拓レベル21だけで、遊べるようになる章を確かめられないので、序章ではそのレベルに届かないとみて、
+    #   第一章の最後の段階に置いた
+    # 要確認: 同じ名前のゲームであることは、遺物の説明（entry 5012）の検索結果の要約だけで読んだ
+    text:
+      ja: |
+        ハッカーたちの世界の名で、同じ名前のゲームでもある。銀狼はパンクロードの
+        ハッカーである。パンクロードのハッカーは、侵入した先に挑戦状としてわざと
+        手がかりを残すことを好み、それを「パンクロード精神」と呼ぶ。
+related: [silver-wolf, aether-cartridge]
