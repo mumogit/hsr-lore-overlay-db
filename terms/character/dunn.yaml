@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dunn（HoYoWiki 英語版の NPC の項目）
+id: dunn
+category: character
+name:
+  ja: ダン
+stages:
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        シルバーメインの隊長。セーバルの昔なじみで、かつて一緒にバンドを組んでいた。
+related: [silvermane-guards, serval]
+match:
+  mode: strict   # 2文字の名前

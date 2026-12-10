@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Outlying Snow Plains（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: outlying-snow-plains
+category: place
+name:
+  ja: 郊外雪原
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの郊外に広がる雪原。
+related: [belobog, jarilo-vi]

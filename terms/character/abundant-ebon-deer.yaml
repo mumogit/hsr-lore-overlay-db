@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: abundant-ebon-deer
+category: character
+name:
+  ja: 豊穣の玄鹿
+stages:
+  - from: luofu-1
+    text:
+      ja: |
+        建木の根が、仙舟「羅浮」の工造司の各所から力を吸い上げて生み出した霊獣。
+        力の源が断たれない限り、倒れても何度でもよみがえる。
+related: [ambrosial-arbor, artisanship-commission, creation-furnace]

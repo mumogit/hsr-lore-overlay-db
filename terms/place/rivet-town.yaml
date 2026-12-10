@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rivet Town（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: rivet-town
+category: place
+name:
+  ja: リベットタウン
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの下層部にある、廃坑の町。孤児院が残っている。
+related: [belobog, bronya, seele]

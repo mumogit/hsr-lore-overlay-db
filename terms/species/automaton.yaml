@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Automaton（HoYoWiki 英語版の敵の項目 "Automaton Grizzly" など）
+id: automaton
+category: species
+name:
+  ja: 自動機兵
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ヤリーロ-VIで動く機械の兵たち。下層部では、スヴァローグに従って動くものもいる。
+  - from: interlude-jarilo-vi
+    text:
+      ja: |
+        700年以上前、スターピースカンパニーの資金で、ベロブルグの城壁と一緒に作られた。
+related: [svarog, belobog, interastral-peace-corporation]

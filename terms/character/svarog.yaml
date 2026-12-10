@@ -9,4 +9,4 @@ stages:
       ja: |
         下層部にあるロボットたちの集落「機械集落」を率いる大型のロボット。少女クラーラを
         守りながら暮らしている。冷静で合理的な判断を下し、よそ者を簡単には近づけない。
-related: [clara]
+related: [clara, automaton, robot-settlement]

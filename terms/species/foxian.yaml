@@ -19,6 +19,6 @@ stages:
     text:
       ja: |
         歩離人とは祖先を同じくする。仙舟「曜青」には、狐族の精鋭部隊「青丘軍」がいる。
-related: [borisin, xianzhou-yaoqing, starskiff, long-life-species]
+related: [borisin, xianzhou-yaoqing, starskiff, long-life-species, moon-rage, verdant-knights]
 match:
   mode: strict   # 2文字の固有の言葉

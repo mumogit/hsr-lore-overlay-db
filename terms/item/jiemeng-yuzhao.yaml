@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 要確認: 英語の公式名が見つからなかったので、id は「結盟玉兆」のローマ字にした
+id: jiemeng-yuzhao
+category: item
+name:
+  ja: 結盟玉兆
+stages:
+  - from: luofu-3
+    text:
+      ja: |
+        仙舟「羅浮」が盟友の証として贈る、2つで1組の玉。片方を握って言葉を送ると、
+        もう片方に届く。これを持つ者のもとへは、羅浮の雲騎軍が銀河の果てからでも
+        駆けつけるとされる。
+related: [xianzhou-luofu, cloud-knights, jing-yuan]

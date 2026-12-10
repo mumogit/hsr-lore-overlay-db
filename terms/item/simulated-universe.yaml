@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 種類: 研究のために作られた仕組み（仮想の宇宙）なので item にした
+id: simulated-universe
+category: item
+name:
+  ja: 模擬宇宙
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        ヘルタが天才クラブの仲間たちと作った、宇宙を模した仮想の世界。人が中に入って
+        旅することができ、星神と運命の秘密を探るための研究に使われている。
+related: [herta, genius-society, aeon, path, curio]
