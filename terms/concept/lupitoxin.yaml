@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lupitoxin（HoYoWiki の書物『十王司重罪人名簿』の英語版）
+id: lupitoxin
+category: concept
+name:
+  ja: 狼毒
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「折獄を論じる是非」#5（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。恐怖を起こさせることは書物から
+    text:
+      ja: |
+        歩離人が出すフェロモンで、相手に恐怖を起こさせる。会う前に丹薬を飲むか、呼吸のマスクを着けて防ぐ。
+related: [borisin, hoolay]
+match:
+  mode: strict   # 2文字の名前

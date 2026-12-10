@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: cursed sword（HoYoWiki の雲璃の項目 entry 2642 の英語版の紹介文「cursed swords」。日本語版の同じ所は「魔剣」）
+id: cursed-sword
+category: item
+name:
+  ja: 魔剣
+stages:
+  - from: interlude-luofu-2
+    # interlude-luofu-2「剣を受け継ぐ流星」の中の「三月なのか：修行の成果」#10 で語が出る（wikiwiki の開拓行路の写し）。
+    # 何かは雲璃の同行クエスト「争いの剣は命吹き込む鋤へ」#7 と、HoYoWiki の雲璃の紹介文から
+    text:
+      ja: |
+        職人が歳陽を鋳込んで作った剣。持ち主の剣技を急に上げるが、血を吸い、最後は持ち主を操られた屍にする。朱明から流れ出た魔剣を、雲璃は狩っている。
+related: [yunli, hanguang, heliobus, xianzhou-zhuming]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false   # ふつうの言葉（魔剣）と重なる

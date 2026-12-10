@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: war slave（HoYoWiki の飛霄の項目 entry 2947 の英語版のキャラクターストーリー「borisin war slave」。日本語版の同じ所は「戦奴」）
+id: war-slave
+category: concept
+name:
+  ja: 戦奴
+stages:
+  - from: interlude-luofu-3
+    # interlude-luofu-3「囲師必闕、赤血の檄」#9・#12（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）
+    text:
+      ja: |
+        歩離人に使われる、ほかの種族の戦いの奴隷。飛霄は、かつて歩離人の戦奴だった狐族である。
+related: [borisin, foxian, feixiao]
+match:
+  mode: strict   # 2文字の名前

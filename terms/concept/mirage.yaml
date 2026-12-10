@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mirage（要確認）
+# 要確認: 英語名。HoYoWiki の「雲吟隠跡」entry 2328 で、「蜃影反響」が英語版で「Mirage Echolocation」になっているところから考えた。
+#   「蜃影」だけの英語は確かめていない
+id: mirage
+category: concept
+name:
+  ja: 蜃影
+stages:
+  - from: luofu-2
+    # luofu-2「金鼎に霊樹、窮地に梼杌」#12 で語が出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。何かは同行クエスト「龍、其の郷に帰りて」#14 から
+    text:
+      ja: |
+        持明族が脱鱗して生まれ変わるときに残す、前世の記憶。
+related: [vidyadhara, dan-feng, dan-heng]
+match:
+  mode: strict   # 2文字の名前

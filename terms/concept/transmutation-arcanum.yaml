@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Transmutation Arcanum（HoYoWiki の雲上の五騎士の項目の英語版）
+id: transmutation-arcanum
+category: concept
+name:
+  ja: 龍化妙法
+stages:
+  - from: luofu-3
+    # 段階: 丹恒の同行クエスト「龍、其の郷に帰りて」#14・#15（wikiwiki の開拓行路の写し）と、アーカイブに出る。
+    #   同行クエストは第二章のあとに遊べるので、第二章の最後の段階に置いた（丹楓の luofu-3 の本文にも名前がある）
+    text:
+      ja: |
+        持明族に伝わる術で、新しい命を生み出せる。丹楓はこの術に手を染め、「厄龍」が生まれた。
+related: [dan-feng, vidyadhara, high-cloud-quintet]

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Spirit Whisper（HoYoWiki のカフカの項目の英語版）
+id: spirit-whisper
+category: concept
+name:
+  ja: 言霊
+stages:
+  - from: luofu-1
+    # luofu-1「星は周り、未来を予知す」#2（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。序章・第一章で語が出るかは確かめていない
+    text:
+      ja: |
+        カフカの能力。言葉で相手に催眠をかけ、操る。
+related: [kafka, stellaron-hunters]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false   # ふつうの言葉（言霊）と重なる
