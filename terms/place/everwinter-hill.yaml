@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Everwinter Hill（HoYoWiki 英語版のマップの項目「Jarilo-VI」。「歴戦余韻」の説明に "The last battle with Cocolia on the Everwinter Hill"）
+id: everwinter-hill
+category: place
+name:
+  ja: 常冬峰
+stages:
+  - from: jarilo-vi-2
+    # 段階: 名前が出る節を確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    text:
+      ja: |
+        ヤリーロ-VIの雪の峰。カカリアとの最後の戦いの場になった。
+related: [cocolia, jarilo-vi]

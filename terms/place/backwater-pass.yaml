@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Backwater Pass（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: backwater-pass
+category: place
+name:
+  ja: 外縁通路
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの外れの通路。裂界に侵された路地が、街の中心に迫っている。
+related: [belobog, fragmentum]

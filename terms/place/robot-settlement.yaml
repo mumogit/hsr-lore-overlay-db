@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Robot Settlement（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: robot-settlement
+category: place
+name:
+  ja: 機械集落
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの下層部にある、スヴァローグが率いるロボットたちの集落。入るには
+        認証が要る。
+related: [svarog, clara, belobog]

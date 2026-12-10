@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Silvermane Guard Restricted Zone（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: silvermane-guard-restricted-zone
+category: place
+name:
+  ja: シルバーメイン禁区
+stages:
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        シルバーメインが管理する区域で、警備が厳しい。禁区全体にエネルギーを送る
+        機関エネルギー中枢がある。
+related: [silvermane-guards, belobog]

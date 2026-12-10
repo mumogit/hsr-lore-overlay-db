@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Great Mine（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: great-mine
+category: place
+name:
+  ja: 大鉱区
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの下層部にある、鉱脈と地髄の採掘場。下層部の昇降機がある。
+related: [geomarrow, belobog]

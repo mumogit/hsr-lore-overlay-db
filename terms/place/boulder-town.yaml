@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Boulder Town（HoYoWiki 英語版の "Boulder Town Super League" ほか）
+id: boulder-town
+category: place
+name:
+  ja: ボルダータウン
+stages:
+  - from: jarilo-vi-1
+    text:
+      ja: |
+        ベロブルグの下層部の拠点となる町。ナターシャの診療所や
+        ファイトクラブがある。
+related: [belobog, natasha, hook, moles, wildfire]

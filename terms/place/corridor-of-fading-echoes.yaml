@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Corridor of Fading Echoes（HoYoWiki 英語版のマップの項目「Jarilo-VI」）
+id: corridor-of-fading-echoes
+category: place
+name:
+  ja: 残響回廊
+stages:
+  - from: jarilo-vi-2
+    text:
+      ja: |
+        ベロブルグでもっとも危険とされる、裂界の迷宮。奥は北の雪原につながっている。
+related: [fragmentum, belobog]

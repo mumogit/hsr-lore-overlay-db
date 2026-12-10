@@ -10,6 +10,6 @@ stages:
         星核の影響で現実がゆがみ、裂けてしまった空間。中では危険な怪物が生まれ、
         周りの土地を少しずつ侵していく。ヤリーロ-VIでは、ベロブルグの外に広がる
         雪原や下層部が、裂界の脅威にさらされている。
-related: [stellaron, jarilo-vi]
+related: [stellaron, jarilo-vi, backwater-pass, corridor-of-fading-echoes]
 match:
   mode: strict   # 2文字の固有の言葉
