@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mastaka（HoYoWiki 英語版の "Chief Assistant Mastaka"）
+id: mastaka
+category: character
+name:
+  ja: マスタカ
+stages:
+  - from: planarcadia-7
+    text:
+      ja: |
+        アポリの首席助手。
+related: [yabuli]
