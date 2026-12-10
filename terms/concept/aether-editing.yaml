@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: aether editing（HoYoWiki の銀狼の項目 entry 710 の英語版の紹介文。日本語版の同じ所は「エーテル編集」）
+id: aether-editing
+category: concept
+name:
+  ja: エーテル編集
+stages:
+  - from: herta-space-station
+    # herta-space-station「混乱は奥底に至る」#4（wikiwiki「開拓行路/宇宙ステーション・ヘルタ」のローカルの写し）。何かは HoYoWiki の銀狼の紹介文から
+    text:
+      ja: |
+        銀狼が身につけている技で、現実のデータを書き換えられる。
+related: [silver-wolf, stellaron-hunters]

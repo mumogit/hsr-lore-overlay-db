@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Six-Phased Ice（HoYoWiki の三月なのかの項目 entry 7 の英語版のキャラクターストーリー2）
+id: six-phased-ice
+category: concept
+name:
+  ja: 六相氷
+stages:
+  - from: herta-space-station
+    # herta-space-station「星間流浪」#2（wikiwiki「開拓行路/宇宙ステーション・ヘルタ」のローカルの写し）。アーカイブの「恒氷」とは表記が違う。
+    # 能力の説明は HoYoWiki のキャラクターストーリー2から
+    text:
+      ja: |
+        三月なのかが使う力で、弓矢もこれで作る。本人は、氷ではなく、ある種の固まった結晶だと言う。三月なのかは、星穹列車が引き上げた六相氷の中から目覚めた。
+related: [march-7th, astral-express]
