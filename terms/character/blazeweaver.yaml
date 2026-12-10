@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Blazeweaver（HoYoWiki の「払暁戦隊・レッド」entry 5183 の英語版「Daybreak Squadron: Blazeweaver」）
+id: blazeweaver
+category: character
+name:
+  ja: レッド
+aliases:
+  ja:
+    - レイメイレッド
+stages:
+  - from: planarcadia-2
+    # planarcadia-2「スペクタクルの社会とその敵」#18、「似姿と模倣、正義を求めて」#20・#33（wikiwiki「開拓行路/二相楽園」のローカルの写し）
+    text:
+      ja: |
+        払暁戦隊の隊長で、幻月遊儀の請謁者。「ハッピー・オペ」を受けている。
+related: [daybreak-squadron, supplicant, phantasmoon-games, happiness-surgery]
+match:
+  ocr: false   # 色の言葉（レッド）と重なる

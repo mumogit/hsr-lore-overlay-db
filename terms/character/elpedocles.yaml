@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はカタカナから考えた形にした
+id: elpedocles
+category: character
+name:
+  ja: エルペドクレス
+stages:
+  - from: amphoreus-3
+    # amphoreus-3「市民よ、激浪に耳を傾けよ」#9・#10（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        アナイクスの師で、神悟の樹庭の「礼拝学派」の学者。
+related: [anaxa, grove-of-epiphany]

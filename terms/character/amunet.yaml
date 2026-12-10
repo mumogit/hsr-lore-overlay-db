@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Amunet（HoYoWiki の書物「死についてわかっていること」entry 3748 の英語版）
+id: amunet
+category: character
+name:
+  ja: アミュネッタ
+stages:
+  - from: amphoreus-3
+    # amphoreus-3「行人よ、ステュクスに向けて帆を上げよ」#7〜#9、「渡船よ、ステュクスの向こうへと運べ」#12・#14（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        エイジリアの「長老」で、処刑人。キャストリスを引き取って「キャストリス」と名付け、「督戦の聖女」の在り方を教えた。
+related: [castorice, aidonia, styxia]

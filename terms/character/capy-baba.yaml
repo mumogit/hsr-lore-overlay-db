@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Capy Baba（HoYoWiki のイベント「開拓伝説～星間旅行スゴロク～」entry 2381 の英語版の「Navigator Profile」）
+id: capy-baba
+category: character
+name:
+  ja: カピ・ババ
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「開拓伝説～星間旅行スゴロク～」（Ver.2.1）の「ナビゲーターファイル」（wikiwiki のローカルの写し、HoYoWiki entry 2381）。
+    #   参加の条件は開拓レベル21だけなので、グラハム・ドリコと同じく、そのレベルに届く第一章の最後の段階に置いた
+    text:
+      ja: |
+        星穹列車のかつてのナビゲーターで、「三つ目」と呼ばれる。とても賢いカピバラ科の生き物で、星空地理学の学者。宇宙の蝗害の末期にナビゲーターになり、今も使われている星軌の航路図を改めた。
+related: [astral-express, swarm-disaster, granholm, dolly]

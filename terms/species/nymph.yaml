@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nymph（HoYoWiki の「黄金のエンドモ」entry 5095 の英語版「The Golden Nymph」）
+id: nymph
+category: species
+name:
+  ja: エンドモ
+stages:
+  - from: amphoreus-1
+    # amphoreus-1「穢れ清めし金糸」#2（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        アグライアの金糸の使いで、情報を集め、伝言を運ぶ。
+related: [aglaea]
