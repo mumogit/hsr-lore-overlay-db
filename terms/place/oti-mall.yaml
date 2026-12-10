@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Oti Mall（HoYoWiki 英語版の書物 "Dreamscape Tourist Compendium — Shopping"）
+id: oti-mall
+category: place
+name:
+  ja: オーディ・ショッピングセンター
+stages:
+  - from: penacony-1
+    # penacony-1 で夢境ショップのあとに歩き回る場所として出る（ローカルの wikiwiki「第三章」の写し）
+    text:
+      ja: |
+        黄金の刻にある、夢境でいちばんにぎやかな商業区。店がたくさん並び、
+        Dr.エドワードの夢境ショップもある。
+  - from: penacony-4
+    # ルーサン家の当主が作ったことは、HoYoWiki のアーカイブ「ピノコニー」から。ルーサン家の用語の最初の段階に合わせた
+    text:
+      ja: |
+        ルーサン家の当主オーディが作った。
+related: [golden-hour, dr-edward, dream-bubble, oti-alfalfa, alfalfa-family]

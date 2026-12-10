@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hendrick（HoYoWiki 英語版の NPC の一覧）
+id: hendrick
+category: character
+name:
+  ja: ヘンドリック
+stages:
+  - from: penacony-2
+    # penacony-2「倍額保険」で門番として出る（ローカルの wikiwiki「第三章」の写し）
+    text:
+      ja: |
+        朝露の館の門番。
+related: [dewlight-pavilion]

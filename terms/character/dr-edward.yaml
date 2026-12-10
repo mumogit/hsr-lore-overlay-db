@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dr. Edward（HoYoWiki 英語版の NPC の一覧）
+id: dr-edward
+category: character
+name:
+  ja: Dr.エドワード
+aliases:
+  ja:
+    - エドワード
+stages:
+  - from: penacony-1
+    # penacony-1 で夢境ショップに入ると出会う（ローカルの wikiwiki「開拓行路/ピノコニー」「第三章」の写し）。
+    # 夢の泡を売ることは HoYoWiki の NPC の項目（ショップの品）から
+    text:
+      ja: |
+        黄金の刻の「夢境ショップ」で客をもてなし、夢の泡を勧めたり売ったりする人物。
+related: [dream-bubble, oti-mall, golden-hour]

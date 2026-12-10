@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wonweek（HoYoWiki 英語版の開拓クエスト "The Departed Will Return First" の会話）
+id: wonweek
+category: character
+name:
+  ja: ワーヴィック
+stages:
+  - from: penacony-5
+    # penacony-5（Ver.2.7）の開拓クエストで出る（ローカルの wikiwiki「開拓行路/ピノコニー」「第三章」の写し）。
+    # 正体は同じ段階の終わりで明かされるが、物語の出来事なので書かない
+    text:
+      ja: |
+        サンデーの古い知り合いだという人物。ファミリーに顔がきき、ピノコニーで動く
+        サンデーに手を貸す。
+related: [sunday, the-family, aideen-park]

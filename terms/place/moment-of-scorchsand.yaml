@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Scorchsand（HoYoWiki 英語版の書物 "Comments on Scorchsand Adventure" ほか、地図の名前 "Soulglad™ Scorchsand"）
+id: moment-of-scorchsand
+category: place
+name:
+  ja: 熱砂の刻
+stages:
+  - from: penacony-3
+    # 物語で初めて行くのは penacony-3（スラーダ™セレモニーオーディションの話。ローカルの wikiwiki「第三章」の写しで確かめた）
+    # もとはソーダランドで、ソーダレース場として作り直されたことは、wikiwiki「年表」のローカルの写しから
+    text:
+      ja: |
+        ピノコニーの夢境の一つ。もとはソーダランドだったが、のちにソーダレース場と
+        して作り直された。スラーダ™のオーディション会場がある。
+  - from: penacony-5
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた（十二の刻の用語と同じ）
+    text:
+      ja: |
+        十二の刻の一つ。
+related: [twelve-moments, dreamscape, soulglad, golden-hour]
