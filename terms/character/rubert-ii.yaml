@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rubert II とみられる（天才クラブの#27 ルパートの英語は Rubert〈HoYoWiki entry 955 の英語版〉。
+#   不可知域の項目 entry 3245 の日本語版は「ルパート2世」と書くが、英語版の本文は読み込めなかった）
+# 要確認: 英語の公式名
+id: rubert-ii
+category: character
+name:
+  ja: ルパート2世
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」（Ver.2.6）の開拓秘話「崩れた認知」「推論：学派戦争」など（wikiwiki のローカルの写し）と、
+    #   HoYoWiki の不可知域の紹介（entry 3245）に出る。不可知域は「模擬宇宙・第五世界」（luofu-1 のあとに遊べる）のクリアで
+    #   開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        機械の帝国の後の皇帝。「セプター」システムで帝国全体を自分の思考につなぎ、
+        鋳鉄の玉座で「自己戴冠」を行った。のちの博識学会の学派戦争は、ルパート2世が
+        遺した「セプター」をめぐって起きた。
+related: [anti-organic-equation, intelligentsia-guild, genius-society]
