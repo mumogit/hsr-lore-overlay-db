@@ -4,9 +4,14 @@ id: corridor-of-fading-echoes
 category: place
 name:
   ja: 残響回廊
+aliases:
+  ja:
+    - 先鋒要塞   # 旧名。要確認: 英語名
 stages:
   - from: jarilo-vi-2
+    # 旧名は冒険クエスト「祖先のドリル」（第一章のあとに遊べる）の手順の文（wikiwiki の冒険クエストのローカルの写し）
     text:
       ja: |
         ベロブルグでもっとも危険とされる、裂界の迷宮。奥は北の雪原につながっている。
+        かつては「先鋒要塞」と呼ばれた要塞だった。
 related: [fragmentum, belobog]

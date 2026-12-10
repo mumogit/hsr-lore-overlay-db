@@ -12,9 +12,13 @@ stages:
         後継者として育てられている。歴代の大守護者は、ヤリーロ-VIの災いの原因が
         星核であることを知りながら隠してきた。
   - from: jarilo-vi-2
-    # 初代の大守護者の名は書物から。段階は確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    # 初代の大守護者の名は書物から。段階は確かめられないので、初めて出る惑星の章の最後の段階に置いた。
+    #   歴代の名前は HoYoWiki の「ヤリーロ-VI（地名）」entry 997 の日英、「智者」「愚者」と第8代は
+    #   イベント「冬城博物珍奇簿」の肖像画の説明（entry 966）から
     text:
       ja: |
-        カカリアに代わり、ブローニャが新たな大守護者となる。初代の大守護者は
-        アリサ・ランド。
-related: [belobog, cocolia, bronya, silvermane-guards, alisa-rand, qlipoth-fort]
+        カカリアに代わり、ブローニャが新たな大守護者となる。歴代の大守護者として、
+        アリサ・ランド（初代）、スベトラーナ・ランド、アレキサンドラ・ランド（「智者」）、
+        アリーナ・ランド、タチアナ・ランド、セリル・ランド（第8代。「愚者」）、
+        カカリア・ランドの名が伝わる。
+related: [belobog, cocolia, bronya, silvermane-guards, alisa-rand, qlipoth-fort, cyrille, belobog-history-and-culture-museum]

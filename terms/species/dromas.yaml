@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dromas（HoYoWiki の書物「Dromas Post Account Board」〈『大地獣宿駅の帳簿』entry 3514〉の英語版で確認）
+id: dromas
+category: species
+name:
+  ja: 大地獣
+stages:
+  - from: amphoreus-8
+    # 段階: 冒険クエスト「暗黒の潮時代の愛」「恋に敗れた大地獣」（物語の条件なし）・「そして、これからは」（amphoreus-1 のあと）と
+    #   イベントで出る（wikiwiki の冒険クエストのローカルの写し）。本編で名前が出る節を確かめていないので、第四章の最後の段階に置いた。
+    #   ジョーリアが創ったことはアーカイブ（ジョーリアの項目と同じ出典）、宿駅は書物『大地獣宿駅の帳簿』から
+    text:
+      ja: |
+        大地のタイタン・ジョーリアが創った生き物。オクヘイマには大地獣工房や、大地獣を
+        飼う大地獣宿駅があり、大地獣は街の暮らしに使われている。
+related: [georios, okhema, amphoreus]

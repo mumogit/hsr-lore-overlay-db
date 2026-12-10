@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cyrille（HoYoWiki の NPC の項目 entry 843 の英語版）。
+#   フルネームは Cyrille Rand（HoYoWiki の「ヤリーロ-VI（地名）」entry 997 の英語版の、歴代の大守護者の欄）
+id: cyrille
+category: character
+name:
+  ja: セリル
+aliases:
+  ja:
+    - セリル・ランド
+stages:
+  - from: jarilo-vi-2
+    # 段階: 冒険クエスト「凡人の容器」その1〜3（wikiwiki の冒険クエストのローカルの写し）にしか出ない。その1は第一章の途中、
+    #   その3は第一章のあとに遊べるので、第一章の最後の段階に置いた。
+    #   大守護者だったことは、イベント「冬城博物珍奇簿」の肖像画の説明（HoYoWiki entry 966）と書物『セリル』（entry 493）から
+    text:
+      ja: |
+        ベロブルグの第8代の大守護者セリル・ランドで、「愚者」と呼ばれる。裂界の中には、
+        箱の仕掛けに悩む少女の姿で、その反響が残っている。
+related: [supreme-guardian, belobog, fragmentum, belobog-history-and-culture-museum]

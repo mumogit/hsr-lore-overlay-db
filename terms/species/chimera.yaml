@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chimera（HoYoWiki のチャットの吹き出し「Chimera Operation」entry 5124 の英語版。イベント「ガオガオ事務所」〈The Awooo Firm〉で手に入る）
+id: chimera
+category: species
+name:
+  ja: キメラ
+aliases:
+  ja:
+    - ミニキメラ
+stages:
+  - from: amphoreus-8
+    # 段階: イベント「ガオガオ事務所」「黄金のガオガオバトル」（HoYoWiki entry 4716）と「ぽよよん！アザラシ大作戦」から常設になった
+    #   冒険クエストで出る（wikiwiki のローカルの写し）。どれも第四章の途中から遊べ、本編で出る節を確かめていないので、
+    #   第四章の最後の段階に置いた
+    text:
+      ja: |
+        生命の花園で育てられる小さな生き物で、オクヘイマの住民の仕事を手伝う。小さな
+        ものは「ミニキメラ」と呼ばれる。オクヘイマでは、キメラを戦わせる大会
+        「キメラワールドトーナメント」が人気である。
+related: [okhema, amphoreus]
+match:
+  ocr: false   # 一般語（キメラ）
