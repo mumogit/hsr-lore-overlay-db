@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Puzzle（HoYoWiki の奇物「利他主義者の末路」entry 3106 の英語版「Genius Society #77, Puzzle」。日本語の名前「メイト」とは形が違う）
+id: puzzle
+category: character
+name:
+  ja: メイト
+stages:
+  - from: jarilo-vi-2
+    # 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
+    # 第一章の最後の段階に置いた（天才クラブの本文と同じ）
+    text:
+      ja: |
+        天才クラブの#77で、すでに亡くなっている。天才になる前に、跳躍に代わる遠距離の運び方を見つけたことがある。
+related: [genius-society]
+match:
+  ocr: false   # ふつうの言葉（メイト）と重なる

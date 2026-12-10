@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Bohdan（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧。日本語の名前「柏環」とは形が違う）
+id: bohdan
+category: character
+name:
+  ja: 柏環
+stages:
+  - from: herta-space-station
+    # 段階: ステーションの書物「クライン直筆の手紙（抜粋）電子アーカイブ」と、アイテム「燃素」（HoYoWiki entry 563）にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
+    text:
+      ja: |
+        天才クラブの#7。#8 ラム・#9 クラインと同じ研究部で働いていた。「燃素」があることをもう一度証明した。
+  - from: jarilo-vi-2
+    # 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
+    # 第一章の最後の段階に置いた（天才クラブの本文と同じ）
+    text:
+      ja: |
+        #8 ラム・#9 クラインと同じ世紀に同じ星で生まれた。その時代は「黄金時代」と呼ばれる。
+related: [genius-society, lambda, klein]
+match:
+  mode: strict   # 2文字の名前

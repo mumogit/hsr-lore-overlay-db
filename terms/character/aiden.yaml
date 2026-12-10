@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aiden（HoYoWiki の固有名詞の項目 entry 989「Aiden (Character)」。日本語の名前「リルタ」とは形が違う）
+id: aiden
+category: character
+name:
+  ja: リルタ
+stages:
+  - from: herta-space-station
+    # 段階: アーカイブ（HoYoWiki entry 989）にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
+    text:
+      ja: |
+        天才クラブの#22。宇宙を測ることのできる客観的なものとして捉える法則を定め、「九字算法」を作った。自分の発見を初めて広く公開した会員で、力学のいちばん基礎の単位は「リルタ」と名付けられている。
+  - from: luofu-3
+    # 段階: リルタが唱えたことはアーカイブの「知識の特異点」（HoYoWiki entry 3186）に出る。用語「知識の特異点」と
+    #   同じ段階（模擬宇宙「不可知域」が開く第二章の最後の段階）に置いた
+    text:
+      ja: |
+        「知識の特異点」の仮説を唱えた。
+related: [genius-society, knowledge-singularity]

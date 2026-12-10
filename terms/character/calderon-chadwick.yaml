@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chadwick（HoYoWiki の NPC の項目 entry 2232 の英語版。肩書は「Former member of the Genius Society, No. 79」）
+# 要確認: 名（カルデロン）の英語。NPC の項目の英語版は「Chadwick」だけで、名の部分が出ない
+id: calderon-chadwick
+category: character
+name:
+  ja: カルデロン・チャドウィック
+aliases:
+  ja:
+    - チャドウィック
+stages:
+  - from: penacony-5
+    # 段階: 冒険クエスト「樹海は静謐に帰す」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。天才クラブの本文と同じく、
+    #   発生条件を確かめられないので、第三章の最後の段階に置いた
+    text:
+      ja: |
+        天才クラブの#79で、天才科学者。開発を主導した「虚数崩壊インパルス」が、何千万もの人の命と故郷を奪った。
+related: [genius-society]

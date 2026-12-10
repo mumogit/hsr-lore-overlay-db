@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Elias Salas（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: elias-salas
+category: character
+name:
+  ja: イリアスサラス
+stages:
+  - from: herta-space-station
+    # 段階: アーカイブ（固有名詞「共感覚ビーコン」HoYoWiki entry 993）にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
+    text:
+      ja: |
+        天才クラブの#56。星系をまたぐ言葉の壁を越えるため、互いの知覚をじかにつなぐ仮説を唱え、「共感覚ビーコン」のもとを作った。
+  - from: jarilo-vi-2
+    # 模擬宇宙の星神図鑑「愉悦」（wikiwiki のローカルの写し、HoYoWiki entry 883）。模擬宇宙は第一章の途中から遊べるので、
+    # 第一章の最後の段階に置いた
+    text:
+      ja: |
+        「愉悦」の星神アッハについての記録を残した。
+related: [genius-society, aha, noblesse-worm]

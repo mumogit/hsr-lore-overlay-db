@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nyul Iman（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: nyul-iman
+category: character
+name:
+  ja: ニューウェル・イマン
+stages:
+  - from: herta-space-station
+    # 段階: 書物「天才クラブ：研究成果考察」（HoYoWiki entry 1911）、アイテム「燃素」（entry 563）、書物「クライン直筆の手紙」にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
+    text:
+      ja: |
+        天才クラブの#3。#2 ハラルド・パンチとともに、ガレージで天才クラブの結成を宣言したとされる。「燃素」がないことを証明した。
+  - from: jarilo-vi-2
+    # 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
+    # 第一章の最後の段階に置いた（天才クラブの本文と同じ）
+    text:
+      ja: |
+        実験室でブラックホールを複製したことがある。
+related: [genius-society, harald-punch]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yu Qingtu（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: yu-qingtu
+category: character
+name:
+  ja: 余清塗
+stages:
+  - from: jarilo-vi-2
+    # 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
+    # 第一章の最後の段階に置いた（天才クラブの本文と同じ）
+    text:
+      ja: |
+        天才クラブの#55。カクテルに派手な名前を付けるのが好きで、ルアン・メェイと親しい。
+related: [genius-society, ruan-mei]
