@@ -4,9 +4,6 @@ id: pure-child-of-anasrava
 category: faction
 name:
   ja: 無漏浄子
-aliases:
-  ja:
-    - 浄子
 stages:
   - from: amphoreus-8
     # amphoreus-8 の終わりの節で、キュレネが無漏浄子として出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）。
