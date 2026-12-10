@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: harmonic-strings
+category: faction
+name:
+  ja: 調和衆弦
+stages:
+  - from: penacony-3
+    # 区分: HoYoWiki では現象として扱われるが、人の集まりとして faction にした
+    text:
+      ja: |
+        ファミリーの調律師のうち、第IV音階以上に達した人たち。「調和」の令使シペの
+        化身とされる。
+related: [the-family, xipe]
