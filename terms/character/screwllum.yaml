@@ -5,9 +5,12 @@ name:
   ja: スクリューガム
 stages:
   - from: interlude-herta
-    # 会員番号の#76は、依頼の文とスターピースラジオのテキストで確かめた（ローカルの wikiwiki の写し）
+    # 会員番号の#76は、依頼の文とスターピースラジオのテキストで確かめた（ローカルの wikiwiki の写し）。
+    #   階差宇宙（英語 Divergent Universe）のことは、wikiwiki の階差宇宙「人間喜劇」の概要（ローカルの写し）。
+    #   階差宇宙は第一章から遊べるが、スクリューガムが初めて出るこの段階に置いた
     text:
       ja: |
         天才クラブ#76の会員。ヘルタやルアン・メェイらとともに「模擬宇宙」を作った一人。
-        銀狼とのデータの攻防は語り草になっている。
-related: [genius-society, herta, ruan-mei, silver-wolf, simulated-universe]
+        銀狼とのデータの攻防は語り草になっている。模擬宇宙とは別に、「階差宇宙」の計画を
+        立ち上げた。
+related: [genius-society, herta, ruan-mei, silver-wolf, simulated-universe, stephen-lloyd]

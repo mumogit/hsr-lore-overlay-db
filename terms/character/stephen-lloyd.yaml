@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Stephen Lloyd（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: stephen-lloyd
+category: character
+name:
+  ja: スティーブン・ロイド
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「黄金と機械」の秘話（wikiwiki のローカルの写し）に本人が出る。黄金と機械は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた。
+    #   模擬宇宙を作った一人であることは、ルアン・メェイ・スクリューガムのアーカイブから
+    text:
+      ja: |
+        天才クラブの#84の会員。ヘルタ、ルアン・メェイ、スクリューガムとともに
+        「模擬宇宙」を作った一人。人前に出ることを怖がる。
+  - from: planarcadia-8
+    # 段階: 書物「サンポ先生の3分でわかる「コズミック・フォース」」（HoYoWiki entry 4910）から。段階を確かめられないので、
+    #   第五章の最後の段階に置いた
+    text:
+      ja: |
+        二相楽園のゲーム「コズミック・フォース」のもとになった「銀河戦力演算システム」を
+        考えた。
+related: [genius-society, herta, ruan-mei, screwllum, simulated-universe, cosmicon]

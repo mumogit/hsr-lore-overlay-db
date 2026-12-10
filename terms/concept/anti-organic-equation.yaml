@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Anti-Organic Equation（HoYoWiki の奇物「ルパート帝国の機械型槓桿」entry 2700 の日英の同じ文。
+#   日本語「反有機方程式の局所的共鳴」、英語「the Anti-Organic Equation's Regional Resonance」）
+id: anti-organic-equation
+category: concept
+name:
+  ja: 反有機方程式
+aliases:
+  ja:
+    - 反生命方程式   # 模擬宇宙「不可知域」での書き方
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「黄金と機械」の秘話「反有機戦争」ほかと、「不可知域」の開拓秘話「崩れた認知」（wikiwiki のローカルの写し）に出る。
+    #   どちらも「模擬宇宙・第五世界」（luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        天才クラブの#27 ルパートが導き出した式。無機の生き物に植え付けられ、有機の
+        生き物を殺させる。「反生命方程式」とも呼ばれる。
+related: [rubert-ii, genius-society]
