@@ -12,10 +12,10 @@ stages:
   - from: amphoreus-2
     text:
       ja: |
-        神悟の樹庭の学者で、黄金裔の一人。タイタンと魂の理論を研究し、錬金術を使う。
+        オンパロスの神悟の樹庭の学者で、黄金裔の一人。タイタンと魂の理論を研究し、錬金術を使う。
         神を冒涜する者、預言に背く者とされる。
   - from: amphoreus-3
     text:
       ja: |
         タイタン・サーシスの火種が、その胸にある。
-related: [cerces, grove-of-epiphany, titan-reason]
+related: [cerces, grove-of-epiphany, titan-reason, amphoreus]

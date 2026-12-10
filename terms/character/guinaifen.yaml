@@ -9,6 +9,6 @@ stages:
   - from: interlude-luofu-1
     text:
       ja: |
-        仙舟に住みついた殊俗の民で、情熱的な大道芸人。「桂乃芬」は親友の素裳が付けた
+        仙舟「羅浮」に住みついた殊俗の民で、情熱的な大道芸人。「桂乃芬」は親友の素裳が付けた
         仙舟での名前で、本名はグィネヴィアという。
-related: [outworlders, sushang, aurum-alley]
+related: [outworlders, sushang, aurum-alley, xianzhou-luofu]
