@@ -18,7 +18,7 @@ stages:
     text:
       ja: |
         士官学校で、戦争研究と情報学を優秀な成績で修めた。母のペーニャは、ベロブルグ
-        きっての極地探検家だったが、ペラが生まれた年に吹雪で亡くなった。
+        きっての極地探検家だった。
 related: [silvermane-guards, bronya, belobog]
 match:
   mode: strict   # 2文字の名前
