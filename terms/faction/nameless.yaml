@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+id: nameless
+category: faction
+name:
+  ja: ナナシビト
+stages:
+  - from: herta-space-station
+    text:
+      ja: |
+        「開拓」の運命を歩み、星穹列車で星々を旅する者たちの呼び名。
+  - from: luofu-3
+    # 段階: 確かめられないので、星神アキヴィリが亡いことが出る段階にそろえた（出典はアーカイブの派閥の項目）
+    text:
+      ja: |
+        もとは星神アキヴィリの足跡を追って旅を始めた者たちで、ほかの世界の出身者も
+        次々に加わってきた。アキヴィリが亡くなったあとも、星々のあいだを行き来している。
+related: [astral-express, trailblaze, akivili]
