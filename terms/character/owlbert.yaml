@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Owlbert（HoYoWiki の書物「キャラ設定付きIDカード「ミスターフク郎」」entry 10389 の英語版）
+id: owlbert
+category: character
+name:
+  ja: ミスターフク郎
+aliases:
+  ja:
+    - フク郎
+stages:
+  - from: planarcadia-6
+    # planarcadia-6「アートの陰謀、イメージの肉」で、汎銀河貿易サミットに開拓者を誘う（wikiwiki「開拓行路/二相楽園」）
+    text:
+      ja: |
+        スターピースカンパニーの側に立つ人物。カンパニーの催し「汎銀河貿易サミット」の
+        案内役を務める。
+related: [interastral-peace-corporation, astropolis]

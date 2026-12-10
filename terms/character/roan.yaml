@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Roan（HoYoWiki 英語版の書物 "Letter to Roan"＝『栄への手紙』）
+id: roan
+category: character
+name:
+  ja: 栄
+stages:
+  - from: planarcadia-8
+    # 段階: 確かめられないので、初めて出る惑星の章の最後の段階に置いた
+    #       HoYoWiki の書物「グラフィエ一族史」から。物語が始まる前の身の上
+    text:
+      ja: |
+        グラフィエ一族で、百年に一人と言われた絵の天才。隆介の妻で、姫子の母。
+        29歳のとき、風化の呪いのために亡くなった。
+related: [graphia-family, ryusuke, himeko, weathering-curse]
+match:
+  mode: strict   # 1文字の名前。画面の「栄光」「繁栄」などに広く一致するおそれがある
+  ocr: false     # 画面の照合から外して検索だけにする

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Motoko（HoYoWiki 英語版の姫子・旅立ちのキャラクターストーリー）
+id: motoko
+category: character
+name:
+  ja: 素子
+stages:
+  - from: planarcadia-5
+    # planarcadia-5 の姫子の視点の節で出る（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。
+    # 治療も眠りも要らないことは、姫子・旅立ちのキャラクターストーリー（HoYoWiki）から
+    text:
+      ja: |
+        若いころの姫子が、願力を込めて幻造した少女。姫子が思い描いた、理想の大人に
+        なった自分の姿をしている。治療も眠りも要らない。
+related: [himeko, imagenesis, starblazer, wishpower]
+match:
+  mode: strict   # 2文字の固有の名前

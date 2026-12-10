@@ -18,6 +18,6 @@ stages:
     text:
       ja: |
         故郷は二相楽園で、父はグラフィエ学院の校長の隆介である。
-related: [astral-express, welt, trailblazer, planarcadia, ryusuke]
+related: [astral-express, welt, trailblazer, planarcadia, ryusuke, starblazer, motoko, roan]
 match:
   mode: strict   # 2文字の固有の名前
