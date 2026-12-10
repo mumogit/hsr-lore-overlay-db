@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Claretwheel Temple（HoYoWiki の派閥の一覧 entry 3149「Claretwheel Temple - Equilibrium」）
+id: claretwheel-temple
+category: faction
+name:
+  ja: 丹輪寺
+stages:
+  - from: interlude-luofu-3
+    # 段階: アーカイブと、羅浮の書物「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki のローカルの写し）に出る。
+    #   物語で名前が出る節は見つけていない。曜青と歩離人の話が出る幕間（相見える鋒鋩）の最後の段階に置いた
+    text:
+      ja: |
+        「均衡」の派閥。長い豊穣戦争に疲れた一部の歩離人が作った。宇宙を漂う寺の建物で、豊穣の民が関わる戦争に現れて死者を葬る。僧の多くは歩離人だが、ほかの種族も受け入れ、星神とは距離を置く。
+related: [borisin, denizens-of-abundance, equilibrium, lan]

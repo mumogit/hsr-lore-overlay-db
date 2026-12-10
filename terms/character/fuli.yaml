@@ -10,6 +10,6 @@ stages:
     text:
       ja: |
         「記憶」の運命を司る星神。
-related: [remembrance, aeon, garden-of-recollection]
+related: [remembrance, aeon, garden-of-recollection, pure-child-of-anasrava]
 match:
   mode: strict   # 2文字の名前（報告に書いた）

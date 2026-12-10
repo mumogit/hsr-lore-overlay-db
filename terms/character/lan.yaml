@@ -20,6 +20,6 @@ stages:
       ja: |
         不死の忌み物を根絶しようと世界を巡る。仙舟同盟は嵐に従っており、仙舟では
         「帝弓の司命」と呼ばれる。
-related: [xianzhou-alliance, yaoshi, seven-arbiter-generals, aeon, galaxy-rangers, the-hunt]
+related: [xianzhou-alliance, yaoshi, seven-arbiter-generals, aeon, galaxy-rangers, the-hunt, claretwheel-temple, arbitrators]
 match:
   mode: strict   # 1文字の名前。画面の「嵐」に広く一致するおそれがある（報告に書いた）

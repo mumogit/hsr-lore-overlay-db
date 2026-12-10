@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Scholars' Strife（HoYoWiki の固有名詞の項目 entry 3187「Scholars' Strife (Phenomenon)」）
+id: scholars-strife
+category: event
+name:
+  ja: 学派戦争
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」の開拓秘話「推論：学派戦争」（wikiwiki のローカルの写し）とアーカイブに出る。「不可知域」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        ルパート2世の死後、「セプター」システムが博識学会に渡り、その割り当てをめぐって学派どうしが争った出来事。カンパニーなど外の勢力も口を出した。
+related: [intelligentsia-guild, scepter-system, interastral-peace-corporation]

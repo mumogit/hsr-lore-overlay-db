@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Device IX（HoYoWiki の派閥の一覧 entry 958「Device IX — Nihility」）
+id: device-ix
+category: faction
+name:
+  ja: 第Ⅸ機関
+aliases:
+  ja:
+    - IX機関
+stages:
+  - from: jarilo-vi-2
+    # 段階: 階差宇宙（wikiwiki のローカルの写し）とアーカイブに出る。階差宇宙は「模擬宇宙・第三世界」（jarilo-vi-2 の途中のあとに
+    #   遊べる）のクリアで開くので、第一章の最後の段階に置いた
+    text:
+      ja: |
+        「虚無」の派閥とされるが、目的も人数も、本当にあるかも分かっていない。現実と虚無を隔てる「ブラックネット」の向こうにいる、という噂がある。
+related: [nihility, ix]
