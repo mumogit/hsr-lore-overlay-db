@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mirror of Transcendence（HoYoWiki の項目 entry 8532「Mirror of Transcendence (I)」）
+id: mirror-of-transcendence
+category: item
+name:
+  ja: 超越の鏡
+stages:
+  - from: luofu-3
+    # 段階: 調査で見た、この名前に触れる用語「ミラーホルダー」（mirror-holders）の本文の段階にそろえた
+    text:
+      ja: |
+        星神イドリラが死んだときに星の海に散った、神体の破片。持ち主が認めた美しさを映し出す。ミラーホルダーが集めている。
+related: [mirror-holders, idrila]

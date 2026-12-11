@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Astral Computer（HoYoWiki の項目 entry 8809 の英語版）
+id: astral-computer
+category: item
+name:
+  ja: 天体計算機
+stages:
+  - from: herta-space-station
+    # 段階: 調査で見た、この名前に触れる用語「ザンダー・ワン・クワバラ」（zandar-one-kuwabara）の本文の段階にそろえた
+    text:
+      ja: |
+        天才クラブの#1ザンダーが作ったとされる装置。ザンダーはこれによって「知恵」の運命を生んだとされる。
+related: [zandar-one-kuwabara, erudition, nous]

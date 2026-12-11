@@ -4,6 +4,9 @@ id: beatrice-mellanine
 category: character
 name:
   ja: ベラス・メリー
+aliases:
+  ja:
+    - ビッグロッタリーの女神
 stages:
   - from: planarcadia-6
     # 段階: Ver.4.5 に当たる段階のうち、最初の planarcadia-6 に置いた。planarcadia-6 の節「アートの陰謀、イメージの肉」で名前が出るとされるが、原文は確かめていない

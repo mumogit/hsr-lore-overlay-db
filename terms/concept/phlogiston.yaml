@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Phlogiston（HoYoWiki の素材「燃素」entry 563 の英語版）
+id: phlogiston
+category: concept
+name:
+  ja: 燃素
+stages:
+  - from: herta-space-station
+    # 段階: 調査で見た、この名前に触れる用語「ハラルド・パンチ」（harald-punch）の本文の段階にそろえた。HoYoWiki の素材「燃素」entry 563 の日英から
+    text:
+      ja: |
+        霊火をつくるとされる微粒子。天才クラブの#2ハラルド・パンチがあることを、#3ニューウェル・イマンがないことを証明し、のちに#7柏環がもう一度あることを証明した。
+related: [reika, harald-punch, nyul-iman, bohdan, genius-society]
+match:
+  mode: strict   # 名前が2文字以下

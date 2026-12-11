@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Synesthesia Beacon（HoYoWiki の固有名詞の項目 entry 993「Synesthesia Beacon (Technology)」）
+id: synesthesia-beacon
+category: item
+name:
+  ja: 共感覚ビーコン
+stages:
+  - from: herta-space-station
+    # 段階: 調査で見た、この名前に触れる用語「イリアス・サラス」（elias-salas）の本文の段階にそろえた
+    text:
+      ja: |
+        互いの知覚をじかにつなぎ、星系をまたぐ言葉の壁を越えるための技術。天才クラブの#56イリアス・サラスの仮説がもとになっている。
+related: [elias-salas, genius-society]

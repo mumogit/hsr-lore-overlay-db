@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の素材「燃素」entry 563 の英語版では「the flame」と書き、決まった名前か分からない。「位相霊火」は「Phase Flame」。id はローマ字にした
+id: reika
+category: concept
+name:
+  ja: 霊火
+stages:
+  - from: herta-space-station
+    # 段階: 調査で見た、この名前に触れる用語「ハラルド・パンチ」（harald-punch）の本文の段階にそろえた。HoYoWiki の素材「燃素」entry 563 の日本語版から
+    text:
+      ja: |
+        微粒子「燃素」からできるとされる火。
+related: [phlogiston, harald-punch]
+match:
+  mode: strict   # 名前が2文字以下

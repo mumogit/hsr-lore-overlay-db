@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Kalevala（HoYoWiki の「パボルの証言」entry 3027 の英語版「Kalevalan envoy」から）
+id: kalevala
+category: place
+name:
+  ja: カレワラ
+stages:
+  - from: interlude-luofu-3
+    # 段階: 調査で見た、この名前に触れる用語「孤雲」（guyun）の本文の段階にそろえた
+    text:
+      ja: |
+        宝剣「孤雲」を「ミエッカ・キベッサ」と呼び、君主を選ぶ剣とした所。
+related: [guyun]

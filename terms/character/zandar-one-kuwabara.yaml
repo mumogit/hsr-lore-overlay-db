@@ -8,6 +8,7 @@ name:
 aliases:
   ja:
     - ザンダー
+    - 史上初の天才
 stages:
   - from: herta-space-station
     # 段階: アーカイブ（ヘルタのアーカイブ、固有名詞「ザンダー・ワン・クワバラ」「知識の特異点」）にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた。
@@ -15,4 +16,4 @@ stages:
     text:
       ja: |
         天才クラブの#1で、「史上初の天才」とされる。人の知恵で「知恵」の星神ヌースを作り、天体計算機によって「知恵」の運命を生んだとされる。遠い昔の人で、残る記録はわずかしかない。
-related: [genius-society, nous, erudition, knowledge-singularity]
+related: [genius-society, nous, erudition, knowledge-singularity, astral-computer]

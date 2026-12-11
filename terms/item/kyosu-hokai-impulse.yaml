@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字とカタカナから考えた形にした
+id: kyosu-hokai-impulse
+category: item
+name:
+  ja: 虚数崩壊インパルス
+stages:
+  - from: penacony-5
+    # 段階: 調査で見た、この名前に触れる用語「カルデロン・チャドウィック」（calderon-chadwick）の本文の段階にそろえた
+    text:
+      ja: |
+        天才クラブの#79カルデロン・チャドウィックが開発を主導したもの。何千万もの人の命と故郷を奪ったとされる。
+related: [calderon-chadwick]

@@ -4,6 +4,9 @@ id: guyun
 category: item
 name:
   ja: 孤雲
+aliases:
+  ja:
+    - ミエッカ・キベッサ
 stages:
   - from: interlude-luofu-3
     # 段階: 雲璃の同行クエスト「争いの剣は命吹き込む鋤へ」#3・#6（wikiwiki の開拓行路の写し）にだけ出る。含光の用語と同じく、
@@ -11,6 +14,6 @@ stages:
     text:
       ja: |
         含光が作った宝剣。カレワラでは「ミエッカ・キベッサ」と呼ばれ、君主を選ぶ剣とされた。
-related: [hanguang, yunli]
+related: [hanguang, yunli, kalevala]
 match:
   mode: strict   # 2文字の名前

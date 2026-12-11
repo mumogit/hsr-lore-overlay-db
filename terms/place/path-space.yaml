@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Path Space（HoYoWiki の書物「δ-me13実験記録（その3）」entry 5489 の英語版。日本語版の同じ所は「運命の狭間」）
+id: path-space
+category: place
+name:
+  ja: 運命の狭間
+stages:
+  - from: jarilo-vi-2
+    # 段階: 調査で見た、この名前に触れる用語「建創者の炎槍」（kensosha-no-enso）の本文の段階にそろえた
+    text:
+      ja: |
+        開拓者が建創者の炎槍を手にする所。
+related: [kensosha-no-enso, trailblazer]

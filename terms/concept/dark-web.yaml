@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dark Web（HoYoWiki の派閥の一覧 entry 958「Device IX — Nihility」の英語版）
+id: dark-web
+category: concept
+name:
+  ja: ブラックネット
+stages:
+  - from: jarilo-vi-2
+    # 段階: 調査で見た、この名前に触れる用語「第IX機関」（device-ix）の本文の段階にそろえた。HoYoWiki の entry 958 の日英から
+    text:
+      ja: |
+        現実と虚無を隔てるもの。深淵に長く触れた者は、やがてブラックネットを越えるとされる。第IX機関はその向こうにいる、という噂がある。
+related: [device-ix, nihility]

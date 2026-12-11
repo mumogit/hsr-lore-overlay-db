@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fetora（HoYoWiki の遺物「灰燼を燃やし尽くす大公」entry 1601 の英語版）
+id: fetora
+category: place
+name:
+  ja: トフェト
+stages:
+  - from: interlude-herta
+    # 段階: 調査で見た、この名前に触れる用語「冥火大公」（duke-inferno）の本文の段階にそろえた。滅ぼした者は、遺物「灰燼を燃やし尽くす大公」の物語（HoYoWiki entry 1601 の日英）から
+    text:
+      ja: |
+        炎魔の一族が生まれた、滅んだ星。冥火大公はトフェトの生まれ。ナヌークが自らの手で滅ぼしたとされる。
+related: [duke-inferno, nanook]
