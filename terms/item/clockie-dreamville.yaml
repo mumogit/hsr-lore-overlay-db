@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clockie: Dreamville（HoYoWiki の書物 entry 2594 の英語版「the Clockie: Dreamville animation series」）
+id: clockie-dreamville
+category: item
+name:
+  ja: クロックボーイ：ドリームタウン
+stages:
+  - from: penacony-5
+    # 段階: 用語「クロックボーイ」（clockie）の本文がこの名前に触れる段階にそろえた。出どころは書物とイベント
+    text:
+      ja: |
+        クラークフィルムが作るアニメのシリーズ。
+related: [clockie, clock-studios]

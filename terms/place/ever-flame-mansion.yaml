@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ever-Flame Mansion（HoYoWiki のダリア entry 4060 の英語版）
+id: ever-flame-mansion
+category: place
+name:
+  ja: 永火官邸
+stages:
+  - from: penacony-finale
+    # 段階: 用語「ダリア」（the-dahlia）の本文がこの名前に触れる段階にそろえた。出どころは終焉クエスト
+    text:
+      ja: |
+        アナイアレイトギャングの拠点。
+related: [annihilation-gang, the-dahlia]

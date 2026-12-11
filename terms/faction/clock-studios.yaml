@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clock Studios（HoYoWiki の書物「クラークフィルム決算短信」entry 2463 の英語版）
+id: clock-studios
+category: faction
+name:
+  ja: クラークフィルム
+stages:
+  - from: penacony-2
+    # 段階: 用語「クラークフィルムランド」（clock-studios-theme-park）の本文がこの名前に触れる段階にそろえた。出どころは第三章
+    text:
+      ja: |
+        クラークフィルムランドを運営する会社で、アニメ『クロックボーイ：ドリームタウン』を作っている。本当の持ち主は時計屋である。
+related: [clock-studios-theme-park, clockie, watchmaker, clockie-dreamville]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Charmony Academy（HoYoWiki の「授業中のメモ」entry 5452 の英語版）
+id: charmony-academy
+category: faction
+name:
+  ja: ハーモニー学部
+stages:
+  - from: interlude-penacony
+    # 段階: 用語「折り紙大学」（paperfold-university）の本文がこの名前に触れる段階にそろえた。出どころはイベントと書物
+    text:
+      ja: |
+        ピノコニー折り紙大学の学部の一つ。
+related: [paperfold-university]
