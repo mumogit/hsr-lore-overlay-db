@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Beacon Coloring Paste（HoYoWiki の模擬宇宙の奇物 entry 931 の英語版）
+id: beacon-coloring-paste
+category: item
+name:
+  ja: ビーコン着色剤
+stages:
+  - from: herta-space-station
+    # 段階: 書物「『ヘルタ研究図鑑・第七巻・交通』残巻」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。模擬宇宙と階差宇宙の奇物の名前にもなっている（HoYoWiki entry 931）
+    text:
+      ja: |
+        ナナシビトが使う非常用の道具。虚空でも目立つ色の跡を残す。
+related: [nameless, curio]

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「伏堂伝語」entry 540 の英語版に本文がなく、確かめられない。id はローマ字にした
+id: suishou
+category: species
+name:
+  ja: 水魈
+stages:
+  - from: herta-space-station
+    # 段階: 書物「伏堂伝語」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）と、冒険クエスト「千面万相」「魑魅魍魎はいずこ」（wikiwiki「冒険クエスト/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。
+    #   クエストには物語の条件がないので、序章の段階に置いた
+    text:
+      ja: |
+        人に成りすます異星の生き物。宇宙ステーション「ヘルタ」の奇物の一つとされる。
+related: [curio, herta-space-station]
+match:
+  mode: strict   # 名前が2文字以下

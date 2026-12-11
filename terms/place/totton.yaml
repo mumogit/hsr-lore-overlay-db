@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の「ヘルタ（地名）」entry 951 の英語版に惑星の名前が出ず、確かめられない。id は Tottonid から考えた
+id: totton
+category: place
+name:
+  ja: ヨートン
+stages:
+  - from: herta-space-station
+    # 段階: 書物「星域界種要旨：ヨートン体」「研究報告：ヨートン水晶体」「奇物管理日誌」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ヨートン体の故郷の惑星。強い風が吹き、さまざまな色をしているとされる。
+related: [tottonid]

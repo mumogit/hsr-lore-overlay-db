@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Tottonid（HoYoWiki の「ヘルタ（地名）」entry 951 の英語版の奇物「Unbearable Weight」の説明）
+id: tottonid
+category: species
+name:
+  ja: ヨートン体
+aliases:
+  ja:
+    - 電光巨人
+    - 輝星多面体
+    - 息吹の地の巨礫
+stages:
+  - from: herta-space-station
+    # 段階: 書物「星域界種要旨：ヨートン体」「ヨートン体は石である」「奇物管理日誌」「クライン直筆の手紙（抜粋）電子アーカイブ」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。wikiwiki「年表」のローカルの写しにも出る
+    text:
+      ja: |
+        惑星ヨートンにいた、透明な水晶の体を持つ生き物。体の中の電気信号で考え、互いに伝え合う。今は絶滅している。
+related: [totton, unbearable-weight, shikou-hensho]

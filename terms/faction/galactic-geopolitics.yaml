@@ -5,6 +5,9 @@ id: galactic-geopolitics
 category: faction
 name:
   ja: 銀河法政課
+aliases:
+  ja:
+    - 法政課   # 書物「奇物管理日誌」「メンテナンス課の知られざる秘密」などでの略した呼び名
 stages:
   - from: jarilo-vi-2
     # 段階: イベント「ステーション特派」（Ver.1.3）の依頼の一覧（wikiwiki のローカルの写し）。参加の条件は開拓レベル21だけなので、

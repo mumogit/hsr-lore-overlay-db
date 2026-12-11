@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Department of Insight（HoYoWiki のイベント「ステーション特派」entry 1406 の英語版の部署名。「ヘルタ（地名）」entry 951 の日本語版の部署の欄と並び順で照らした）
+# 要確認: 英語名。日本語版の部署の欄と英語版の依頼元の名前を並び順で照らしたので、確かめきれていない
+id: insight
+category: faction
+name:
+  ja: 光淵密巻課
+aliases:
+  ja:
+    - 密巻課
+stages:
+  - from: herta-space-station
+    # 段階: 書物「メンテナンス課の知られざる秘密」「奇物管理日誌」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。用語「宇宙ステーション「ヘルタ」」の本文も触れる
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の課の一つ。
+related: [herta-space-station, curio]

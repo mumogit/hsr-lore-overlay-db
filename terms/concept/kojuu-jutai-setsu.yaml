@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「星域界種要旨：ウーウーボ」entry 508 の英語版に本文がなく、確かめられない。id はローマ字にした
+id: kojuu-jutai-setsu
+category: concept
+name:
+  ja: 古獣受胎説
+stages:
+  - from: herta-space-station
+    # 段階: 書物「星域界種要旨：ウーウーボ」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。wikiwiki「年表」のローカルの写しにも出る
+    text:
+      ja: |
+        星霊などの霊質の生き物が、どう生まれたかを説く仮説の一つ。反論する学者も増えているとされる。
+  - from: planarcadia-7
+    # 段階: 用語「古獣」（leviathan）の段階にそろえた
+    text:
+      ja: |
+        古獣の遺骸と、散った生命の力から、霊質の生き物が生まれたとする。
+related: [seirei, reishitsu-seibutsu, leviathan]

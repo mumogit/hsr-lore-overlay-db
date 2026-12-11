@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Starcrusher Swarm King: Skaracabaz（HoYoWiki の敵の項目 entry 1851 の英語版）
+id: skaracabaz
+category: character
+name:
+  ja: 砕星王虫・スキャラカバズ
+aliases:
+  ja:
+    - スキャラカバズ
+stages:
+  - from: interlude-herta
+    # 段階: 書物「Dr.レイシオの伝言のメモ」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物はステーションの封鎖部分で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。封鎖部分が開く interlude-herta に置いた。幕間の開拓クエストの戦闘（wikiwiki「幕間」のローカルの写し）と、敵対種のアーカイブにも出る
+    text:
+      ja: |
+        「繁殖」の巨大な蟲。天体を裂く光を口に集め、砕いた星を子を育てる場所にするとされる。ルアン・メェイが育てた複製体がある。
+related: [propagation, ruan-mei]

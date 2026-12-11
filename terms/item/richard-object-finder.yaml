@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Richard（HoYoWiki の書物「アスターの機材仕入れ契約書」entry 754 の英語版「Object Finder "Richard"」）
+id: richard-object-finder
+category: item
+name:
+  ja: リチャード（探索器）
+aliases:
+  ja:
+    - text: リチャード
+      ocr: false   # ふつうの言葉（人の名前のリチャード）と重なる。検索だけで見つかる
+stages:
+  - from: herta-space-station
+    # 段階: 書物「『ホーム用探索器』アフターセールス」「アスターの機材仕入れ契約書」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        スターピースデンキが作る、物を探す機械のシリーズの名。
+related: [starpiece-denki, asta]
