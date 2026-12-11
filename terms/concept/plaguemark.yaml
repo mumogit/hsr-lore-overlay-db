@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: plaguemark（HoYoWiki の崑岡君 entry 1437 の英語版「the respective plaguemarks of each Xianzhou ship」）
+# 要確認: 英語版では小文字の「plaguemark(s)」
+id: plaguemark
+category: concept
+name:
+  ja: 寿禍の跡
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「龍尊」（high-elder）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）
+    text:
+      ja: |
+        仙舟に残る、星神の災いの跡の総称。各仙舟の龍尊が、それぞれを見守っている。
+related: [high-elder, lunar-embryo, miniature-myriads, fallow-earth, ambrosial-arbor]

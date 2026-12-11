@@ -29,6 +29,6 @@ stages:
     text:
       ja: |
         建木の復活には、持明族の龍師が関わっていた。
-related: [delves, yaoshi, imbibitor-lunae, scalegorge-waterscape, phantylia, vidyadhara-preceptors, boyue-guhai, abundant-ebon-deer]
+related: [delves, yaoshi, imbibitor-lunae, scalegorge-waterscape, phantylia, vidyadhara-preceptors, boyue-guhai, abundant-ebon-deer, ambrosial-arbor-crisis]
 match:
   mode: strict   # 2文字の固有の言葉

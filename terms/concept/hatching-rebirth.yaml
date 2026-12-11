@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: hatching rebirth（HoYoWiki の書物「仙舟の古典的な症例集」entry 1266 の英語版）
+# 要確認: 英語版では小文字の「hatching rebirth」。刑の「脱鱗輪廻」は「molting rebirth」と訳される
+id: hatching-rebirth
+category: concept
+name:
+  ja: 脱鱗
+stages:
+  - from: luofu-3
+    # 段階: 用語「鱗淵境」（boyue-guhai）の本文がこの名前に触れる段階にそろえた。出どころは第二章（アーカイブと同行クエスト）
+    text:
+      ja: |
+        持明族が卵に還って生まれ変わること。
+related: [vidyadhara, boyue-guhai, mirage]
+match:
+  mode: strict   # 2文字の名前

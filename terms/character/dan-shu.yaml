@@ -9,6 +9,6 @@ stages:
       ja: |
         仙舟「羅浮」の丹鼎司の丹士。その正体は、異端の集団「薬王秘伝」のかしら
         （「魁首」）である。
-related: [disciples-of-sanctus-medicus, alchemy-commission]
+related: [disciples-of-sanctus-medicus, alchemy-commission, alchemist]
 match:
   mode: strict   # 2文字の固有の名前

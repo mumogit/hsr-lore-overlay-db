@@ -8,6 +8,6 @@ stages:
     text:
       ja: |
         仙舟「曜青」の影護衛。
-related: [xianzhou-yaoqing, feixiao]
+related: [xianzhou-yaoqing, feixiao, shadow-guard]
 match:
   mode: strict   # 2文字の固有の名前

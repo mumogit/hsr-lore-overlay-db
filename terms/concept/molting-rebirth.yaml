@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: molting rebirth（HoYoWiki の天風君 entry 1440 の英語版「the punishment of molting rebirth」）
+# 要確認: 英語版では小文字の「molting rebirth」で、決まった名前か分からない
+id: molting-rebirth
+category: concept
+name:
+  ja: 脱鱗輪廻
+stages:
+  - from: luofu-3
+    # 段階: 用語「丹楓」（dan-feng）の本文がこの名前に触れる段階にそろえた。出どころは第二章（アーカイブ）
+    text:
+      ja: |
+        持明族に科される刑。死罪の代わりに、脱鱗して生まれ変わらせる。丹楓が受けた。
+related: [hatching-rebirth, dan-feng, vidyadhara]

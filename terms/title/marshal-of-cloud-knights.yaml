@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Marshal of Cloud Knights（HoYoWiki の派閥「仙舟同盟 - 巡狩」entry 963 の英語版の欄名）
+id: marshal-of-cloud-knights
+category: title
+name:
+  ja: 雲騎元帥
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「仙舟同盟」（xianzhou-alliance）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）
+    text:
+      ja: |
+        仙舟同盟を率いる者の呼び名。今は華がこの座にある。
+related: [xianzhou-alliance, cloud-knights, yaoguang]

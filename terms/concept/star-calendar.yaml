@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Star Calendar（HoYoWiki の書物 entry 817・810 の英語版「Year 8098 of the Star Calendar」など）
+id: star-calendar
+category: concept
+name:
+  ja: 星暦
+stages:
+  - from: luofu-3
+    # 段階: 用語「仙舟「玉殿」」（xianzhou-yuque）の本文がこの名前に触れる段階にそろえた。出どころは第二章（アーカイブ）
+    text:
+      ja: |
+        仙舟同盟の暦。
+related: [xianzhou-alliance]
+match:
+  mode: strict   # 2文字の名前

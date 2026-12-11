@@ -15,6 +15,6 @@ stages:
       ja: |
         仙舟「曜青」の先代の将軍。歩離人が仙舟「方壺」に攻め込んだ戦いで、「瞰雲鏡」
         を命に代えて守ると誓った。飛霄と椒丘にゆかりがある。
-related: [feixiao, jiaoqiu, xianzhou-yaoqing, xianzhou-fanghu, seven-arbiter-generals, borisin]
+related: [feixiao, jiaoqiu, xianzhou-yaoqing, xianzhou-fanghu, seven-arbiter-generals, borisin, cloudpeer-telescope]
 match:
   mode: strict   # 2文字の固有の名前

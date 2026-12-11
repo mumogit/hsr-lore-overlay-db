@@ -28,6 +28,6 @@ stages:
     text:
       ja: |
         「帰忘の流離人」と名乗る姿で現れる。
-related: [phantylia, sky-faring-commission, yukong, foxian, ruan-mei]
+related: [phantylia, sky-faring-commission, yukong, foxian, ruan-mei, amicassador, whistling-flames]
 match:
   mode: strict   # 2文字の固有の名前

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fallow Earth（HoYoWiki の崑岡君 entry 1437 の英語版「Bound to Watch over the Fallow Earth」）
+id: fallow-earth
+category: item
+name:
+  ja: 息壌の胎石
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「崑岡君」（mons-grandis）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）
+    text:
+      ja: |
+        仙舟「玉殿」に残る寿禍の跡で、崑岡君が見守る。
+related: [plaguemark, mons-grandis, xianzhou-yuque]

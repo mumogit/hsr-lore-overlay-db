@@ -18,6 +18,6 @@ stages:
         いくつもの猟群の連合を「大猟群」、猟群の長を「巣父」と呼ぶ。歩離の世界は主に
         6つの大きな猟群が治める。蝕月猟群は略奪に最も長け、白狼猟群は歩離人ではなく
         狐族が率いる。
-related: [borisin, warmuhtar, hoolay, mok-tok, feixiao]
+related: [borisin, warmuhtar, hoolay, mok-tok, feixiao, rhinohound-pack, eclipse-pack, whitewolf-pack, great-pack, brood-lord]
 match:
   mode: strict   # 2文字の固有の言葉

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Denizens of Abundance War（HoYoWiki の神矢の余燼 entry 1274 の英語版「the Third Denizens of Abundance War」）
+id: denizens-of-abundance-war
+category: event
+name:
+  ja: 豊穣戦争
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「仙舟「方壺」」（xianzhou-fanghu）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）と派閥の説明
+    text:
+      ja: |
+        仙舟同盟と豊穣の民との戦争。これまでに何度も起こり、第三次などと数えられる。
+related: [xianzhou-alliance, denizens-of-abundance, skysplitter, xianzhou-fanghu]

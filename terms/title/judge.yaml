@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: judge（HoYoWiki の寒鴉 entry 1537 の英語版「One of the judges of the Xianzhou Luofu's Ten-Lords Commission」）
+id: judge
+category: title
+name:
+  ja: 判官
+stages:
+  - from: luofu-1
+    # 段階: 用語「十王司」（ten-lords-commission）の本文がこの名前に触れる段階にそろえた。出どころは第二章と同行クエスト「狐斎志異」
+    text:
+      ja: |
+        仙舟「羅浮」の十王司の役人。「拘」「鎖」「刑」「問」の役目を分けて持つ。
+related: [ten-lords-commission, ten-lords, hanya, xueyi, huohuo]
+match:
+  mode: strict   # 2文字の名前

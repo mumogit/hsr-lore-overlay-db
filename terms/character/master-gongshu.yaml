@@ -14,4 +14,4 @@ stages:
       ja: |
         工造司で「大工正」の役にある。職人としての腕は確かだが、人づきあいには疎いと
         される。
-related: [artisanship-commission, creation-furnace]
+related: [artisanship-commission, creation-furnace, master-artisan]
