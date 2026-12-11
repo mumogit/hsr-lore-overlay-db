@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki のジェパード entry 17 の英語版では「A captain in the Silvermane Guards」で、決まった呼び名か分からない。id はローマ字にした
+id: jueikan
+category: title
+name:
+  ja: 戍衛官
+stages:
+  - from: jarilo-vi-1
+    # 段階: 用語「ジェパード」（gepard）の本文がこの名前に触れる段階にそろえた。出どころは第一章
+    text:
+      ja: |
+        シルバーメインの役職。ジェパードがこの役にある。
+related: [silvermane-guards, gepard]

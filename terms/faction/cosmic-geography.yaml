@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cosmic Geography（HoYoWiki の地名「ヘルタ」entry 951 の英語版の「Research Departments」の欄。書物の英語版では「Department of Cosmic Geography」）
+id: cosmic-geography
+category: faction
+name:
+  ja: 宇宙地理課
+aliases:
+  ja:
+    - 地理課
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「ステーション特派」（Ver.1.3）の依頼の一覧（wikiwiki のローカルの写し）。参加の条件は開拓レベル21だけなので、
+    #   用語「宇宙ステーション「ヘルタ」」と同じく、第一章の最後の段階に置いた
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の課の一つで、「地理課」とも呼ばれる。
+related: [herta-space-station]

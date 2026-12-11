@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Gallery of Shadow（HoYoWiki の地名「ヘルタ」entry 951 の英語版の「Storage Zone」の説明）
+id: gallery-of-shadow
+category: place
+name:
+  ja: シャドウギャラリー
+stages:
+  - from: herta-space-station
+    # 段階: 用語「収容部分」（storage-zone）の本文がこの名前に触れる段階にそろえた。出どころはHoYoWiki の地名「ヘルタ」entry 951（公式サイトの説明）
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の収容部分にある、ヘルタの私的な収蔵室。入れるのはヘルタだけである。
+related: [storage-zone, herta, herta-space-station]

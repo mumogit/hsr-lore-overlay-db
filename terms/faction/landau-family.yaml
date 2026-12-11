@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Landau（HoYoWiki のリンクス entry 1228 の英語版「the Landau siblings」、光円錐 entry 371 の「the Landau family」）
+id: landau-family
+category: faction
+name:
+  ja: ランドゥー家
+aliases:
+  ja:
+    - ランドゥー
+stages:
+  - from: jarilo-vi-1
+    # 段階: 用語「セーバル」（serval）の本文がこの名前に触れる段階にそろえた。出どころは第一章と、第一章の同行クエスト
+    text:
+      ja: |
+        ベロブルグの名門。セーバル、ジェパード、リンクスはこの家のきょうだいである。
+related: [serval, gepard, lynx, belobog]

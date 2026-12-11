@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Neverwinter Workshop（HoYoWiki の書物 entry 5417 の英語版。日本語版の同じ所は「パーペチュアル」）
+id: neverwinter-workshop
+category: place
+name:
+  ja: パーペチュアル
+stages:
+  - from: jarilo-vi-1
+    # 段階: 用語「セーバル」（serval）の本文がこの名前に触れる段階にそろえた。出どころは第一章（アーカイブ）
+    text:
+      ja: |
+        ベロブルグの行政区にある、セーバルが営むからくり工房。
+related: [serval, administrative-district, belobog]

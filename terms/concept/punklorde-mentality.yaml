@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Punklorde Mentality（HoYoWiki の「パンクロード精神」entry 2782 の英語版）
+id: punklorde-mentality
+category: concept
+name:
+  ja: パンクロード精神
+stages:
+  - from: jarilo-vi-2
+    # 段階: 用語「パンクロード」（punklorde）の本文がこの名前に触れる段階にそろえた。出どころは第一章の後半
+    text:
+      ja: |
+        パンクロードのハッカーが、侵入した先にわざと手がかりを残すこと。伝説のハッカーのエーテルカセットの呼び名でもある。
+related: [punklorde, aether-cartridge]

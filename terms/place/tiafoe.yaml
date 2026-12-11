@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Tiafoe（HoYoWiki のイベント「開拓伝説～星間旅行スゴロク～」entry 2381 の英語版の「Navigator Profile」）
+id: tiafoe
+category: place
+name:
+  ja: ティヤフ
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「開拓伝説～星間旅行スゴロク～」（Ver.2.1）の「ナビゲーターファイル」。用語「ドリコ」（dolly）と同じ段階に置いた
+    text:
+      ja: |
+        星穹列車のかつてのナビゲーター、ドリコの出身地。
+related: [dolly, astral-express]

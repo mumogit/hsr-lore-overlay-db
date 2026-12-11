@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Curio Collection Squad（HoYoWiki の NPC「温明徳」entry 731 と書物「臨時転任執行通知」entry 5362 の英語版）
+id: curio-collection-squad
+category: faction
+name:
+  ja: 奇物再収容チーム
+stages:
+  - from: luofu-3
+    # 段階: 用語「奇物」（curio）の本文がこの名前に触れる段階にそろえた。出どころは冒険クエスト「千面万相」（wikiwiki のローカルの写し）。
+    #   発生条件を確かめられない
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」で、逃げ出した奇物を連れ戻すチーム。万有応物課の課長が隊長を務める。
+related: [curio, implement-arts, herta-space-station]

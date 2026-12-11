@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Party Car（HoYoWiki のパムの衣装の項目 entry 5114・5115 の英語版）
+id: party-car
+category: place
+name:
+  ja: パーティー車両
+stages:
+  - from: jarilo-vi-2
+    # 段階: 用語「シャラップ」（shush）の本文がこの名前に触れる段階にそろえた。出どころは列車（第一章の後半から入れる）
+    text:
+      ja: |
+        星穹列車の車両の一つ。バーテンダーのロボット、シャラップがいる。
+related: [astral-express, shush]
