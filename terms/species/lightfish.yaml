@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: lightfish（英語版では小文字。HoYoWiki の書物「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」entry 1121 の英語版）
+id: lightfish
+category: species
+name:
+  ja: 灯魚
+stages:
+  - from: luofu-1
+    # 段階: 書物「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は長楽天の地衡司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        獰猛な肉食の魚。仙舟の市場でも売られる。
+  - from: luofu-3
+    # 段階: 用語「タラサ」（thalassa）の段階にそろえた。羅浮の消耗品「乾燥型非常灯」の説明（wikiwiki「消耗品(アイテム)」のローカルの写し）から
+    text:
+      ja: |
+        タラサにもすみ、背びれの発光器は灯りに使われる。
+related: [realm-keeping-commission, xianzhou-luofu]
+match:
+  mode: strict   # 名前が2文字以下

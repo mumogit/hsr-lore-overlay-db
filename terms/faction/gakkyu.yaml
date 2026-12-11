@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「仙舟医典略述」entry 1577 と「仙舟同盟信仰危機小史」entry 1579 の英語版では小文字の「academy」で、決まった名前か分からない。id はローマ字にした
+id: gakkyu
+category: faction
+name:
+  ja: 学宮
+stages:
+  - from: luofu-1
+    # 段階: 書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）などに出る。書物は長楽天の三余書肆で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の学校。幻戯学のような専門の学問も教える。
+related: [xianzhou-alliance, immersia]
+match:
+  mode: strict   # 名前が2文字以下

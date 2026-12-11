@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Helm Master（HoYoWiki の書物「地衡司司衡からの手紙」entry 1683 と「涯海星槎勝覧・仙舟朱明」entry 1434 の英語版、御空 entry 712）
+id: helm-master
+category: title
+name:
+  ja: 舵取
+stages:
+  - from: luofu-1
+    # 段階: luofu-1「流雲留まり、魔陰に堕ちる」で、停雲が「天舶司舵取の御空」に会おうと言う（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）
+    text:
+      ja: |
+        仙舟の天舶司の長の職名。羅浮では御空がこの役にある。
+related: [sky-faring-commission, yukong]
+match:
+  mode: strict   # 名前が2文字以下

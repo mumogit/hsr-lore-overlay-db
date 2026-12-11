@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Butterfly Immersia（HoYoWiki の書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」entry 798 の英語版）
+id: butterfly-immersia
+category: concept
+name:
+  ja: 胡蝶の幻境
+stages:
+  - from: luofu-1
+    # 段階: 書物「星槎海を守ろう」「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）などにだけ出る。どちらも長楽天で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟独特の芸術。狐族の力で幻覚を操り、体験者を作中の人物の視点に入り込ませる。作り手の多くは狐族。
+related: [immersia, foxian, xianzhou-alliance]

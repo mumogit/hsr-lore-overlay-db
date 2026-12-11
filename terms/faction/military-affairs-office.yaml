@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Military Affairs Office（HoYoWiki の書物「涯海星槎勝覧・仙舟朱明」entry 1434 と「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986 の英語版）
+id: military-affairs-office
+category: faction
+name:
+  ja: 軍務庁
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「涯海星槎勝覧・仙舟朱明」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）にだけ出る。
+    #   用語「仙舟「曜青」」（xianzhou-yaoqing）の段階にそろえた
+    text:
+      ja: |
+        仙舟「曜青」の軍の役所。使節団を組んで送り出し、兵への決まりを出す。
+related: [xianzhou-yaoqing, cloud-knights]

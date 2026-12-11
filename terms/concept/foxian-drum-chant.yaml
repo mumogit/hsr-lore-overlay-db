@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Foxian Drum Chant（HoYoWiki の書物「太古からの響き・仙舟伝統芸能大全」entry 5380 の英語版。「雲騎と歩離の戦い」entry 815 では Foxian Drum Chanting）
+id: foxian-drum-chant
+category: concept
+name:
+  ja: 狐太鼓
+stages:
+  - from: luofu-1
+    # 段階: 書物「雲騎と歩離の戦い」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）、「狐太鼓「六昧嘆」」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）、「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）にだけ出る。
+    #   「雲騎と歩離の戦い」は星槎海中枢で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。星槎海中枢が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の語り物の芸能の一つ。演者は太鼓を打ち鳴らしながら歌う。狐族の行商人が始めたとされる。
+related: [foxian, xianzhou-alliance]

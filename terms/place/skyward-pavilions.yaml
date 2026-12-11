@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Skyward Pavilions（HoYoWiki の書物「『帝弓足跡歌』注釈」entry 800 と「バイ姉のノート」entry 5381 の英語版。「Skyward Pavilions neighborhood」）
+id: skyward-pavilions
+category: place
+name:
+  ja: 登雲群閣
+stages:
+  - from: luofu-1
+    # 段階: 書物「『帝弓足跡歌』注釈」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「バイ姉のノート」（wikiwiki「本棚/収録なし」のローカルの写し）にだけ出る。「『帝弓足跡歌』注釈」は長楽天の三余書肆で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の居住地。
+related: [xianzhou-luofu, xianzhou-natives]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Realm-Keeping Commission Publicity Department（HoYoWiki の書物「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」entry 1121 の英語版）
+id: realm-keeping-commission-publicity-department
+category: faction
+name:
+  ja: 地衡司宣伝局
+stages:
+  - from: luofu-1
+    # 段階: 書物「星槎海を守ろう」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。どちらも長楽天の地衡司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        地衡司の宣伝の部署。市民への告知や、注意を呼びかける動画を出す。
+related: [realm-keeping-commission, exalting-sanctum]

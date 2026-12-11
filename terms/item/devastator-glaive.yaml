@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: devastator glaive（英語版では小文字。HoYoWiki の書物「涯海星槎勝覧・仙舟朱明」entry 1434 の英語版と、クエストアイテム「砕けた雲騎軍の陣刀」entry 1728〈Shattered Cloud Knight Devastator Glaive〉）
+# 要確認: 段階。クエストアイテム「砕けた雲騎軍の陣刀」の出どころを、HoYoWiki entry 1728 の英語版の「Luofu Myths: Haunted House」（羅浮異聞「凶宅」）から読んだ。羅浮異聞はイベント「狐斎志異」（Ver.1.5）から常設になったクエストとみて interlude-luofu-1 にした
+id: devastator-glaive
+category: item
+name:
+  ja: 陣刀
+stages:
+  - from: interlude-luofu-1
+    # 段階: 羅浮異聞「凶宅」のクエストアイテム「砕けた雲騎軍の陣刀」（wikiwiki「クエスト(アイテム)」のローカルの写しと HoYoWiki entry 1728）に出る。羅浮異聞はイベント「狐斎志異」（Ver.1.5）のクエスト。
+    #   本編では interlude-luofu-3「烽火の伝煙、弓枕き戦を待つ」に出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。書物「涯海星槎勝覧・仙舟朱明」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        雲騎軍の兵が使う刀。
+related: [cloud-knights, xianzhou-alliance]
+match:
+  mode: strict   # 名前が2文字以下

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Armed Archaeologist（HoYoWiki の書物「『覗密集』」entry 823 と「燕翠の取り調べ調書」entry 2993 の英語版）
+id: armed-archaeologist
+category: title
+name:
+  ja: 武装考古学士
+stages:
+  - from: interlude-herta
+    # 段階: 書物「『覗密集』」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と「燕翠の取り調べ調書」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。「『覗密集』」は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。
+    #   用語「博識学会」（intelligentsia-guild）の段階にそろえた
+    text:
+      ja: |
+        博識学会の学士の肩書きの一つ。
+related: [intelligentsia-guild, propagation]

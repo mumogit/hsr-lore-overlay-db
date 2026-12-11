@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dragon Spring Brew（HoYoWiki の書物「殊俗の民でも学べる生粋な仙舟の諺100句」entry 796 と「輸送船ニューロンテネオン号の航海日誌」entry 2994 の英語版）
+id: dragon-spring-brew
+category: item
+name:
+  ja: 龍泉老窖
+stages:
+  - from: luofu-1
+    # 段階: 書物「軽雨、塵埃を浥す」「殊俗の民でも学べる生粋な仙舟の諺100句」「仙舟風物誌」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「輸送船ニューロンテネオン号の航海日誌」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）にだけ出る。
+    #   「軽雨、塵埃を浥す」は司辰宮前、「諺100句」は星槎海中枢と司辰宮で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。星槎海中枢が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の銘酒。貴重な酒として知られる。
+related: [xianzhou-luofu, dawndew]

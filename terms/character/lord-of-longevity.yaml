@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lord of Longevity（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+id: lord-of-longevity
+category: character
+name:
+  ja: 長命主
+aliases:
+  ja:
+    - 長生の主
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」(2)/大敵名簿」のローカルの写し）に出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。
+    #   用語「歩離人」（borisin）と「赤泉」（redspring）の段階にそろえた。別名「長生の主」は用語「赤泉」の本文と、interlude-luofu-3 の本編（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）に出る
+    text:
+      ja: |
+        狐族の叙事詩に出る天外の神。狐族と歩離人に啓示を与え、赤泉の水で長命を授けたとされる。
+related: [foxian, borisin, redspring, duran]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chief Alchemist（NPC の丹枢 entry 1191 の英語版。HoYoWiki の書物「薬王秘伝・証拠物集」entry 1578 の英語版では小文字の chief alchemist）
+id: chief-alchemist
+category: title
+name:
+  ja: 丹士長
+stages:
+  - from: luofu-1
+    # 段階: luofu-1「蝮に鴆鳥、万寿迢迢」で、丹枢が丹鼎司の丹士長として出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）
+    text:
+      ja: |
+        丹鼎司で丹士を束ねる役職。丹枢がこの役にある。
+related: [alchemist, alchemy-commission, dan-shu]

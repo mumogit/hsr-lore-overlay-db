@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「薬王秘伝・証拠物集」entry 1578 の英語版では小文字の「captain」で、決まった名前か分からない。id はローマ字にした
+id: jueicho
+category: title
+name:
+  ja: 十衛長
+stages:
+  - from: luofu-2
+    # 段階: 書物「薬王秘伝・証拠物集冊」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は開拓クエストの途中と長楽天・丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        雲騎軍の役職の一つ。
+related: [cloud-knights, xianzhou-alliance]

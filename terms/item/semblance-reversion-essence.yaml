@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Semblance Reversion Essence（HoYoWiki の書物「薬王秘伝・証拠物集」entry 1578 の英語版）
+id: semblance-reversion-essence
+category: item
+name:
+  ja: 還塵駐形丹
+stages:
+  - from: luofu-2
+    # 段階: 書物「薬王秘伝・証拠物集冊」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は開拓クエストの途中と長楽天・丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        薬王秘伝に伝わる丹薬。真仙の姿になった信者が、もとの姿を保って人目をごまかすために飲む。
+related: [disciples-of-sanctus-medicus, sanctus-medicus-semblance]

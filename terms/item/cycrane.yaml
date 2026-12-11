@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cycrane（HoYoWiki の「憂鬱な機巧鳥」entry 1190〈Depressed Cycrane〉、「機巧鳥操縦」entry 1743〈Remote Cycrane〉と、書物「人形には向かない職業」entry 799 の英語版）
+id: cycrane
+category: item
+name:
+  ja: 機巧鳥
+stages:
+  - from: luofu-1
+    # 段階: 星槎海中枢の隠しクエスト「7体の機巧鳥」（wikiwiki「隠しクエスト/仙舟「羅浮」」のローカルの写し）と、アチーブメント「機巧鳥七故障」（Ver.1.0。wikiwiki「アチーブメント」のローカルの写し）に出る。星槎海中枢が開く luofu-1 に置いた。
+    #   地衡司への登録は書物「人形には向かない職業」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）から
+    text:
+      ja: |
+        仙舟の、鳥の形をした機巧。荷物の運送などに使われ、貨物用のものは地衡司に登録される。
+related: [realm-keeping-commission, artisanship-commission, xianzhou-luofu]

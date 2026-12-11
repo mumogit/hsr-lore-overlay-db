@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Spirit-Soothe Powder（HoYoWiki の書物「万類事典」entry 797 と「代表病例選」entry 1266 の英語版）
+id: spirit-soothe-powder
+category: item
+name:
+  ja: 安魂散
+stages:
+  - from: luofu-1
+    # 段階: 書物「万類事典」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「代表病例選」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。「万類事典」は長楽天の三余書肆で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        夢獏という獣の角をすりつぶして作る薬。心を静め、眠れない人に処方される。飲み過ぎると毒になる。
+related: [alchemy-commission, xianzhou-luofu]
