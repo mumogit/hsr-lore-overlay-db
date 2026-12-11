@@ -22,6 +22,6 @@ stages:
     text:
       ja: |
         配信での名は「火花大爆笑」で、ファンは「ヒバナー」と呼ばれる。
-related: [worlds-end-tavern, planarcadia, sparkle, masked-fools]
+related: [worlds-end-tavern, planarcadia, sparkle, masked-fools, sparxheads]
 match:
   mode: strict   # 2文字の固有の名前（一般語の「火花」とも重なる。報告に書いた）

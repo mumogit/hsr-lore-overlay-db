@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mem（HoYoWiki の「ミュリオン」entry 5089 の英語版）
+id: mem
+category: character
+name:
+  ja: ミュリオン
+stages:
+  - from: amphoreus-1
+    # 段階: 用語「開拓者」（trailblazer）の本文がこの名前に触れる段階にそろえた。出どころは第四章
+    text:
+      ja: |
+        開拓者が戦いで呼び出す記憶の精霊。
+related: [trailblazer, memosprite]

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki のロビン entry 2366 などで、当たる英語の語を確かめられなかった。id はローマ字にした
+id: choritsu
+category: concept
+name:
+  ja: 調律
+stages:
+  - from: penacony-3
+    # 段階: 用語「調和衆弦」（harmonic-strings）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        ピノコニーのファミリーが人に施すもの。ファミリーの調律師は、位によって音階に分けられる。
+related: [the-family, harmonic-strings, robin, harmony]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false   # ふつうの言葉（調律）と重なる

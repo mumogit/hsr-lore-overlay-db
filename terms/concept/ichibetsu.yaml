@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki のルアン・メェイ（人物）entry 1836 などで、当たる英語の語を確かめられなかった。id はローマ字にした
+id: ichibetsu
+category: concept
+name:
+  ja: 一瞥
+stages:
+  - from: interlude-herta
+    # 段階: 用語「ルアン・メェイ」（ruan-mei）の本文がこの名前に触れる段階にそろえた。出どころは幕間「只人と神の栄冠」（アーカイブ）
+    text:
+      ja: |
+        星神が人に目を向けること。星神の一瞥を受けた者は、その運命の力を使えるようになる。
+related: [aeon, path, ruan-mei, trailblazer]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false   # ふつうの言葉（一瞥）と重なる

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aideen（HoYoWiki の「エディオン」entry 2636 の英語版）
+id: aideen
+category: character
+name:
+  ja: エディオン
+stages:
+  - from: penacony-5
+    # 段階: 用語「スラーダ」（soulglad）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブと HoYoWiki の entry 2636
+    text:
+      ja: |
+        ピノコニーの夢追い人で、「スラーダの父」と呼ばれる。スーサが生んだスラーダを改良した。
+related: [soulglad, sousa, aideen-park, penacony]

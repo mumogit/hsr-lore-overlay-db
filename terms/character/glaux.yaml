@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Glaux（HoYoWiki の「折り紙のケーキ」entry 3195 の英語版「Dean Glaux」）
+id: glaux
+category: character
+name:
+  ja: グラークス
+stages:
+  - from: interlude-penacony
+    # 段階: 用語「カタルス家」（nightingale-family）の本文がこの名前に触れる段階にそろえた。出どころは幕間「バナナはわかってくれない」。建築家と学長は HoYoWiki の書物 entry 2603・3195
+    text:
+      ja: |
+        ファミリーのカタルス家の当主。建築家で、ドリームメーカーの養成所としてピノコニー折り紙大学を作り、学長を務めた。
+related: [nightingale-family, paperfold-university, the-family]

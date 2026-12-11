@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Memosprite（HoYoWiki の「黄金の血の記憶の精霊」entry 4024・4025・4030 の英語版「Ichor Memosprite」）
+id: memosprite
+category: concept
+name:
+  ja: 記憶の精霊
+stages:
+  - from: amphoreus-1
+    # 段階: 用語「開拓者」（trailblazer）の本文がこの名前に触れる段階にそろえた。出どころは第四章
+    text:
+      ja: |
+        「記憶」の運命を歩む者が呼び出し、ともに戦うもの。
+related: [remembrance, trailblazer, demiurge, pollux, mem]
+match:
+  ocr: false   # ふつうの言葉（記憶の精霊）と重なる
