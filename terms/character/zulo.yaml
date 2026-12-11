@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Zulo（HoYoWiki の書物「シエン先生講談抜粋」entry 5424 と、絶滅大君（人物）entry 983 の英語版）
+id: zulo
+category: character
+name:
+  ja: 誅羅
+stages:
+  - from: luofu-3
+    # 段階: 書物「シエン先生講談抜粋」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。この書物はイベント「金人旧巷、市店の喧騒」（金人巷）のクリア後に読める。金人巷が出る luofu-3 に置いた
+    text:
+      ja: |
+        ナヌーク（燼滅禍祖）に仕えた絶滅大君の一人。
+  - from: penacony-1
+    # 段階: 用語「巡海レンジャー」（galaxy-rangers）の段階にそろえた。出どころは同じ書物と、HoYoWiki の絶滅大君（人物）entry 983（「Zulo (fallen)」）
+    text:
+      ja: |
+        巡海レンジャーに暗殺された。
+related: [lord-ravager, nanook]
+match:
+  mode: strict   # 名前が2文字以下

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Celest-Gold（HoYoWiki の書物「十王司重罪人名簿」entry 1689 の英語版）
+id: celest-gold
+category: item
+name:
+  ja: 天金
+stages:
+  - from: interlude-luofu-1
+    # 段階: 書物「十王司重罪人名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は綏園で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。綏園が出る interlude-luofu-1 に置いた。貴重品の説明（wikiwiki「貴重品(アイテム)」）にも「天金銭貨」として出る
+    text:
+      ja: |
+        仙舟の合金。十王司では、重罪人を閉じこめる囚人室や容器を作るのに使う。
+related: [ten-lords-commission, xianzhou-alliance]
+match:
+  mode: strict   # 名前が2文字以下

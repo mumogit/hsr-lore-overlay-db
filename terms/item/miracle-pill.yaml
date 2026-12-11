@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: miracle pills（英語版では小文字の複数形。HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329 と「上国夢華録（残編）」entry 1368 の英語版）
+# 要確認: 英語版では固有名ではなく miracle pills と訳される。id は単数形にした。ローカルの写しのほかのページ（アチーブメントなど）の「仙丹」は「仙舟」の誤記で、この語ではない
+id: miracle-pill
+category: item
+name:
+  ja: 仙丹
+stages:
+  - from: luofu-2
+    # 段階: 書物「上国夢華録（残編）」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた。
+    #   書物「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟の神降時代に煉られたとされる仙薬。建木の力をもとに作られた、その時代の生体工学の産物の一つ。
+related: [ambrosial-arbor, sokujo, ligneous-freeroamer]
+match:
+  mode: strict   # 名前が2文字以下
+  ocr: false   # ふつうの言葉（仙丹）と重なる

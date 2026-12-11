@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。英語版では「The rider of the Houyhnhnm」（書物 entry 1689）、「the riders of the six-legged steeds」（鏡流 entry 1387）と普通名詞で訳され、決まった名前か分からない。id はローマ字にした。要約の「慧駿の長」は、英語版が rider なので「慧駿を御する者」と書いた
+id: shikkosha
+category: title
+name:
+  ja: 執綱者
+stages:
+  - from: interlude-luofu-1
+    # 段階: 書物「十王司重罪人名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は綏園で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。綏園が出る interlude-luofu-1 に置いた。鏡流のキャラクターストーリーにも出る
+    text:
+      ja: |
+        豊穣の民「慧駿」を御する者を指す呼び名。
+related: [denizens-of-abundance, jingliu]

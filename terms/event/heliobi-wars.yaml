@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Heliobi Wars（HoYoWiki の書物「寒食、歳陽と冤罪：禁火の日に対する民俗考察」entry 1585 と「十王司重罪人名簿」entry 1689 の英語版）
+# 要確認: 用語「奪舎の禍」（possession-tragedy。英語 Possession Tragedy）と同じ出来事か分からない。書物「十王司重罪人名簿」は「火皇」の罪を「歳陽の奪舎の乱」（英語 Heliobi Wars of possession）と書いており、同じものの別名の可能性がある
+id: heliobi-wars
+category: event
+name:
+  ja: 歳陽の乱
+stages:
+  - from: interlude-luofu-1
+    # 段階: 書物「寒食、歳陽と冤罪：禁火の日に対する民俗考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。金人巷で手に入る）にだけ名前が出る。用語「歳陽」（heliobus）の段階にそろえた
+    text:
+      ja: |
+        仙舟の火劫時代に起きた、歳陽による戦乱。仙舟の「禁火の日」は、この戦乱で死んだ人々を悼む日だと説明される。
+related: [heliobus, possession-tragedy, xianzhou-alliance]

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chenxu（HoYoWiki の書物「紛失星槎名録」entry 5411 の英語版「Chenxu-Steel II dock」）
+id: chenxu
+category: place
+name:
+  ja: 沈墟
+stages:
+  - from: luofu-1
+    # 段階: 書物「紛失星槎名録」「星槎の通航記録」「雲騎軍探索紀要」「薬王秘伝の指令」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。どれも同行クエスト「霜刃一試し」で手に入る（同じ写し）。
+    #   このクエストは「茸客の呦鳴、蟠る玉角の蛟」（luofu-1）をクリアすると始まる（wikiwiki「同行クエスト」のローカルの写し）ので luofu-1 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の流雲渡しの東側にある埠頭の名。「沈墟庚字二号」のように、字と番号をつけて呼ばれる。
+related: [cloudford, xianzhou-luofu, starskiff]
+match:
+  mode: strict   # 名前が2文字以下

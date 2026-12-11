@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Baize（HoYoWiki の書物「仙舟医典略述」entry 1577 の英語版）
+id: baize
+category: character
+name:
+  ja: 白澤
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた。書物「要薬分剤」にも出る
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の、昔の長。
+related: [alchemy-commission, scripture-of-yellow-pneuma-yang-essence, xianzhou-luofu]
+match:
+  mode: strict   # 名前が2文字以下

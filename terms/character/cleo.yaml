@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cleo（HoYoWiki の書物「クリオ学士への手紙」entry 1396 の英語版「A Letter to Scholar Cleo」）
+# 要確認: 書物「ヘルタの手稿」（宇宙ステーション「ヘルタ」の書物）の「燭炭学派のクリオ学士」と同じ人物として扱った。英語版のその書物では名前を確かめられていない
+id: cleo
+category: character
+name:
+  ja: クリオ
+stages:
+  - from: luofu-3
+    # 段階: 書物「仙舟風物誌」「クリオ学士への手紙」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と、書物「ヘルタの手稿」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」）に出る。
+    #   本文が前提にしている用語「燭炭学派」（shokutan-gakuha）の段階にそろえた
+    text:
+      ja: |
+        燭炭学派の学士。学者トッド・ライオットの教え子。
+related: [shokutan-gakuha, xianzhou-luofu]

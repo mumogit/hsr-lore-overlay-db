@@ -6,6 +6,10 @@ id: molting-rebirth
 category: concept
 name:
   ja: 脱鱗輪廻
+aliases:
+  ja:
+    - 輪廻の刑   # 書物「要薬分剤」など（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）での呼び方。英語版は the punishment of rebirth
+    - 脱鱗輪廻の刑   # 書物（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）での呼び方
 stages:
   - from: luofu-3
     # 段階: 用語「丹楓」（dan-feng）の本文がこの名前に触れる段階にそろえた。出どころは第二章（アーカイブ）

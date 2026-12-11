@@ -10,4 +10,9 @@ stages:
     text:
       ja: |
         いくつかの恒星系を領域にもつ国。国境で戦が起きている。
+  - from: interlude-luofu-2
+    # 段階: 用語「仙舟「朱明」」の段階にそろえた。書物「黄鐘システム共鳴記録」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）から
+    text:
+      ja: |
+        領域内のステラ・ヤマザキ恒星系には仙舟「朱明」が停泊し、製錬の技術と引き換えに鉱物を得ようとしている。
 related: [interastral-peace-corporation, xianzhou-alliance]

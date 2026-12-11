@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ruoyue（HoYoWiki の書物「占いの報告」entry 811 の英語版）
+# 要確認: 段階。書物「占いの報告」が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: ruoyue
+category: character
+name:
+  ja: 若月
+stages:
+  - from: luofu-3
+    # 段階: 書物「占いの報告」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた（wikiwiki「本棚/書物の入手方法」のローカルの写しに場所が書かれていない）。符玄のメッセージ（wikiwiki「ログインメッセージ/符玄」）にも出る
+    text:
+      ja: |
+        仙舟「羅浮」の太卜司に勤めていた卜者。
+related: [divination-commission, matrix-of-prescience, fu-xuan]
+match:
+  mode: strict   # 名前が2文字以下

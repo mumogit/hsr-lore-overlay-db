@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dew of Divine Blood（HoYoWiki のクエストアイテム「神血の蜜露」entry 3976・3587 の英語版）
+id: dew-of-divine-blood
+category: item
+name:
+  ja: 神血の蜜露
+stages:
+  - from: amphoreus-2
+    # 段階: amphoreus-2「始まりの門と終わりの玉座」（wikiwiki「開拓行路/オンパロス」のローカルの写し）で、アグライアから贈られる品として出る。クエストアイテムとして手に入る（wikiwiki「第四章」のローカルの写し）
+    text:
+      ja: |
+        オンパロスの古い酒。極上のもてなしの印として贈られる。
+  - from: amphoreus-6
+    # 段階: 用語「セイレンス」（hysilens）の段階にそろえた。amphoreus-6 でセイレンスが「ファジェイナの神血の蜜露」を出す（wikiwiki「開拓行路/オンパロス」のローカルの写し）。ファジェイナとセイレーンのことは HoYoWiki entry 3976 の説明から
+    text:
+      ja: |
+        「満たされた杯」ファジェイナが海の底に埋めたと伝わる12本のネクタールのうち、最後のセイレーンが陸へ運んだ1本とされる。
+related: [aglaea, amphoreus]

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: imaginary neutron bomb（英語版では小文字。HoYoWiki の書物「ミームウイルス.exe」entry 5447 の英語版）
+id: imaginary-neutron-bomb
+category: item
+name:
+  ja: 虚数中性子爆弾
+aliases:
+  ja:
+    - 虚数ニュートリノ爆弾
+stages:
+  - from: penacony-4
+    # 段階: penacony-4「黎明に鳴り響く千の鈴」（wikiwiki「開拓行路/ピノコニー」と「第三章/テキスト/黎明に鳴り響く千の鈴」のローカルの写し）に出る。書物「花火のミラクル宝の地図」「ミームウイルス.exe」（同じ節で手に入る）にも出る
+    text:
+      ja: |
+        とても危険な兵器とされる爆弾。
+related: [sparkle, radiant-feldspar, masked-fools]

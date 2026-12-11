@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamless Coffee（HoYoWiki の書物「オルクの履歴書」entry 5493 の英語版）
+id: dreamless-coffee
+category: place
+name:
+  ja: ドリームレスコーヒー
+stages:
+  - from: planarcadia-1
+    # 段階: planarcadia-1「楽園へようこそ」（wikiwiki「開拓行路/二相楽園」のローカルの写し）に、その店先の場面が出る。書物「オルクの履歴書」（wikiwiki「本棚/収録なし」のローカルの写し）、「ドリームレスコーヒー×星穹列車コラボ開催中！」（wikiwiki「本棚/二相楽園」）にも出る
+    text:
+      ja: |
+        二相楽園のコーヒー店。
+related: [planarcadia, furbobocom]

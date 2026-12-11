@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: chordophone（英語版では小文字。HoYoWiki の書物「太古からの響き・仙舟伝統芸能大全」entry 5380 と、桂乃芬 entry 1392 の英語版）
+# 要確認: 段階。書物「太古からの響き・仙舟伝統芸能大全」が読めるようになる時期を確かめられない。本文に桂乃芬が出るので interlude-luofu-1 にした
+id: chordophone
+category: item
+name:
+  ja: 墜子琴
+stages:
+  - from: interlude-luofu-1
+    # 段階: 書物「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。書物は不夜侯（星槎海中枢）の机で読める。
+    #   書物の本文が桂乃芬に触れるので、用語「桂乃芬」（guinaifen）の段階にそろえた。桂乃芬のキャラクターストーリーにも出る
+    text:
+      ja: |
+        仙舟の芸能「仙舟墜子」で、演者が弾きながら歌う3本弦の楽器。
+related: [guinaifen, xianzhou-luofu]

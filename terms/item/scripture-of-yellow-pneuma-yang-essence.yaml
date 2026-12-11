@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Scripture of Yellow Pneuma Yang Essence（HoYoWiki の書物「仙舟医典略述」entry 1577 と「観頤台公文書取り寄せ記録」entry 5415 の英語版）
+id: scripture-of-yellow-pneuma-yang-essence
+category: item
+name:
+  ja: 黄気陽精経
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「観頤台公文書取り寄せ記録」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。「仙舟医典略述」は丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた。書物「「薬王秘伝」の起源探求及び誤謬」（丹鼎司で手に入る）にも出る
+    text:
+      ja: |
+        古い薬王秘伝の分派「内秘派」の丹士が書いた経典。『薬師五臓経』をもとに、仙舟人の体の経脈を説く。羅浮の丹鼎司では原本を処分し、写しを封じて保管している。読めるのは限られた役人だけ。
+related: [disciples-of-sanctus-medicus, alchemy-commission, yaoshis-manual-of-viscerals, baize]
