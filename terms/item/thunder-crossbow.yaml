@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: thunder crossbow（HoYoWiki の書物「涯海星槎勝覧・仙舟朱明」entry 1434 の英語版。小文字で書かれる）
+# 要確認: 英語名。HoYoWiki の英語版では小文字の「thunder crossbows」で、決まった名前か分からない（書物「大毫の日記」entry 822 の英語版はただの「crossbows」）
+id: thunder-crossbow
+category: item
+name:
+  ja: 雷弩
+stages:
+  - from: luofu-1
+    # 段階: 書物「大毫の日記」「涯海星槎勝覧・仙舟朱明」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。書物は長楽天の地衡司官衙と星槎海で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        雲騎軍が使う弩の兵器。
+related: [cloud-knights, artisanship-commission]
+match:
+  mode: strict   # 名前が2文字以下

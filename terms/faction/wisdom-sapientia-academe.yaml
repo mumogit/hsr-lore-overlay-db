@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wisdom Sapientia Academe（HoYoWiki の書物「仙舟同盟信仰危機小史」entry 1579 の英語版）
+id: wisdom-sapientia-academe
+category: faction
+name:
+  ja: 遍知格物院
+stages:
+  - from: interlude-luofu-3
+    # 段階: 書物「仙舟同盟信仰危機小史」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「仙舟「玉殿」」（xianzhou-yuque）の段階にそろえた。爻光のページ（wikiwiki「爻光」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟「玉殿」にある学院。5000年近い歴史をもち、遍知天君（ヌース）を信じる技術者を、各仙舟の役所へ送り出してきた。
+related: [xianzhou-yuque, nous, erudition, sacrosanct]

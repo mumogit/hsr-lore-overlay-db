@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Theophany Era（HoYoWiki の書物「上国夢華録（残編）」entry 1368 と「魔陰の身の考証」entry 1576 の英語版）
+id: theophany-era
+category: concept
+name:
+  ja: 神降時代
+stages:
+  - from: luofu-2
+    # 段階: 書物「上国夢華録（残編）」「仙舟医典略述」「「薬王秘伝」の起源探求及び誤謬」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）などに出る。書物は鱗淵境と丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        建木が現れ、仙舟人が長命種になってからの、仙舟が栄えた時代。体を作り変える術などが発達した。
+related: [ambrosial-arbor, long-life-species, xianzhou-natives, altered-flesh]

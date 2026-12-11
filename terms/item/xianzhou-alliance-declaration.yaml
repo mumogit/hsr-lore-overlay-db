@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Xianzhou Alliance Declaration（HoYoWiki の書物「仙舟同盟信仰危機小史」entry 1579 と『仙舟通鑑』拾遺 entry 821 の英語版）
+# 要確認: 書物『仙舟通鑑』拾遺（wikiwiki のローカルの写し）の説明の『仙舟同盟宣』と同じものか分からない。HoYoWiki entry 821 の英語版はどちらも「Xianzhou Alliance Declaration」
+id: xianzhou-alliance-declaration
+category: item
+name:
+  ja: 仙舟同盟宣言
+stages:
+  - from: luofu-3
+    # 段階: 書物「仙舟同盟信仰危機小史」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。金人巷が開く luofu-3 に置いた
+    text:
+      ja: |
+        仙舟同盟の宣言の文。「上は帝弓に至り、下は十王に達す」という句を含む。のちに書き換えられたという俗説があるが、根拠はないとされる。
+related: [xianzhou-alliance, lan, ten-lords-commission]

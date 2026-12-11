@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yaguoret（HoYoWiki の書物「薬王秘伝・証拠物集」entry 1578 の英語版）
+id: yaguoret
+category: place
+name:
+  ja: ヤガールアト
+stages:
+  - from: interlude-herta
+    # 段階: 書物「薬王秘伝・証拠物集冊」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は丹鼎司などで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「博識学会」（intelligentsia-guild）の段階にそろえた
+    text:
+      ja: |
+        博識学会が治める星。
+related: [intelligentsia-guild, long-life-species]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Klimt Republic（HoYoWiki の書物「黄鐘システム共鳴記録」entry 817 の英語版）
+id: klimt-republic
+category: faction
+name:
+  ja: クリムト立憲国
+stages:
+  - from: luofu-1
+    # 段階: 書物「黄鐘システム共鳴記録」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は司辰宮の御空の机で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。司辰宮が開く luofu-1 に置いた。書物「輸送船ニューロンテネオン号の航海日誌」「スターピースカンパニー羅浮駐在オフィスからの届出」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）にも出る
+    text:
+      ja: |
+        いくつかの恒星系を領域にもつ国。国境で戦が起きている。
+related: [interastral-peace-corporation, xianzhou-alliance]

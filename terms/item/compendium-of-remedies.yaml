@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Compendium of Remedies（HoYoWiki の書物「要薬分剤」entry 1386 と「仙舟医典略述」entry 1577 の英語版）
+# 要確認: 段階。書物「要薬分剤」は星槎海中枢の冒険クエスト「トッド・ライオットの学術研究：青嚢観察」で手に入るが、そのクエストが遊べる段階を確かめていない
+id: compendium-of-remedies
+category: item
+name:
+  ja: 要薬分剤
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と書物「要薬分剤」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は丹鼎司の医者市場で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の丹士長・丹枢が中心になって編んだ薬方の集大成。28の部に分かれ、丹鼎司の丹士の手引きや学宮の教科書になっている。
+related: [dan-shu, alchemy-commission, alchemist, mara]

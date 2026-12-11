@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Achievements in Alchemy（HoYoWiki の書物「仙舟医典略述」entry 1577 の英語版）
+id: achievements-in-alchemy
+category: item
+name:
+  ja: 丹鼎大成
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と書物「要薬分剤」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は丹鼎司の医者市場で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        丹鼎司が丹方と錬成の方法をまとめた書。学宮の教材にも使われる。回生丹など、今も使われる軍用の丹方を載せる。
+  - from: interlude-luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）から。用語「仙舟「朱明」」（xianzhou-zhuming）の段階にそろえた
+    text:
+      ja: |
+        編んだのは仙舟「朱明」の丹鼎司。
+related: [alchemy-commission, revitalization-pellet, compendium-of-remedies]

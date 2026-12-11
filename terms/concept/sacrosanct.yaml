@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sacrosanct（HoYoWiki の書物『覗密集』entry 823 の英語版「The Sacrosancts」）
+id: sacrosanct
+category: concept
+name:
+  ja: 天君
+stages:
+  - from: luofu-1
+    # 段階: 書物『覗密集』（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。太卜司が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の太卜司が星神を分ける3つの呼び名の一つ。善悪や恩威を測りにくく、居場所もしばしば分からない星神をいう。ヌース（遍知天君）、アキヴィリ、アッハ（常楽天君）、イドリラ（妙見天君）がこれにあたる。
+related: [aeon, nous, akivili, aha, idrila]
+match:
+  mode: strict   # 名前が2文字以下

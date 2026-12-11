@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Bluefang Pack（HoYoWiki の書物「帝弓垂迹録」entry 810 の英語版）
+id: bluefang-pack
+category: faction
+name:
+  ja: 蒼牙猟群
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「帝弓垂迹録」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。書物は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「歩離人」（borisin）と「猟群」（pack）の段階にそろえた
+    text:
+      ja: |
+        歩離人の猟群の一つ。失魂星域で略奪をはたらいたと、太卜司の記録に残る。
+related: [borisin, pack, rainbow-orbit-fleet, divination-commission]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Star-Picking Tours（HoYoWiki の書物「摘星社・金人巷旅行案内」entry 1584 の英語版）
+id: star-picking-tours
+category: faction
+name:
+  ja: 摘星社
+stages:
+  - from: luofu-3
+    # 段階: 書物「摘星社・金人巷旅行案内」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と「仙舟同盟快遊冊子」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。金人巷が開く luofu-3 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の長楽天の旅行会社。観光の冊子を作り、団体の旅行も扱う。
+related: [exalting-sanctum, aurum-alley, xianzhou-luofu]

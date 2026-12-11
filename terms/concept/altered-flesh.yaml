@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: altered flesh（HoYoWiki の書物「上国夢華録（残編）」entry 1368 と「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版。小文字で書かれる）
+# 要確認: 英語名。HoYoWiki の英語版では小文字の「altered flesh」で、決まった名前か分からない
+id: altered-flesh
+category: concept
+name:
+  ja: 自在応身
+stages:
+  - from: luofu-2
+    # 段階: 書物「上国夢華録（残編）」「要薬分剤」「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。用語「神降時代」（theophany-era）の段階にそろえた
+    text:
+      ja: |
+        神降時代に生まれた、自分の体を作り変える術。
+related: [theophany-era, ambrosial-arbor]

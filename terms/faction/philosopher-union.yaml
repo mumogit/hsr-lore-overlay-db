@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Philosopher Union（HoYoWiki の書物『覗密集』entry 823 の英語版。奇物「理性の崩壊」entry 1859 の英語版も同じ）
+id: philosopher-union
+category: faction
+name:
+  ja: 哲学者連合
+stages:
+  - from: luofu-1
+    # 段階: 書物『覗密集』（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。太卜司が開く luofu-1 に置いた
+    text:
+      ja: |
+        哲学者たちの国。無機生命体の軍に征服され、その領土になったことがある。
+  - from: luofu-3
+    # 段階: 同じ書物から。用語「ルパート帝国」（rubert-empire）の段階にそろえた
+    text:
+      ja: |
+        征服されたのは、ルパート帝国が星々を征服していた時代とされる。
+related: [philosophers-poison, aha]
