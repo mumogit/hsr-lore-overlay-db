@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Membrance Maze（HoYoWiki の次元界オーナメント「夢を紡ぐ妖精の楽園」entry 3903 の英語版）
+id: membrance-maze
+category: place
+name:
+  ja: 迷路迷境
+stages:
+  - from: amphoreus-5
+    # 段階: amphoreus-5「破滅へ向かう太陽」（wikiwiki「オンパロス」のローカルの写し）で行く。遺物（階差宇宙・月下朱殷）は第一章から手に入るが、本編の段階にした。
+    #   何かは本編の写しと次元界オーナメント「夢を紡ぐ妖精の楽園」の物語（wikiwiki「遺物/次元界オーナメント/夢を紡ぐ妖精の楽園」のローカルの写しと、HoYoWiki entry 3903 の日英）から
+    text:
+      ja: |
+        オンパロスのエリュシオンにある、妖精たちが住む地。茂みの奥の深い木の穴から入り、無邪気な子供しか入れないとされる。
+related: [aedes-elysiae, cyrene, phainon, brew-festival]

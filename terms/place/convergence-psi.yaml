@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Convergence-ψ（HoYoWiki の次元界オーナメント「奇想天外のバナダイス」entry 3059 の英語版）
+id: convergence-psi
+category: place
+name:
+  ja: 天滙座-ψ
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「奇想天外のバナダイス」の物語（wikiwiki「遺物/次元界オーナメント/奇想天外のバナダイス」のローカルの写しと、HoYoWiki entry 3059 の日英）にだけ出る。階差宇宙・飢えた虫卒。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        宇宙の星域の一つ。ジャングルの世界があり、その地下にバナ-77研究所がある。
+related: [ba-77-research-institute, bananamusement-park]

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Celestial Differentiator（HoYoWiki の次元界オーナメント「天体階差機関」entry 149 の英語版のセット名）
+# 要確認: 別名「惑星階差機関」の英語は、英語版の物語が途中で切れていて確かめられない。用語「階差宇宙」（divergent-universe）との関係は本文から分からない
+id: celestial-differentiator
+category: item
+name:
+  ja: 天体階差機関
+aliases:
+  ja:
+    - 惑星階差機関
+    - 鋼の太陽
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「天体階差機関」の物語（wikiwiki「遺物/次元界オーナメント/天体階差機関」のローカルの写しと、HoYoWiki entry 149 の日英）にだけ出る。模擬宇宙・第五世界。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        スクリュー星の核を囲む、てこやピストン、歯車でできた巨大な演算機械。死にかけた星を燃料に動き続け、星を取り巻く新しい生態系を演算している。スクリュー星の住民は「鋼の太陽」と呼ぶ。
+related: [planet-screwllum, screwllumites, senko-wakusei-ring]

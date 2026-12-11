@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hacker Guild（HoYoWiki の次元界オーナメント「ステージゼロ：パンクロード」entry 5012 の英語版「the Hacker Guild's leaderboard」）
+id: hacker-guild
+category: faction
+name:
+  ja: ハッカーギルド
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「ステージゼロ：パンクロード」の物語（wikiwiki「遺物/次元界オーナメント/ステージゼロ：パンクロード」のローカルの写しと、HoYoWiki entry 5012 の日英）にだけ出る。階差宇宙・黄金の追憶。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        パンクロードのハッカーたちのギルド。「伝説」と呼ばれる一握りのハッカーの名を一覧に載せている。
+related: [punklorde, silver-wolf, aether-cartridge]

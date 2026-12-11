@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Thalassa（HoYoWiki の符玄 entry 804、遺物「天命に従う旅の卜者」entry 4769、次元界オーナメント「折れた竜骨」entry 1235 の英語版）
+id: thalassa
+category: place
+name:
+  ja: タラサ
+stages:
+  - from: luofu-3
+    # 段階: 符玄のキャラクターストーリー（wikiwiki「アーカイブ/キャラクター/符玄」のローカルの写しと、HoYoWiki entry 804 の日英）、停雲・景元のキャラクターストーリー、羅浮の消耗品（水雷キノコ）に出る。
+    #   キャラクターストーリーの段階を確かめられないので、初めて出る惑星の章の最後の段階に置いた。岱輿と交易のことは次元界オーナメント「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）（模擬宇宙・第七世界）から
+    text:
+      ja: |
+        仙舟同盟の外にある、海の惑星の文明。水居者が住む。仙舟「岱輿」の残骸が落ちた地で、のちに仙舟同盟と交易するようになった。
+related: [water-dwellers, xianzhou-daiyu, xianzhou-alliance, devils-tide, borisin]

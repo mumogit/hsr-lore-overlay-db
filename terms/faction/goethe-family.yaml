@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Goethe（HoYoWiki の遺物「吹雪と対峙する兵士」entry 133 の英語版「Goethe family」）
+id: goethe-family
+category: faction
+name:
+  ja: ゲーテ家
+aliases:
+  ja:
+    - ゲーテ一族
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「吹雪と対峙する兵士」の物語（wikiwiki「遺物/吹雪と対峙する兵士」のローカルの写しと、HoYoWiki entry 133 の日英）と、書物「外縁通路に捨てられた古新聞」（wikiwiki「本棚/ヤリーロ-Ⅵ(2)」のローカルの写し。「ゲーテ一族」の形）。
+    #   遺物は侵蝕トンネル・睿治の路（ヤリーロ-Ⅵ／常冬峰）で、トンネルが開く第一章の最後の段階。書物の段階も確かめられないので同じ段階にした
+    text:
+      ja: |
+        ベロブルグで古くから名の知れた一族。シルバーメインの軍人を出した家で、先祖から伝わる古い軍服がある。
+related: [belobog, silvermane-guards, defense-of-vevalo, supreme-guardian]

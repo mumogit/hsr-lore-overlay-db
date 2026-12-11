@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Magical Girl Troupe（HoYoWiki の遺物「功績輝く魔法少女」entry 4770 の英語版）
+id: magical-girl-troupe
+category: faction
+name:
+  ja: 魔法少女急襲劇団
+aliases:
+  ja:
+    - 急襲劇団
+stages:
+  - from: planarcadia-8
+    # 段階: 遺物「功績輝く魔法少女」の物語（wikiwiki「遺物/功績輝く魔法少女」のローカルの写しと、HoYoWiki entry 4770 の日英）と、二相楽園の書物「魔法少女の誓約」・アーカイブの敵対種（wikiwiki「本棚/二相楽園」「アーカイブ/敵対種」のローカルの写し）。
+    #   書物が出る段階を確かめられないので、二相楽園の章の最後の段階に置いた（遺物も同じ段階）
+    text:
+      ja: |
+        二相楽園の、治安を守る部隊とアイドルグループを兼ねた魔法少女たちの集団。事件が起きれば15分以内に駆けつけると約束している。
+related: [planarcadia, imagenae]

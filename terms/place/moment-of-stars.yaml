@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Stars（HoYoWiki の次元界オーナメント「夢の地ピノコニー」entry 1598 の英語版「the glittering stadium of the Moment of Stars」）
+# 要確認: 日本語版には「星々の刻」という名もある。英語版の刻の一覧との対応は、星辰ノ刻＝Moment of Stars を遺物の日英で確かめただけ
+id: moment-of-stars
+category: place
+name:
+  ja: 星辰の刻
+aliases:
+  ja:
+    - 星辰ノ刻
+stages:
+  - from: penacony-5
+    # 段階: ピノコニーの書物（『ドリームメーカーアーカイブ』など。wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。
+    #   確かめられないので、用語「十二の刻」（twelve-moments）と同じく第三章の最後の段階に置いた。何かは次元界オーナメント「夢の地ピノコニー」の物語（wikiwiki「遺物/次元界オーナメント/夢の地ピノコニー」のローカルの写しと、HoYoWiki entry 1598 の日英）
+    text:
+      ja: |
+        ピノコニーの夢境の一つで、十二の刻の一つ。輝く競技場がある。
+related: [twelve-moments, dreamscape, penacony, spheroid]

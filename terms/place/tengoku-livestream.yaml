@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Tengoku@Livestream（HoYoWiki の次元界オーナメント「天国@配信ルーム」entry 4069 の英語版のセット名）
+id: tengoku-livestream
+category: place
+name:
+  ja: 天国@配信ルーム
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「天国@配信ルーム」の物語（wikiwiki「遺物/次元界オーナメント/天国@配信ルーム」のローカルの写しと、HoYoWiki entry 4069 の日英）にだけ出る。階差宇宙・西風の中で。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        無数の配信ウィンドウが並ぶデジタル空間。現実と深く絡み合ったネットの中の社会で、誰でも覗いたり加わったりできる。
+related: [divergent-universe, interastral-peace-network]

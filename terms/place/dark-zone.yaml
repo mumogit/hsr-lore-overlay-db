@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dark Zone（HoYoWiki の次元界オーナメント「ステージゼロ：パンクロード」entry 5012 の英語版「the "Dark Zone" created by Mythus」）
+id: dark-zone
+category: place
+name:
+  ja: ダークゾーン
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「ステージゼロ：パンクロード」の物語（wikiwiki「遺物/次元界オーナメント/ステージゼロ：パンクロード」のローカルの写しと、HoYoWiki entry 5012 の日英）と、銀狼のキャラクターストーリー（wikiwiki「キャラクターストーリー」のローカルの写し）に出る。
+    #   用語「パンクロード」（punklorde）と同じ第一章の最後の段階に置いた。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        「神秘」の星神ミュトゥスが作ったとされる、ネットワークの中の領域。パンクロードのハッカーの伝説に出る。
+  - from: planarcadia-8
+    # 段階: 書物「科学に迫る：謎のダークゾーン」（wikiwiki「本棚/二相楽園」のローカルの写し）。
+    #   書物が出る段階を確かめられないので、二相楽園の章の最後の段階に置いた（本編では planarcadia-3 の前後に名前が出る）
+    text:
+      ja: |
+        エーテルネットワークの中のブラックホールのようなものとされる。
+related: [mythus, enigmata, punklorde, silver-wolf]
+match:
+  ocr: false   # ふつうの言葉（ダークゾーン）と重なる

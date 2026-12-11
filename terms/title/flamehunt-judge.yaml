@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flamehunt Judge（HoYoWiki の次元界オーナメント「劫火と蓮灯の鋳煉宮」entry 2651 の英語版「The Flamehunt Judges of the Zhuming Ten-Lords Commission」）
+id: flamehunt-judge
+category: title
+name:
+  ja: 猟火判官
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「劫火と蓮灯の鋳煉宮」の物語（wikiwiki「遺物/次元界オーナメント/劫火と蓮灯の鋳煉宮」のローカルの写しと、HoYoWiki entry 2651 の日英）にだけ出る。階差宇宙・永遠の喜劇。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        仙舟「朱明」の十王司の役人。感情に染まっていない生まれたての歳陽を捕らえて手懐け、工造司の歳火監に引き渡す。
+related: [xianzhou-zhuming, ten-lords-commission, judge, heliobus, temperaflame-office]

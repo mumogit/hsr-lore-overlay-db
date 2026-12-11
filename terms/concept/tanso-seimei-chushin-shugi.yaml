@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版（entry 149）では次元界オーブの物語が最初の1文で切れていて、確かめられない。id はローマ字にした
+id: tanso-seimei-chushin-shugi
+category: concept
+name:
+  ja: 炭素生命中心主義
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「天体階差機関」の物語（wikiwiki「遺物/次元界オーナメント/天体階差機関」のローカルの写しと、HoYoWiki entry 149 の日英）にだけ出る。模擬宇宙・第五世界。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        炭素生命の見方を当てはめて機械生命の起源を論じる態度を、批判して呼ぶ語。
+related: [screwllumites, intelligentsia-guild, celestial-differentiator]

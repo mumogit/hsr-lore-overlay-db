@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Capital of Passion（HoYoWiki の遺物「仮想空間を漫遊するメッセンジャー」entry 1237 の英語版）
+id: capital-of-passion
+category: place
+name:
+  ja: 熱帯夜の都
+stages:
+  - from: jarilo-vi-2
+    # 段階: 階差宇宙「人間喜劇」の運行記録（wikiwiki「階差宇宙/人間喜劇/運行記録」のローカルの写し）に名前が出る。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）。
+    #   何かは遺物「仮想空間を漫遊するメッセンジャー」の物語（wikiwiki「遺物/仮想空間を漫遊するメッセンジャー」のローカルの写しと、HoYoWiki entry 1237 の日英）から。ピノコニーと二相楽園の書物、イベント「ブートヒルに関するすべて…」にも名前が出る
+    text:
+      ja: |
+        財閥が街のあらゆる情報の流れを見張り、独り占めしているサイバー都市。住民はサイバー義体の改造に夢中で、ネットを通さずに情報を運ぶメッセンジャーがいた。
+related: [yellow-ducky, punklorde, aether-editing]

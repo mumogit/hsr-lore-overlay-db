@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Primal Waking Library（HoYoWiki の遺物「夢を弄ぶ時計屋」entry 1926 の英語版）
+id: primal-waking-library
+category: place
+name:
+  ja: 覚醒図書館
+stages:
+  - from: penacony-5
+    # 段階: 遺物「夢を弄ぶ時計屋」の物語（wikiwiki「遺物/夢を弄ぶ時計屋」のローカルの写しと、HoYoWiki entry 1926 の日英）にだけ出る。侵蝕トンネル・夢潜の路（ピノコニー／ホテル・レバリー夢境）。トンネルがある第三章の最後の段階
+    text:
+      ja: |
+        ピノコニーの図書館。書架は時計屋についての本で埋め尽くされている。
+related: [watchmaker, penacony, dreamscape]

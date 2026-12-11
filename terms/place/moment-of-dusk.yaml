@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Dusk（HoYoWiki の遺物「夢を弄ぶ時計屋」entry 1926 の英語版「People spend like wastrels in the Moment of Dusk」）
+id: moment-of-dusk
+category: place
+name:
+  ja: 黄昏の刻
+stages:
+  - from: penacony-5
+    # 段階: ピノコニーの書物（『夢境犯罪アーカイブ』抜粋など。wikiwiki「本棚/ピノコニー」のローカルの写し）と依頼に出る。
+    #   確かめられないので、用語「十二の刻」（twelve-moments）と同じく第三章の最後の段階に置いた。何かは遺物「夢を弄ぶ時計屋」の物語（wikiwiki「遺物/夢を弄ぶ時計屋」のローカルの写しと、HoYoWiki entry 1926 の日英）
+    text:
+      ja: |
+        ピノコニーの夢境の一つで、十二の刻の一つ。夢の中にしかない品に大金が使われる場として知られる。
+related: [twelve-moments, dreamscape, penacony, watchmaker]
