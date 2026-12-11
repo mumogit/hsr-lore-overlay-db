@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sousa（HoYoWiki の「本家スーサ水」entry 2553 の英語版「Authentic Sousa Juice」）
+id: sousa
+category: character
+name:
+  ja: スーサ
+stages:
+  - from: penacony-5
+    # 段階: 用語「スラーダ」（soulglad）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブと HoYoWiki の書物 entry 2596・2601
+    text:
+      ja: |
+        スラーダを生んだ、ピノコニーの英雄。監獄の時代に、監獄星のコックだった。
+related: [soulglad, penacony, aideen]

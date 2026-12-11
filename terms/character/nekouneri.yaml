@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki で見つからなかった。id はローマ字にした
+id: nekouneri
+category: character
+name:
+  ja: ねこうねり
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「ペルディード駅」（perdido-station）の本文がこの名前に触れる段階にそろえた。出どころはplanarcadia-1 の冒頭（wikiwiki「開拓行路/二相楽園」のローカルの写し）
+    text:
+      ja: |
+        二次元シティのペルディード駅の駅長。
+related: [perdido-station, duomension-city]

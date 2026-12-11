@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Xuanquan（HoYoWiki の「仙舟同盟 - 巡狩」entry 963 の英語版）
+id: xuanquan
+category: character
+name:
+  ja: 玄全
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「仙舟「方壺」」（xianzhou-fanghu）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）と HoYoWiki の entry 963
+    text:
+      ja: |
+        仙舟「方壺」の将軍で、伏波将軍と呼ばれる。帝弓七天将の一人。
+related: [xianzhou-fanghu, seven-arbiter-generals, xianzhou-alliance]
+match:
+  mode: strict   # 名前が2文字以下

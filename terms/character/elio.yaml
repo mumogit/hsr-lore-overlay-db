@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Elio（HoYoWiki の「初めてのクエストの前に」entry 807 の英語版）
+id: elio
+category: character
+name:
+  ja: エリオ
+aliases:
+  ja:
+    - text: 運命の奴隷
+      from: luofu-1
+stages:
+  - from: herta-space-station
+    # herta-space-station「混乱は奥底に至る」#2・#11（wikiwiki「開拓行路」のローカルの写し）で、カフカと銀狼が「脚本」に従う。
+    # リーダーであることは HoYoWiki の「星核ハンター - ？？？」entry 961 のロード画面。出る版は確かめていないので、名前が出る序章にそろえた
+    text:
+      ja: |
+        星核ハンターのリーダー。カフカや銀狼は、エリオの「脚本」に従って動く。
+  - from: luofu-1
+    # luofu-1「星は周り、未来を予知す」#4（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）で、カフカがエリオの見た「未来」と「運命の奴隷」に触れる。
+    # 呼び名と未来を見通すことは HoYoWiki の entry 961 のロード画面
+    text:
+      ja: |
+        「運命の奴隷」と呼ばれ、未来の可能性を見通すとされる。
+related: [stellaron-hunters, kafka, silver-wolf, blade, firefly]

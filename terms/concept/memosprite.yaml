@@ -10,6 +10,6 @@ stages:
     text:
       ja: |
         「記憶」の運命を歩む者が呼び出し、ともに戦うもの。
-related: [remembrance, trailblazer, demiurge, pollux]
+related: [remembrance, trailblazer, demiurge, pollux, mem]
 match:
   ocr: false   # ふつうの言葉（記憶の精霊）と重なる

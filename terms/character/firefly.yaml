@@ -33,6 +33,6 @@ stages:
       ja: |
         「繁殖」の運命の行人である。星核ハンターとしては「終焉」の運命を歩み、エリオに
         「虚無」の「最後の生き残り」として選ばれた。
-related: [stellaron-hunters, iris-family, the-swarm, glamoth, iron-cavalry, ar-214, entropy-loss-syndrome]
+related: [stellaron-hunters, iris-family, the-swarm, glamoth, iron-cavalry, ar-214, entropy-loss-syndrome, elio]
 match:
   mode: strict   # 別名「サム」が2文字
