@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「ウロボロス攻略作戦書」entry 10640 の英語版では「husk」とだけ出る。そこからの仮の id にした
+id: husk-of-voracity
+category: character
+name:
+  ja: 「貪慾」の抜け殻
+stages:
+  - from: planarcadia-6
+    # planarcadia-6 の冒頭（wikiwiki「開拓行路/二相楽園」のローカルの写し）。用語「ウロボロス」（oroboros）の本文と同じ段階
+    text:
+      ja: |
+        二相楽園の大地の奥に、長く封じられていた「貪慾」の呼び名。星神ウロボロスの抜け殻とされる。
+related: [oroboros, voracity, planarcadia]

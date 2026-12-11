@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sparxheads（HoYoWiki の entry 5069・10692 の英語版）
+id: sparxheads
+category: faction
+name:
+  ja: ヒバナー
+stages:
+  - from: planarcadia-3
+    # 段階: 用語「火花」（sparxie）の本文がこの名前に触れる段階にそろえた。出どころは第五章
+    text:
+      ja: |
+        火花のファンの呼び名。
+related: [sparxie]
