@@ -6,7 +6,7 @@ name:
   ja: ハーモニー学部
 stages:
   - from: interlude-penacony
-    # 段階: 用語「折り紙大学」（paperfold-university）の本文がこの名前に触れる段階にそろえた。出どころはイベントと書物
+    # 段階: 用語「ピノコニー折り紙大学」（paperfold-university）の本文がこの名前に触れる段階にそろえた。出どころはイベントと書物
     text:
       ja: |
         ピノコニー折り紙大学の学部の一つ。
