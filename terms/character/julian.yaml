@@ -4,6 +4,9 @@ id: julian
 category: character
 name:
   ja: ジュリアン
+aliases:
+  ja:
+    - 百面相のジュリアン
 stages:
   - from: jarilo-vi-1
     text:

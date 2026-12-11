@@ -4,6 +4,10 @@ id: cyrene
 category: character
 name:
   ja: キュレネ
+aliases:
+  ja:
+    - text: エリュシオンの娘
+      from: amphoreus-5   # 本文でこの呼び名に触れる段階
 stages:
   - from: amphoreus-2
     # 名前とファイノンの故郷のことは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた

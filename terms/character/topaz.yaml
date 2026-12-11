@@ -3,6 +3,10 @@ id: topaz
 category: character
 name:
   ja: トパーズ
+aliases:
+  ja:
+    - text: 徴収の黄玉
+      from: penacony-2   # 本文でこの呼び名に触れる段階
 # 本名: HoYoWiki の英語版の基本情報には Real Name「Jelena」があるが、日本語版には本名の欄がないので入れない（報告に書いた）
 stages:
   - from: interlude-jarilo-vi

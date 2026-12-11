@@ -3,6 +3,9 @@ id: atavisearch-forest
 category: faction
 name:
   ja: 源究の森
+aliases:
+  ja:
+    - 源究院
 stages:
   - from: interlude-penacony
     text:

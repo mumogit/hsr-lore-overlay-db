@@ -8,6 +8,10 @@ aliases:
   ja:
     - text: メデイモス   # HoYoWiki の「フルネーム」の欄（英語 Mydeimos）
       from: amphoreus-2   # 正体として明かされる amphoreus-2「玉座よ、長年の孤独を終わらせよう」
+    - text: 最後のクレムノス人
+      from: amphoreus-5   # 本文でこの呼び名に触れる段階
+    - text: 国なき君主
+      from: amphoreus-5   # 本文でこの呼び名に触れる段階
 stages:
   - from: amphoreus-1
     text:

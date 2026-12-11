@@ -4,6 +4,10 @@ id: castorice
 category: character
 name:
   ja: キャストリス
+aliases:
+  ja:
+    - text: ステュクスの娘
+      from: amphoreus-3   # 本文でこの呼び名に触れる段階
 stages:
   - from: amphoreus-1
     # 触れた者を死なせることは、開拓日誌（amphoreus-1 の範囲の書物）から

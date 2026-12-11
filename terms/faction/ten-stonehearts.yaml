@@ -3,6 +3,9 @@ id: ten-stonehearts
 category: faction
 name:
   ja: 十の石心
+aliases:
+  ja:
+    - 不良資産清算エキスパート
 stages:
   - from: interlude-jarilo-vi
     # 要確認: 物語で名前が出るのが確かめられたのは penacony-2「墓場を往く死の影」。

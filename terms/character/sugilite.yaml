@@ -4,6 +4,9 @@ id: sugilite
 category: character
 name:
   ja: スギライト
+aliases:
+  ja:
+    - 「接収」の杉石
 stages:
   - from: interlude-planarcadia
     # 幕間「見知らぬインフルエンサーからの挑戦」「チャレンジ終了、そして…」（wikiwiki の開拓行路）

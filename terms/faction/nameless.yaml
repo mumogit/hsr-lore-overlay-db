@@ -3,6 +3,10 @@ id: nameless
 category: faction
 name:
   ja: ナナシビト
+aliases:
+  ja:
+    - text: 天外の英雄
+      from: jarilo-vi-2   # 本文でこの呼び名に触れる段階（用語「グラハム」の本文）
 stages:
   - from: herta-space-station
     text:

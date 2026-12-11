@@ -4,6 +4,10 @@ id: hysilens
 category: character
 name:
   ja: セイレンス
+aliases:
+  ja:
+    - text: 剣旗卿
+      from: amphoreus-6   # 本文でこの呼び名に触れる段階
 real_name:
   ja:
     text: ヘレクトラ   # 英語 Helektra

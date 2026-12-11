@@ -3,6 +3,9 @@ id: hook
 category: character
 name:
   ja: フック
+aliases:
+  ja:
+    - ドスクロのフック
 stages:
   - from: jarilo-vi-1
     text:

@@ -3,6 +3,9 @@ id: jade
 category: character
 name:
   ja: ジェイド
+aliases:
+  ja:
+    - 貸付の翡翠
 stages:
   - from: penacony-2
     # 物語で名前が出るのは penacony-2「すべての悲しい物語」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから

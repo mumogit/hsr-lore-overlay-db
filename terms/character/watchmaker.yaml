@@ -7,6 +7,7 @@ aliases:
   ja:
     - text: ラグウォーク・シャール・ミハイル
       from: penacony-3   # フルネーム。penacony-3「民たちの敵」で出る（ローカルの wikiwiki の写しで確かめた）
+    - ピノコニーの父
 real_name:
   ja:
     text: ミハイル

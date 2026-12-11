@@ -3,6 +3,9 @@ id: borisin
 category: species
 name:
   ja: 歩離人
+aliases:
+  ja:
+    - 都藍の子孫
 stages:
   - from: interlude-luofu-2
     text:

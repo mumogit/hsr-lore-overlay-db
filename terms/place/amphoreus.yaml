@@ -6,6 +6,9 @@ id: amphoreus
 category: place
 name:
   ja: オンパロス
+aliases:
+  ja:
+    - 永遠の地
 stages:
   - from: penacony-5
     text:

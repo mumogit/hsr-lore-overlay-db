@@ -3,6 +3,10 @@ id: jingliu
 category: character
 name:
   ja: 鏡流
+aliases:
+  ja:
+    - text: 無罅の飛光
+      from: luofu-3   # 本文でこの呼び名に触れる段階
 stages:
   - from: luofu-1
     # 名前は luofu-1 で出る（ゲームで確認）
