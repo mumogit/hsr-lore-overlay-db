@@ -10,5 +10,5 @@ stages:
     #   このクエストは「茸客の呦鳴、蟠る玉角の蛟」（luofu-1）をクリアすると始まる（wikiwiki「同行クエスト」のローカルの写し）ので luofu-1 に置いた
     text:
       ja: |
-        仙舟の星槎の型の一つ。保存版がある。
+        仙舟の星槎の型の一つ。
 related: [starskiff, cloudford, beyond-the-dust]

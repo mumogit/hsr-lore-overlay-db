@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
 # 英語の公式名: Subspace Crystalline Barrier（HoYoWiki の書物『覗密集』entry 823 の英語版）
-# 要確認: 用語「亜空障壁」（subspace-barrier。英語は小文字の「subspace barrier」）と同じものか分からない。同じなら、こちらは作らずに別名にする
+# 要確認: 用語「亜空障壁」（subspace-barrier。英語は小文字の「subspace barrier」）と同じものか分からない。同じなら、こちらは作らずに別名にする。wikiwiki「アーカイブ/星神」のローカルの写しでは「天彗のスターウォール、亜空の晶壁、グレートアトラクターの基盤」と並べて書かれるので、天彗星ウォール（starwall）とは別のものとした
 id: subspace-crystalline-barrier
 category: place
 name:

@@ -15,5 +15,5 @@ stages:
     # 段階: 本文が前提にしている用語「豊穣戦争」（denizens-of-abundance-war）・「仙舟「方壺」」（xianzhou-fanghu）の段階にそろえた。出どころは書物「仙舟同盟快遊冊子」
     text:
       ja: |
-        豊穣戦争の3度目にあたる。仙舟「方壺」が大きな損害を受けた。
+        仙舟「方壺」が大きな損害を受けた。
 related: [denizens-of-abundance, xianzhou-alliance, cloud-knights]

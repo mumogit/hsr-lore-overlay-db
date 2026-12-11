@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Panacoustic Theater（HoYoWiki の固有名詞「調和衆弦（現象）」entry 2133 の英語版「Constantina the singer of the Panacoustic Theater」）
+# 要確認: 段階。書物「道に背く者からの手紙」が手に入る場所と、アーカイブが開く節を確かめられないので、章の最後の段階に置いた
+id: panacoustic-theater
+category: concept
+name:
+  ja: 和音劇場
+aliases:
+  ja:
+    - コンスタンティナ   # この化身の名（「和音劇場」衆唱のコンスタンティナ）。書物『衆弦万相歌』（wikiwiki「本棚/ピノコニー」のローカルの写し）にも名前だけ出る
+stages:
+  - from: penacony-5
+    # 段階: 書物「道に背く者からの手紙」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）と、アーカイブの固有名詞「調和衆弦」（HoYoWiki entry 2133、wikiwiki「アーカイブ/固有名詞」のローカルの写し）に出る。
+    #   書物が手に入る場所は入手方法の写しに載っておらず、アーカイブが開く節も確かめていない
+    text:
+      ja: |
+        ファミリーが外に伝える、「調和」の星神シペの化身の一つ。「衆唱のコンスタンティナ」とも呼ばれる。
+related: [harmonic-strings, xipe, the-family, harmonious-choir]

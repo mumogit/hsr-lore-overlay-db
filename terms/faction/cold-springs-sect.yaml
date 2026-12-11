@@ -14,5 +14,5 @@ stages:
     # 段階: 書物「仙舟同盟信仰危機小史」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）から。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。金人巷が開く luofu-3 に置いた
     text:
       ja: |
-        前身は、古くから続いた昔の「薬王秘伝」とされる。寿瘟禍祖への信仰はもう捨てたと、公に述べている。
+        前身は、昔から続いた「薬王秘伝」とされる。寿瘟禍祖への信仰はもう捨てたと、公に述べている。
 related: [alchemy-commission, xianzhou-luofu, disciples-of-sanctus-medicus, yaoshi]
