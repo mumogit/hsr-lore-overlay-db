@@ -4,6 +4,9 @@ id: sigonia-iv
 category: place
 name:
   ja: ツガンニヤ-IV
+aliases:
+  ja:
+    - 「暴風の目」   # 銀河での呼び名。次元界オーナメント「荒涼の惑星ツガンニヤ」の物語
 stages:
   - from: penacony-5
     # 段階: 用語「エヴィキン」（avgin）の本文がこの名前に触れる段階にそろえた。出どころは第三章のロード画面と、アベンチュリンのキャラクターストーリー

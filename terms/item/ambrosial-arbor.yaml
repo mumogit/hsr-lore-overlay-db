@@ -7,6 +7,7 @@ aliases:
   ja:
     - text: 建木の玄根
       from: luofu-2
+    - 「瀕死の枯木」   # 次元界オーナメント「老いぬ者の仙舟」の物語
 stages:
   - from: luofu-1
     text:

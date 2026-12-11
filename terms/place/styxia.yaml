@@ -9,6 +9,7 @@ aliases:
     - 「竜骸の古城」
     - text: 「歌響く大海」
       from: amphoreus-6   # amphoreus-6 の場所の欄の二つ名
+    - 永遠の歓喜の都   # 次元界オーナメント「酩酊の海域」の物語
 stages:
   - from: amphoreus-3
     text:

@@ -8,6 +8,8 @@ aliases:
     - text: ラグウォーク・シャール・ミハイル
       from: penacony-3   # フルネーム。penacony-3「民たちの敵」で出る（ローカルの wikiwiki の写しで確かめた）
     - ピノコニーの父
+    - text: スター・オブ・ザ・フェスティバル
+      from: penacony-5   # 遺物「夢を弄ぶ時計屋」の物語（侵蝕トンネル・夢潜の路。第三章の最後の段階）
 real_name:
   ja:
     text: ミハイル

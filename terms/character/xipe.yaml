@@ -5,6 +5,10 @@ id: xipe
 category: character
 name:
   ja: シペ
+aliases:
+  ja:
+    - text: デウム
+      from: interlude-luofu-3   # ファミリーがあがめるもの。遺物「再び苦難の道を歩む司祭」の物語（迷識の路、幽囚獄に入る羅浮の幕間の最後の段階）と、ピノコニーの書物（HoYoWiki entry 2288 など）に出る。HoYoWiki の調和衆弦の項目では「デウム・シペ」
 stages:
   - from: herta-space-station
     # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ

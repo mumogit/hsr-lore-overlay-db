@@ -4,6 +4,9 @@ id: spheroid
 category: item
 name:
   ja: スフェロイド
+aliases:
+  ja:
+    - 囚人の籠   # もとの名。遺物「夢の地ピノコニー」の物語と、HoYoWiki の地名「ピノコニー」entry 1804
 stages:
   - from: penacony-5
     # 段階: 用語「十二の刻」（twelve-moments）の本文がこの名前に触れる段階にそろえた。出どころは第三章とイベント

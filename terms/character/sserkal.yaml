@@ -4,6 +4,10 @@ id: sserkal
 category: character
 name:
   ja: セセルカル
+aliases:
+  ja:
+    - text: 「創世の織り手」
+      from: jarilo-vi-2   # 遺物「星の如く輝く天才」の物語（侵蝕トンネル・睿治の路。第一章の最後の段階）
 stages:
   - from: herta-space-station
     # 段階: アーカイブと遺物「星の如く輝く天才」にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた

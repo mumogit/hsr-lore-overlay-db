@@ -4,6 +4,9 @@ id: flamewheel-forge
 category: place
 name:
   ja: 焔輪鋳煉宮
+aliases:
+  ja:
+    - 鋳煉宮   # 次元界オーナメント「劫火と蓮灯の鋳煉宮」と遺物「神業を探求する名匠」の物語
 stages:
   - from: interlude-luofu-3
     # 段階: 用語「仙舟「朱明」」（xianzhou-zhuming）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
