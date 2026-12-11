@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Beatrice Mellanine（HoYoWiki の奇物「星間ビッグロッタリー」entry 1563 の英語版「"Lotto Goddess" Beatrice Mellanine」）
+id: beatrice-mellanine
+category: character
+name:
+  ja: ベラス・メリー
+stages:
+  - from: planarcadia-6
+    # 段階: Ver.4.5 に当たる段階のうち、最初の planarcadia-6 に置いた。planarcadia-6 の節「アートの陰謀、イメージの肉」で名前が出るとされるが、原文は確かめていない
+    # 「ビッグロッタリーの女神」は HoYoWiki の entry 1563、当選者はチャットの吹き出し「銀河ロッタリー」entry 10721
+    text:
+      ja: |
+        スターピースカンパニーが宝くじのために作ったイメージキャラクターで、「ビッグロッタリーの
+        女神」と呼ばれる。銀河ビッグロッタリーの当選者としても名前が出る。
+  - from: planarcadia-8
+    # 段階: HoYoWiki の「星神★アッハ」entry 10393（Ver.4.7）の紹介の台詞で、かぶってきた仮面の一つに「ビッグロッタリーの女神」を挙げる
+    # 要確認: Ver.4.6（planarcadia-7）で分かるという説明もあるが、確かめられたのは Ver.4.7 の項目だけなので、章の最後の段階に置いた
+    text:
+      ja: |
+        その正体は虚照で、虚照がかぶってきた仮面の一つである。
+related: [cosmic-big-lotto, interastral-peace-corporation, nihilux]

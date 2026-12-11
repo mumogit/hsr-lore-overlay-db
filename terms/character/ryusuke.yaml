@@ -22,6 +22,6 @@ stages:
       ja: |
         かつては商船に乗って星々を旅し、グラフィエ一族の血に呪いをかけた者の行方を
         追っていた。
-related: [himeko, graphia-academy, asat-pramad, roan, starblazer, letter-to-roan, graphia-family]
+related: [himeko, graphia-academy, asat-pramad, roan, starblazer, letter-to-roan, graphia-family, anacocchi-system, great-resplendence, rumbas-system]
 match:
   mode: strict   # 2文字の固有の名前

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rumbas system（HoYoWiki の書物『栄への手紙』entry 10695 の英語版）
+id: rumbas-system
+category: place
+name:
+  ja: ランビシー星
+stages:
+  - from: planarcadia-8
+    # 段階: 用語「栄への手紙」（letter-to-roan）と同じ段階。書物が出る段階を確かめられないので、二相楽園の章の最後の段階に置いた。HoYoWiki の書物 entry 10695 の日英から
+    text:
+      ja: |
+        隆介の手紙に出てくる星。ゴミ箱にそっくりな生き物がいる。
+related: [letter-to-roan, ryusuke]

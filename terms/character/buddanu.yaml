@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の entry 5311 の英語版は本文が空で、確かめられなかった。id はローマ字にした
+id: buddanu
+category: character
+name:
+  ja: ブッダヌ
+stages:
+  - from: interlude-planarcadia
+    # 段階: Ver.4.5 の冒険クエスト「スターの総て」で、開拓者の「忠実なスタッフ」として出る（wikiwiki「開拓行路/二相楽園」）。Ver.4.5 の最後の段階に置いた
+    # 記者とスーパーヒーローであることは、HoYoWiki の書物「二相楽園スーパーヒーロー大図鑑（抜粋）」entry 5311
+    text:
+      ja: |
+        『週刊タヌキ』の記者で、開拓者が経営する雑誌社の社員。スーパーヒーロー「ブッダヌ」としても知られる。
+related: [furbobo-weekly, trailblazer]
