@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Defense of Vevalo（HoYoWiki の遺物「吹雪と対峙する兵士」entry 133 の英語版「During the Defense of Vevalo」）
+# 要確認: 区分。日本語は「防衛線」で場所の名に見えるが、英語は「Defense of Vevalo」で戦いの名に見える。場所にした
+id: defense-of-vevalo
+category: place
+name:
+  ja: ヴィバロ防衛線
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「吹雪と対峙する兵士」の物語（wikiwiki「遺物/吹雪と対峙する兵士」のローカルの写しと、HoYoWiki entry 133 の日英）にだけ出る。侵蝕トンネル・睿治の路（ヤリーロ-Ⅵ／常冬峰）。トンネルが開く第一章の最後の段階
+    text:
+      ja: |
+        ヤリーロ-Ⅵで、シルバーメインが壊滅の軍勢の侵攻を食い止めた防衛線。険しい地形の要害にある。
+related: [silvermane-guards, goethe-family, defense-of-belobog, jarilo-vi]

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Talia（HoYoWiki の次元界オーナメント「盗賊公国タリア」entry 143 の英語版）
+id: talia
+category: place
+name:
+  ja: タリア
+aliases:
+  ja:
+    - 盗賊公国
+    - 「星のゴミ箱」
+    - 「星々のゴミ捨て場」
+stages:
+  - from: penacony-1
+    # 段階: 次元界オーナメント「盗賊公国タリア」の物語（wikiwiki「遺物/次元界オーナメント/盗賊公国タリア」のローカルの写しと、HoYoWiki entry 143 の日英）と、階差宇宙「人間喜劇」の運行記録・「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）に出る。階差宇宙は「模擬宇宙・第三世界」のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階に置いた（用語「第IX機関」と同じ考え）。
+    #   遺物「荒地で盗みを働く廃土客」（luofu-3）や、イベント「ブートヒルに関するすべて…」（Ver.2.2）にも出る
+    #   本文が前提にしている用語「巡海レンジャー」（galaxy-rangers）が出る段階（penacony-1）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        巡海レンジャーから逃れた星間盗賊が流れ着いた、荒れ果てた星。地表は瓦礫と放射能に覆われ、盗賊たちは地下の通路や水源のそばに町を作った。
+related: [nailscrap-town, wastelander, messei-no-tatakai, galaxy-rangers]
+match:
+  mode: strict   # 短いカタカナの名前なので、ゆるい正規化をしない

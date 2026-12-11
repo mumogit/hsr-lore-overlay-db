@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flavor Source Star（HoYoWiki の遺物「星巡るナビゲーター「シケン」」entry 5345 の英語版）
+id: flavor-source-star
+category: place
+name:
+  ja: 味源星
+stages:
+  - from: planarcadia-8
+    # 段階: 遺物「星巡るナビゲーター「シケン」」の物語（wikiwiki「遺物/星巡るナビゲーター「シケン」」のローカルの写しと、HoYoWiki entry 5345 の日英）にだけ出る。侵蝕トンネル・観火の路（二相楽園／雲の島駅）。トンネルがある第五章の最後の段階
+    text:
+      ja: |
+        オレス星系にある星。食べることを美徳とする文明があり、食べるほど多くの資源を得られる。
+related: [oris-system, elation]

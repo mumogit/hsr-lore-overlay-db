@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Toyro（HoYoWiki の遺物「死水に潜る先駆者」entry 1925 の英語版）
+id: toyro
+category: place
+name:
+  ja: ティロ
+stages:
+  - from: penacony-5
+    # 段階: 遺物「死水に潜る先駆者」の物語（wikiwiki「遺物/死水に潜る先駆者」のローカルの写しと、HoYoWiki entry 1925 の日英）にだけ出る。侵蝕トンネル・夢潜の路（ピノコニー／ホテル・レバリー夢境）。トンネルがある第三章の最後の段階
+    text:
+      ja: |
+        ナナシビトのフリバスの故郷。大通りから星の輪が見える。
+related: [orkron, nameless, akivili]
+match:
+  mode: strict   # ほかの語の中に出る（セキュリティロボットなど）

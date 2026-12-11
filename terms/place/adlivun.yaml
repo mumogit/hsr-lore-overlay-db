@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Adlivun（HoYoWiki の遺物「星巡るナビゲーター「シケン」」entry 5345 と星神「ナヌーク」entry 884 の英語版）
+# 要確認: 段階。模擬宇宙の図鑑（星神ナヌークの開発日誌）やロード画面で、もっと早く出るかもしれない。確かめていないので本編で出る段階にした
+id: adlivun
+category: place
+name:
+  ja: アドリヴン
+stages:
+  - from: amphoreus-8
+    # 段階: 本編では amphoreus-8「明日は昨日に」で、ライコスがザンダーの公式の残る所として名を出す（wikiwiki「開拓行路/オンパロス」のローカルの写し）。遺物「星巡るナビゲーター「シケン」」（planarcadia-8）の物語にも出る。
+    #   ナヌークが生まれた星であることは、HoYoWiki の星神「ナヌーク」の項目（entry 884。模擬宇宙の図鑑とロード画面の文）から
+    text:
+      ja: |
+        星神ナヌークが生まれたとされる、今は滅んだ星。ザンダーの公式が残されているとされる。
+related: [nanook, destruction, zandar-one-kuwabara, lygus]

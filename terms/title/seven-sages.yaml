@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Seven Sages（HoYoWiki の書物「七賢人の議定書」entry 3621 の英語版「Decree of the Seven Sages」と、次元界オーナメント「深慮に浸る巨樹」entry 3565 の英語版）
+id: seven-sages
+category: title
+name:
+  ja: 七賢人
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「七賢人の議定書」（HoYoWiki entry 3621。wikiwiki「本棚/オンパロス(2)」のローカルの写し）に出る。書物は神悟の樹庭で拾う
+    #   （wikiwiki「本棚/書物の入手方法」のローカルの写し）ので、樹庭を歩ける amphoreus-3 に置いた。
+    #   次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki「遺物/次元界オーナメント/深慮に浸る巨樹」のローカルの写しと、HoYoWiki entry 3565 の日英）にも出る
+    text:
+      ja: |
+        神悟の樹庭の七大学派をそれぞれ率いる7人の賢人。学派どうしが互いを抑え合う仕組みで、首席の座は空けたままにされている。
+related: [nanadai-gakuha, grove-of-epiphany, anaxa]
+match:
+  ocr: false   # ふつうの言葉（七賢人）と重なる

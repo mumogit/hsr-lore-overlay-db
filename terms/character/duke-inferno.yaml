@@ -4,6 +4,9 @@ id: duke-inferno
 category: character
 name:
   ja: 冥火大公
+aliases:
+  ja:
+    - アフリート
 stages:
   - from: interlude-herta
     # interlude-herta「凡人の空騒ぎ」#10・#18〜#23（wikiwiki「開拓行路/宇宙ステーション・ヘルタ」のローカルの写し）。
@@ -11,4 +14,4 @@ stages:
     text:
       ja: |
         アナイアレイトギャングを率いる炎魔で、「アフリート」とも呼ばれる。滅んだ星「トフェト」で生まれた、いつも燃えている炎魔の一族で、ナヌークを主と仰ぐ。人の体を燃え上がらせるのが得意とされる。
-related: [nanook, destruction, antimatter-legion, annihilation-gang]
+related: [nanook, destruction, antimatter-legion, annihilation-gang, fetora]

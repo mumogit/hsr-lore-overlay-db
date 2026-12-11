@@ -12,6 +12,6 @@ stages:
     text:
       ja: |
         鱗粉で幻覚を見せる虫。鱗粉を吸うと、その人の「個人の欲求」が見える。大きなものに「巨大真蟄虫」がいる。
-related: [the-swarm, march-7th]
+related: [the-swarm, march-7th, kyodai-shinchitsuchu]
 match:
   mode: strict   # 2文字の名前

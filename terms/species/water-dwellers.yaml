@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。英語版では小文字の「water dwellers」「aquatic people」で、決まった名前か分からない。日本語の読みも確かめられないので、id は英語版の語にした
+id: water-dwellers
+category: species
+name:
+  ja: 水居者
+stages:
+  - from: luofu-3
+    # 段階: 符玄のキャラクターストーリー（wikiwiki「アーカイブ/キャラクター/符玄」のローカルの写しと、HoYoWiki entry 804 の日英）と、書物「猟剣日記：赤棘」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。
+    #   確かめられないので、初めて出る惑星の章の最後の段階に置いた。体のことは次元界オーナメント「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）（模擬宇宙・第七世界）から
+    text:
+      ja: |
+        タラサの水に住む人々。若いうちは陸で暮らし、年を取ると肺が縮んでえらができ、海の底の暮らしに合う体になる。
+related: [thalassa, devils-tide]

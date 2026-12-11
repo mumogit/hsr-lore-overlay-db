@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lux Arrow（HoYoWiki の書物「帝弓垂迹録」entry 810 の英語版「Reignbow's Lux Arrow」。日本語版の同じ所は「帝弓の光矢」）
+id: lux-arrow
+category: item
+name:
+  ja: 帝弓の光矢
+stages:
+  - from: interlude-luofu-3
+    # 段階: この名前に触れる用語「瞰雲鏡」（cloudpeer-telescope）の本文の段階にそろえた。HoYoWiki の entry 810 の日英から
+    text:
+      ja: |
+        帝弓の司命が放つ矢。仙舟の瞰雲鏡が、その痕跡をとらえる。
+related: [lan, cloudpeer-telescope]

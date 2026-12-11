@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。遺物「折れた竜骨」entry 1235 の英語版では「the curse of the immortality plague」と書き、決まった名前か分からない（丹枢の取り寄せた書物『寿瘟禍跡考』〈entry 5415〉の英語の題は「Plaguemark Research」）。id はローマ字にした
+id: juon-kaseki
+category: concept
+name:
+  ja: 寿瘟禍跡
+stages:
+  - from: luofu-3
+    # 段階: 遺物「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「仙舟「岱輿」」（xianzhou-daiyu）が出る段階（luofu-3）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        仙舟で、不死の病がもたらす汚染を指すとみられる言葉。仙舟「岱輿」が多大な犠牲を払って断ち切ったとされる。
+related: [xianzhou-daiyu, yaoshi, abundance]

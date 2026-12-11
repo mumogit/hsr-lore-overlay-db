@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Three Sufferings（HoYoWiki の次元界オーナメント「老いぬ者の仙舟」entry 144 の英語版。書物『仙舟通鑑』拾遺 entry 821 の英語版の章の名「History of the Xianzhou: Three Sufferings」も同じ）
+id: three-sufferings
+category: event
+name:
+  ja: 三劫
+stages:
+  - from: luofu-3
+    # 段階: 羅浮の書物（『仙舟通鑑』拾遺 entry 821 など）に出る。書物が出る段階を確かめられないので、羅浮の章の最後の段階に置いた。次元界オーナメント「老いぬ者の仙舟」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 144 の日英）にも出る
+    text:
+      ja: |
+        仙舟の歴史で、建木の実で得た不死が災いに変わった時代の呼び名。
+related: [ambrosial-arbor, xianzhou-luofu, xianzhou-alliance, endless-lifespan]
+match:
+  mode: strict   # 名前が2文字以下

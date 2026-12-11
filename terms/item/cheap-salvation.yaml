@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cheap Salvation（HoYoWiki の遺物「雷鳴轟くバンド」entry 136 の英語版）
+id: cheap-salvation
+category: item
+name:
+  ja: 廉価な救済
+stages:
+  - from: luofu-3
+    # 段階: 遺物「雷鳴轟くバンド」の物語（wikiwiki「遺物/雷鳴轟くバンド」のローカルの写しと、HoYoWiki entry 136 の日英）にだけ出る。侵蝕トンネル・聖頌の路（仙舟「羅浮」／流雲渡し）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        激雷バンドの最初のアルバムのシングル曲。
+related: [sizzling-thunder, emerald-iii]

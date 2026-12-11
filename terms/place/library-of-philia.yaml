@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Library of Philia（HoYoWiki の次元界オーナメント「深慮に浸る巨樹」entry 3565 の英語版）
+id: library-of-philia
+category: place
+name:
+  ja: 友愛の館
+stages:
+  - from: amphoreus-2
+    # 段階: amphoreus-2「始まりの門と終わりの玉座」で開拓者たちが訪れる（wikiwiki「開拓行路/オンパロス」のローカルの写し）。
+    #   館のしずくの話は次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki「遺物/次元界オーナメント/深慮に浸る巨樹」のローカルの写しと、HoYoWiki entry 3565 の日英）から
+    text:
+      ja: |
+        神悟の樹庭の図書館。学派の知識の網を流れた情報が、しずくとなって館の池に注ぐとされる。
+related: [grove-of-epiphany, cerces]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Marketing Development Department（HoYoWiki の次元界オーナメント「荒涼の惑星ツガンニヤ」entry 2373 の英語版。HoYoWiki の「市場開拓部」entry 1815 の英語版も同じ）
+id: marketing-development-department
+category: faction
+name:
+  ja: 市場開拓部
+stages:
+  - from: penacony-4
+    # 段階: 本編の penacony-4「黎明に鳴り響く千の鈴」#2（wikiwiki の開拓行路のローカルの写し）に出るので、その段階に置いた。次元界オーナメント「荒涼の惑星ツガンニヤ」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 2373 の日英）にも出る。役目は HoYoWiki の「市場開拓部」entry 1815 の日英から
+    text:
+      ja: |
+        スターピースカンパニーの部門の一つ。新しい世界を、カンパニーの商いの仕組みに引き入れる役目を持つ。
+related: [interastral-peace-corporation, strategic-investment-department, technology-department, traditional-project-department, sigonia-iv]

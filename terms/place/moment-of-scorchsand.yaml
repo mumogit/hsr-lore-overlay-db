@@ -4,6 +4,9 @@ id: moment-of-scorchsand
 category: place
 name:
   ja: 熱砂の刻
+aliases:
+  ja:
+    - 熱砂ノ刻   # 書き方の違い。遺物「夢の地ピノコニー」の物語
 stages:
   - from: penacony-3
     # 物語で初めて行くのは penacony-3（スラーダ™セレモニーオーディションの話。ローカルの wikiwiki「第三章」の写しで確かめた）

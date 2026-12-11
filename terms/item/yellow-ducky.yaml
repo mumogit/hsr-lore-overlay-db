@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yellow Ducky（HoYoWiki の遺物「仮想空間を漫遊するメッセンジャー」entry 1237 の英語版「This Yellow Ducky holovisor」）
+# 要確認: 二相楽園の書物「グワラ興業会社概要」（HoYoWiki entry 5328）にも、グワラ興業の製品の名として「イエローダック」が出る。同じブランドかは分からない
+id: yellow-ducky
+category: item
+name:
+  ja: イエローダック
+stages:
+  - from: luofu-3
+    # 段階: 遺物「仮想空間を漫遊するメッセンジャー」の物語（wikiwiki「遺物/仮想空間を漫遊するメッセンジャー」のローカルの写しと、HoYoWiki entry 1237 の日英）。侵蝕トンネル・薬使の路（仙舟「羅浮」／丹鼎司）。トンネルがある羅浮の章（第二章）の最後の段階。
+    #   二相楽園の書物の同じ名前は、同じものか分からないので段階の根拠にしなかった
+    text:
+      ja: |
+        熱帯夜の都のメッセンジャーたちが使う道具のブランド。ゴーグルや義手、バッグ、靴があり、生産が終わった古い型は愛好家に高く評価される。
+related: [capital-of-passion]

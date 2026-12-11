@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Support Team（HoYoWiki の資材物流部の項目 entry 1812 の英語版「Amber Lord's Support Team」。次元界オーナメント「汎銀河商事会社」entry 146 の英語版では小文字の「support team」）
+# 要確認: 段階。書物「ヘルタの手稿」が手に入る段階を確かめていない
+id: support-team
+category: faction
+name:
+  ja: 後方支援隊
+stages:
+  - from: jarilo-vi-1
+    # 段階: ステーションの書物「ヘルタの手稿」（HoYoWiki entry 526。wikiwiki「本棚/宇宙ステーション「ヘルタ」/ヘルタの手稿」のローカルの写し）の
+    #   スターピースカンパニーの章に出る。書物が手に入る段階を確かめられないので、序章に置いた。
+    #   次元界オーナメント「汎銀河商事会社」の物語（wikiwiki「遺物/次元界オーナメント/汎銀河商事会社」のローカルの写しと、HoYoWiki entry 146 の日英）にも出る
+    #   本文が前提にしている用語「スターピースカンパニー」（interastral-peace-corporation）が出る段階（jarilo-vi-1）より早くしないよう、そろえた。遺物は herta-space-station から手に入る
+    text:
+      ja: |
+        「存護」の星神クリフォトの壁づくりを助けるため、各地から建材を集めて捧げた人々の隊。のちに組み直されて、スターピースカンパニーになった。
+related: [interastral-peace-corporation, qlipoth, subspace-barrier, pier-point, louis-fleming]
+match:
+  ocr: false   # ふつうの言葉（後方支援隊）と重なる

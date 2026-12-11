@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Orkron（HoYoWiki の遺物「死水に潜る先駆者」entry 1925 の英語版）
+id: orkron
+category: place
+name:
+  ja: オールクロン
+stages:
+  - from: penacony-5
+    # 段階: 遺物「死水に潜る先駆者」の物語（wikiwiki「遺物/死水に潜る先駆者」のローカルの写しと、HoYoWiki entry 1925 の日英）にだけ出る。侵蝕トンネル・夢潜の路（ピノコニー／ホテル・レバリー夢境）。トンネルがある第三章の最後の段階
+    text:
+      ja: |
+        赤紫色の雪が降り、夜空に星の輪が見える世界。ヒマラヤスギの林がある。ナナシビトのフリバスが旅で訪れた地として語られる。
+related: [toyro, nameless, akivili]

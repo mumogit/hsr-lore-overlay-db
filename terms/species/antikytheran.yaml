@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Antikytheran（HoYoWiki の遺物「星の光を隠した隠者」entry 4013 の英語版。書物『「民会」に関する考察』entry 3755 の英語版でも Antikytheran）
+id: antikytheran
+category: species
+name:
+  ja: アンティキシラ人
+stages:
+  - from: amphoreus-8
+    # 段階: 遺物「星の光を隠した隠者」の物語（wikiwiki「遺物/星の光を隠した隠者」のローカルの写しと、HoYoWiki entry 4013 の日英）に出る。侵蝕トンネル・隠救の路（オンパロス／無名のタイタンの大墓）。トンネルがある第四章の最後の段階
+    #   書物『「民会」に関する考察』（HoYoWiki entry 3755）、アイテム「一枚のメモ：アナイクス」（entry 4193）にも出るが、手に入る段階を確かめていないので遺物の段階にした
+    text:
+      ja: |
+        オンパロスで神話に語られる人種。黄金戦争の前から滅びかけていたとされる。ライコスはこの人種とされる。
+related: [lygus, amphoreus, chrysos-war, thought-fragment]

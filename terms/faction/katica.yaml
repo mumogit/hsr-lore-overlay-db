@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Katica（HoYoWiki の次元界オーナメント「荒涼の惑星ツガンニヤ」entry 2373 の英語版。人々は Katicans）
+id: katica
+category: faction
+name:
+  ja: カティカ
+aliases:
+  ja:
+    - カティカ人
+stages:
+  - from: penacony-1
+    # 段階: 次元界オーナメント「荒涼の惑星ツガンニヤ」の物語（wikiwiki「遺物/次元界オーナメント/荒涼の惑星ツガンニヤ」のローカルの写しと、HoYoWiki entry 2373 の日英）から。HoYoWiki のアベンチュリンの項目（entry 1920）にも出るが、遺物の段階のほうが早い。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「ツガンニヤ」（sigonia）が出る段階（penacony-1）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        ツガンニヤ人の氏族の一つ。名前はツガンニヤの言葉で刃物を指し、最も荒々しい氏族とされる。
+related: [avgin, sigonia, sigonia-iv, sigonian-sovereignty]

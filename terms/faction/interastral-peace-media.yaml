@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interastral Peace Media（HoYoWiki の遺物「星々の競技場」entry 1238 の英語版。entry 968 でもスターピースネットワークと並べて Interastral Peace Media）
+id: interastral-peace-media
+category: faction
+name:
+  ja: スターピースフィルム
+stages:
+  - from: interlude-luofu-2
+    # 段階: 遺物「星々の競技場」の物語（wikiwiki「遺物/次元界オーナメント/星々の競技場」のローカルの写しと、HoYoWiki entry 1238 の日英）に出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   HoYoWiki の派閥「スターピースカンパニー - 存護」（entry 968）とイベント「マーケット シミュレーション」（entry 1613）にも出る
+    #   本文が前提にしている用語「モーターボール」（roboball）が出る段階（interlude-luofu-2）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        スターピースカンパニー系の、番組を作り届ける会社。モーターボールの試合の中継の権利を独占している。
+related: [interastral-peace-corporation, interastral-peace-entertainment, roboball, taikiyan]

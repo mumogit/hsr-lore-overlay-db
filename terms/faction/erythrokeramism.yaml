@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Erythrokeramism（HoYoWiki の階差宇宙の項目「赤陶学派」entry 9316・entry 9718 の英語版。次元界オーナメント「深慮に浸る巨樹」entry 3565 の英語版では「The Erythrokeramists」）
+id: erythrokeramism
+category: faction
+name:
+  ja: 赤陶学派
+stages:
+  - from: amphoreus-2
+    # 段階: 階差宇宙「千の面を持つ英雄」の項目「赤陶学派」（HoYoWiki entry 9316・entry 9718）に出る。階差宇宙は「模擬宇宙・第三世界」のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階に置いた（用語「第IX機関」と同じ考え）。
+    #   学派の説明は次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki「遺物/次元界オーナメント/深慮に浸る巨樹」のローカルの写しと、HoYoWiki entry 3565 の日英）から。神悟の樹庭の書物にも出る
+    #   本文が前提にしている用語「神悟の樹庭」（grove-of-epiphany）が出る段階（amphoreus-2）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        神悟の樹庭の学派の一つ。芸術と感性を論理的な思考の根と考え、感覚から得るものを重んじる。
+related: [grove-of-epiphany, nanadai-gakuha, seven-sages]

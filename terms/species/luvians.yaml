@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Luvians（HoYoWiki の次元界オーナメント「海に沈んだルサカ」entry 3064 の英語版）
+id: luvians
+category: species
+name:
+  ja: ルヴィル人
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「海に沈んだルサカ」の物語（wikiwiki「遺物/次元界オーナメント/海に沈んだルサカ」のローカルの写しと、HoYoWiki entry 3064 の日英）にだけ出る。次元界オーナメント（階差宇宙・飢えた虫卒）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        ルサカのステイトシップに乗る人々。夜には火をともした帆柱のまわりで踊り、船の歌をうたう。
+related: [lushaka, stateship]

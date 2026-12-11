@@ -4,6 +4,9 @@ id: aideen
 category: character
 name:
   ja: エディオン
+aliases:
+  ja:
+    - スラーダの父
 stages:
   - from: penacony-5
     # 段階: 用語「スラーダ」（soulglad）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブと HoYoWiki の entry 2636

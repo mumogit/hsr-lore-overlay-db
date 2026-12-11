@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pegana（HoYoWiki の固有名詞の項目 entry 9266「Pegana (Location)」）
+id: pegana
+category: place
+name:
+  ja: ペガーナ
+stages:
+  - from: herta-space-station
+    # 段階: この名前に触れる用語「開拓暦」（trailblaze-calendar）の本文の段階にそろえた
+    text:
+      ja: |
+        「開拓」の星神アキヴィリの故郷とされる、孤独な世界。星穹列車が使う開拓暦は、ペガーナの暦だと言われる。
+related: [akivili, trailblaze-calendar]

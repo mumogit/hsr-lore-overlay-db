@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版では「a Kami-slaying journey」と文で書かれ、決まった名前か分からない。id はローマ字にした
+id: kamigari
+category: concept
+name:
+  ja: 神狩
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「顕世の出雲と高天の神国」の物語（wikiwiki「遺物/次元界オーナメント/顕世の出雲と高天の神国」のローカルの写しと、HoYoWiki entry 2372 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        出雲の人々が、高天原から来た凶神を斬って生き延びようとした道の呼び名。
+related: [izumo, takamagahara, yaoyorozu-no-kami, edict-edge]
+match:
+  mode: strict   # 名前が2文字以下
+  ocr: false   # 本編の「神狩り」の中に当たる

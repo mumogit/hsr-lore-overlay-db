@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。英語版では「master of the wolf-head」（entry 2650）、「wolf-headed masters」（entry 2655）、「wolf masters」（entry 3084）と揺れ、決まった名前か分からない。id はローマ字にした
+id: roushu
+category: title
+name:
+  ja: 狼主
+stages:
+  - from: interlude-luofu-3
+    # 段階: 本編の interlude-luofu-3「心獣滅却、烈々たる流星」の飛霄の台詞に出る（HoYoWiki entry 3084）ので、その段階に置いた。
+    #   遺物「奔狼の都藍王朝」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 2650 の日英）と、遺物「風雲を薙ぎ払う勇烈」の物語にも出る
+    text:
+      ja: |
+        狐族の奴隷や戦奴を従える歩離人の主人を指す呼び名。
+related: [borisin, foxian, war-slave, kettou-sentaku-ikusei-keikaku]
+match:
+  mode: strict   # 名前が2文字以下

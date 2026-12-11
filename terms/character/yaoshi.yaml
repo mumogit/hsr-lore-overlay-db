@@ -7,6 +7,8 @@ aliases:
   ja:
     - text: 寿瘟禍祖
       from: luofu-1   # 仙舟での呼び名。luofu-1 で出る（ゲームで確認）
+    - text: 豊穣の主
+      from: luofu-3   # 遺物「宝命長存の蒔者」の物語（侵蝕トンネル・薬使の路。第二章の最後の段階）
 stages:
   - from: herta-space-station
     # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ

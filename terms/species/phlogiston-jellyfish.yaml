@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: phlogiston jellyfish（HoYoWiki の次元界オーナメント「自転が止まったサルソット」entry 152 の英語版と、遺物「昼夜の狭間を翔ける鷹」entry 135 の英語版。小文字で出る）
+id: phlogiston-jellyfish
+category: species
+name:
+  ja: 燃素クラゲ
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「自転が止まったサルソット」の物語（wikiwiki「遺物/次元界オーナメント/自転が止まったサルソット」のローカルの写しと、HoYoWiki entry 152 の日英）と、遺物「昼夜の狭間を翔ける鷹」の物語（wikiwiki「遺物/昼夜の狭間を翔ける鷹」のローカルの写しと、HoYoWiki entry 135 の日英）にだけ出る。早いほうの「自転が止まったサルソット」の段階: 次元界オーナメント（模擬宇宙・第六世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        サルソットの砂の中から飛び出すエネルギー生物。移動都市を動かす力の源になる。
+related: [phlogiston, reika, skyfisher, salsotto, tumbleweed]

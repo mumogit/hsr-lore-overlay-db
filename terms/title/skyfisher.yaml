@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: skyfisher（HoYoWiki の次元界オーナメント「自転が止まったサルソット」entry 152 の英語版「skyfishers」と、遺物「昼夜の狭間を翔ける鷹」entry 135 の英語版。小文字で出る）
+id: skyfisher
+category: title
+name:
+  ja: 空漁人
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「自転が止まったサルソット」の物語（wikiwiki「遺物/次元界オーナメント/自転が止まったサルソット」のローカルの写しと、HoYoWiki entry 152 の日英）と、遺物「昼夜の狭間を翔ける鷹」の物語（wikiwiki「遺物/昼夜の狭間を翔ける鷹」のローカルの写しと、HoYoWiki entry 135 の日英）にだけ出る。早いほうの「自転が止まったサルソット」の段階: 次元界オーナメント（模擬宇宙・第六世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        サルソットで、滑空スーツを着て空を飛び、砂から飛び出す燃素クラゲを捕る人々。隊を率いる者は空漁隊長と呼ばれる。
+related: [salsotto, phlogiston-jellyfish, tumbleweed]

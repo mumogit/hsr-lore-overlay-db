@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Redspring（HoYoWiki の遺物「奔狼の都藍王朝」entry 2650 の英語版。書物『大敵名簿』entry 1123 の英語版でも Redspring）
+id: redspring
+category: item
+name:
+  ja: 赤泉
+stages:
+  - from: interlude-luofu-2
+    # 段階: 遺物「奔狼の都藍王朝」の物語（wikiwiki「遺物/次元界オーナメント/奔狼の都藍王朝」のローカルの写しと、HoYoWiki entry 2650 の日英）に出る。次元界オーナメント（階差宇宙・永遠の喜劇）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   書物『大敵名簿』（HoYoWiki entry 1123）にも出るが、手に入る段階を確かめていないので遺物の段階にした
+    #   本文が前提にしている用語「歩離人」（borisin）が出る段階（interlude-luofu-2）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        狐族と歩離人の祖先が飲んだとされる泉。「長生の主」への祈りに応えて山の頂から湧き、飲んだ者は獣の力と長い命を得たと伝わる。
+related: [old-verdant-home, duran, borisin, foxian, long-life-species]
+match:
+  mode: strict   # 名前が2文字以下

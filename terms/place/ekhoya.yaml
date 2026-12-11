@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ekhoya（HoYoWiki の遺物「星巡るナビゲーター「シケン」」entry 5345 の英語版。「残響の地エコヤ」は Echoing Lands of Ekhoya）
+id: ekhoya
+category: place
+name:
+  ja: エコヤ
+aliases:
+  ja:
+    - 残響の地エコヤ
+stages:
+  - from: planarcadia-8
+    # 段階: 遺物「星巡るナビゲーター「シケン」」の物語（wikiwiki「遺物/星巡るナビゲーター「シケン」」のローカルの写しと、HoYoWiki entry 5345 の日英）にだけ出る。侵蝕トンネル・観火の路（二相楽園／雲の島駅）。トンネルがある第五章の最後の段階
+    text:
+      ja: |
+        アカシア星系にある星。液体金属の生命体が帝国を築いている。金属が記憶を持つため、過去の出来事を立体の幻として映し出せる。
+related: [akasha-system, seinaru-kirinuki, elation]

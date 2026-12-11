@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Master Diviner（HoYoWiki の遺物「天命に従う旅の卜者」entry 4769 の英語版「The Master Diviner of the Yuque」）
+id: master-diviner
+category: title
+name:
+  ja: 太卜
+stages:
+  - from: luofu-1
+    # 段階: luofu-1「数を極め、玄を問い、歴事を窮観す」で符玄がこう呼ばれる（wikiwiki「仙舟「羅浮」」のローカルの写し）。
+    #   役目は遺物「天命に従う旅の卜者」の物語（wikiwiki「遺物/天命に従う旅の卜者」のローカルの写しと、HoYoWiki entry 4769 の日英）から
+    text:
+      ja: |
+        仙舟の太卜司の長の位。占いと演算で先行きを見通し、その結果を将軍に届ける。
+related: [divination-commission, fu-xuan, jade-abacus, matrix-of-prescience]
+match:
+  mode: strict   # 名前が2文字以下

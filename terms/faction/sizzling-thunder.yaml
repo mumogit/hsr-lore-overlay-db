@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sizzling Thunder（HoYoWiki の遺物「雷鳴轟くバンド」entry 136 の英語版。階差宇宙の方程式「激雷バンド」entry 8838・9212 の英語名も同じ）
+id: sizzling-thunder
+category: faction
+name:
+  ja: 激雷バンド
+stages:
+  - from: luofu-3
+    # 段階: 遺物「雷鳴轟くバンド」の物語（wikiwiki「遺物/雷鳴轟くバンド」のローカルの写しと、HoYoWiki entry 136 の日英）から。階差宇宙の方程式（HoYoWiki entry 8838・9212）と運行記録（entry 3282）にも出るが、本編・クエスト・書物ではない。侵蝕トンネル・聖頌の路（仙舟「羅浮」／流雲渡し）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        惑星エメラルド-IIIのロックバンド。
+related: [emerald-iii, white-star, song-of-sizzling-thunder, cheap-salvation, our-way]

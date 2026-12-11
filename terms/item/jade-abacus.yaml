@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: jade abacus（HoYoWiki の遺物「天命に従う旅の卜者」entry 4769 の英語版「the jade abacus」。小文字の語として出る）
+id: jade-abacus
+category: item
+name:
+  ja: 玉兆
+stages:
+  - from: luofu-1
+    # 段階: luofu-1「数を極め、玄を問い、歴事を窮観す」で「大型玉兆演算装置「窮観の陣」」と出る（wikiwiki「仙舟「羅浮」」のローカルの写し）
+    text:
+      ja: |
+        仙舟の卜者が占いの演算に使う道具。太卜司の窮観の陣も、大型の玉兆の演算装置である。
+related: [divination-commission, matrix-of-prescience, jiemeng-yuzhao, master-diviner]
+match:
+  mode: strict   # 名前が2文字以下

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Daybreak（HoYoWiki の次元界オーナメント「夢の地ピノコニー」entry 1598 の英語版「the underground tunnels of the Moment of Daybreak」）
+id: moment-of-daybreak
+category: place
+name:
+  ja: 黎明の刻
+aliases:
+  ja:
+    - 黎明ノ刻
+stages:
+  - from: penacony-5
+    # 段階: ピノコニーの書物（『ドリームメーカーアーカイブ』「夢路交通事故集」など。wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。
+    #   確かめられないので、用語「十二の刻」（twelve-moments）と同じく第三章の最後の段階に置いた。何かは次元界オーナメント「夢の地ピノコニー」の物語（wikiwiki「遺物/次元界オーナメント/夢の地ピノコニー」のローカルの写しと、HoYoWiki entry 1598 の日英）
+    text:
+      ja: |
+        ピノコニーの夢境の一つで、十二の刻の一つ。地下を通る管がある。
+related: [twelve-moments, dreamscape, penacony, spheroid]

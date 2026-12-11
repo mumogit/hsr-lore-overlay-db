@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Skiana（HoYoWiki の遺物「荒海を越える船長」entry 3782 の英語版）
+id: skiana
+category: place
+name:
+  ja: スキアナ
+stages:
+  - from: amphoreus-8
+    # 段階: 遺物「荒海を越える船長」の物語（wikiwiki「遺物/荒海を越える船長」のローカルの写しと、HoYoWiki entry 3782 の日英）から。HoYoWiki の「竜骨の盾」（entry 3847）と、昇格素材「セイレーンのひれ」（entry 3955）の文にも出るが、どれも段階を確かめていない。侵蝕トンネル・雷滾の路（オンパロス／晨昏の目）。トンネルがある第四章の最後の段階
+    text:
+      ja: |
+        オンパロスの辺境にある小さな島国。王が治める。
+related: [amphoreus, phagousa, siren]

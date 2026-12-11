@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interastral Tournament Festival（HoYoWiki の項目 entry 2893 の英語版）
+id: interastral-tournament-festival
+category: event
+name:
+  ja: 星間決勝フェスティバル
+stages:
+  - from: interlude-jarilo-vi
+    # 段階: この名前に触れる用語「エーテル戦線」（aetherium-wars）の本文の段階にそろえた
+    text:
+      ja: |
+        ゲーム「エーテル戦線」の大会。
+related: [aetherium-wars]

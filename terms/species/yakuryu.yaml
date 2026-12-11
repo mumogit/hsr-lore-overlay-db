@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: yakuryu
+category: species
+name:
+  ja: 厄龍
+stages:
+  - from: luofu-3
+    # 段階: この名前に触れる用語「龍化妙法」（transmutation-arcanum）の本文の段階にそろえた
+    text:
+      ja: |
+        丹楓が龍化妙法で生み出したもの。
+related: [transmutation-arcanum, dan-feng]
+match:
+  mode: strict   # 名前が2文字以下

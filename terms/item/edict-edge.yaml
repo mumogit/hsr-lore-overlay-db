@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Edict Edge（HoYoWiki の次元界オーナメント「顕世の出雲と高天の神国」entry 2372 の英語版）
+id: edict-edge
+category: item
+name:
+  ja: 詔刀
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「顕世の出雲と高天の神国」の物語（wikiwiki「遺物/次元界オーナメント/顕世の出雲と高天の神国」のローカルの写しと、HoYoWiki entry 2372 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        出雲で、斬った凶神の体から作られた刀。刀に込めた真言を唱えると、高天原の神の力を使える。
+related: [izumo, sentinels, kamigari, takamagahara]
+match:
+  mode: strict   # 名前が2文字以下

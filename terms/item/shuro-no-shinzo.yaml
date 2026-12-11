@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版の物語に、対応する名前がない。id はローマ字にした。段階。アチーブメントが取れる段階を確かめていない。遺物だけで決めるなら jarilo-vi-2
+id: shuro-no-shinzo
+category: item
+name:
+  ja: 集露の心臓
+stages:
+  - from: amphoreus-3
+    # 段階: 次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki「遺物/次元界オーナメント/深慮に浸る巨樹」のローカルの写しと、HoYoWiki entry 3565 の日英）と、アチーブメント「胸の高鳴り」（Ver.3.1。wikiwiki「アチーブメント/衆秘探奇」のローカルの写し）の条件に出る。
+    #   アチーブメントは神悟の樹庭の探索のものなので、樹庭を歩ける amphoreus-3 に置いた
+    text:
+      ja: |
+        神悟の樹庭にあり、世界に散らばる知識を集めるとされるもの。
+related: [grove-of-epiphany, cerces]

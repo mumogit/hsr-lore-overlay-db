@@ -5,6 +5,10 @@ id: entropy-loss-syndrome
 category: concept
 name:
   ja: ロストエントロピー症候群
+aliases:
+  ja:
+    - text: ロストエントロピー
+      from: penacony-5   # 遺物「蝗害を一掃せし鉄騎」の物語（侵蝕トンネル・勇騎の路。第三章の最後の段階）
 stages:
   - from: penacony-1
     # 段階: 用語「ホタル」（firefly）の本文がこの名前に触れる段階にそろえた。出どころは第三章

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Elixir Seekers（HoYoWiki の次元界オーナメント「老いぬ者の仙舟」entry 144 の英語版。派閥「薬乞い - 豊穣」entry 960 の英語版も同じ）
+id: elixir-seekers
+category: faction
+name:
+  ja: 薬乞い
+stages:
+  - from: interlude-luofu-1
+    # 段階: 羅浮の幕間（interlude-luofu-1）の話に、十王司が警戒する相手として出るので、その段階に置いた。次元界オーナメント「老いぬ者の仙舟」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 144 の日英）と、HoYoWiki の派閥の一覧（entry 960）にも出る
+    text:
+      ja: |
+        不老不死の薬を求めて、「豊穣」の星神のもとを目指した人々。仙舟の祖先もその一つ。
+related: [abundance, yaoshi, ambrosial-arbor, endless-lifespan, xianzhou-luofu]

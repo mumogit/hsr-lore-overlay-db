@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Security Officer（HoYoWiki の項目「偽治安官」entry 10318「Fake Security Officer」の英語版から）
+id: security-officer
+category: title
+name:
+  ja: 治安官
+stages:
+  - from: planarcadia-1
+    # 段階: この名前に触れる用語「超常現象管理局」（department-of-aberration-defense）の本文の段階にそろえた。機関の日本語名は HoYoWiki の書物「幻造師管理法」entry 4895 の日本語版から
+    text:
+      ja: |
+        二相楽園の超常現象管理局に属する役人。
+related: [department-of-aberration-defense, planarcadia]

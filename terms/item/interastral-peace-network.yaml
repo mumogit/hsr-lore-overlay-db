@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interastral Peace Network（HoYoWiki の書物「スクリューガムからのメッセージ」entry 1647 と、次元界オーナメント「千の星が集う街」entry 5009 の英語版）
+id: interastral-peace-network
+category: item
+name:
+  ja: スターピースネットワーク
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「スクリューガムからのメッセージ」（ヤリーロ-Ⅵ。wikiwiki「本棚/ヤリーロ-Ⅵ(3)」のローカルの写しと、HoYoWiki entry 1647 の日英）と、
+    #   階差宇宙「人間喜劇」の運行記録に名前が出る。書物が出る段階を確かめられないので、第一章の最後の段階に置いた
+    text:
+      ja: |
+        スターピースカンパニーが宇宙じゅうに広げたメディアの網。ライブ配信なども見られる。
+  - from: planarcadia-6
+    # 段階: 用語「千星シティ」（astropolis）と同じ段階。何かは次元界オーナメント「千の星が集う街」の物語（wikiwiki「遺物/次元界オーナメント/千の星が集う街」のローカルの写しと、HoYoWiki entry 5009 の日英）
+    text:
+      ja: |
+        その中心は千星シティにある。
+related: [interastral-peace-corporation, interastral-peace-entertainment, astropolis, epsilon]

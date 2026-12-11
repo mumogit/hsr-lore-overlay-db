@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: wispae（HoYoWiki の遺物「宇宙生命科学研究院」entry 6579 の英語版。用語「初ランド」〈Wispae Amusement Park〉とも合う）
+id: wispae
+category: species
+name:
+  ja: 初
+stages:
+  - from: planarcadia-1
+    # 段階: 本編の planarcadia-1 で、二次元シティの職員が「初」を紹介する（wikiwiki「開拓行路/二相楽園」のローカルの写し）ので、その段階に置いた。
+    text:
+      ja: |
+        二相楽園で、小さな願いが集まってできた幻造種の原型とされる。幻造種の中で最も弱いとされる。
+  - from: planarcadia-6
+    # 段階: 用語「生命科学研究院」（life-sciences-institute）が出る段階にそろえた。研究院のことは、次元界オーナメント「宇宙生命科学研究院」の物語
+    #   （wikiwiki のローカルの写しと、HoYoWiki entry 6579 の日英）から。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        生命科学研究院は、生産ラインで初を大量に作って働かせている。
+related: [imagenae, life-sciences-institute, wishpower, wispae-amusement-park, planarcadia]
+match:
+  mode: strict   # 名前が2文字以下
+  ocr: false   # ふつうの言葉（初）と重なる

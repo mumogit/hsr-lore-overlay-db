@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ebonpearl Fleet（HoYoWiki の遺物「天命に従う旅の卜者」entry 4769 の英語版「the Ebonpearl Fleet of the Xianzhou Fanghu」）
+# 要確認: 英語名。符玄の英語版（entry 804）では「Ebony Pearl Orbit Fleet」で、遺物の英語版と違う。新しい遺物の形にした。用語「珠守り人」（pearlkeeper）との関係は分からない
+id: ebonpearl-fleet
+category: faction
+name:
+  ja: 玄珠衛
+stages:
+  - from: interlude-luofu-3
+    # 段階: 符玄のキャラクターストーリー（wikiwiki「アーカイブ/キャラクター/符玄」のローカルの写しと、HoYoWiki entry 804 の日英）に出る。キャラクターストーリーの段階を確かめられないので、初めて出る惑星の章の最後の段階に置いた。
+    #   遺物「天命に従う旅の卜者」の物語（wikiwiki「遺物/天命に従う旅の卜者」のローカルの写しと、HoYoWiki entry 4769 の日英）（二相楽園の侵蝕トンネル、planarcadia-8）にも出る
+    #   本文が前提にしている用語「仙舟「方壺」」（xianzhou-fanghu）が出る段階（interlude-luofu-3）より早くしないよう、そろえた。遺物は luofu-3 から手に入る
+    text:
+      ja: |
+        仙舟「方壺」の軍。水の上の戦いに通じている。
+related: [xianzhou-fanghu, pearlkeeper, xianzhou-alliance]

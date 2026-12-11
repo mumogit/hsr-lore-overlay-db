@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Planet Screwllum（HoYoWiki の書物「スクリューガムからのメッセージ」entry 1647 と、次元界オーナメント「天体階差機関」entry 149 の英語版）
+id: planet-screwllum
+category: place
+name:
+  ja: スクリュー星
+stages:
+  - from: interlude-herta
+    # 段階: 書物「スクリューガムからのメッセージ」（ヤリーロ-Ⅵ。wikiwiki「本棚/ヤリーロ-Ⅵ(3)」のローカルの写しと、HoYoWiki entry 1647 の日英）。
+    #   書物が出る段階を確かめられないので、第一章の最後の段階に置いた。天体階差機関のことは次元界オーナメント「天体階差機関」の物語（wikiwiki「遺物/次元界オーナメント/天体階差機関」のローカルの写しと、HoYoWiki entry 149 の日英）（模擬宇宙・第五世界）から
+    #   本文が前提にしている用語「スクリューガム」（screwllum）が出る段階（interlude-herta）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        ケイ素生命が治める惑星で、スクリュー族が住む。スクリューガムの故郷。星の核は、巨大な機械「天体階差機関」に囲まれている。
+related: [screwllum, screwllumites, celestial-differentiator, genius-society]

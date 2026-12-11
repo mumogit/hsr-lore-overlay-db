@@ -3,6 +3,9 @@ id: verdant-knights
 category: faction
 name:
   ja: 青丘軍
+aliases:
+  ja:
+    - 青丘衛   # 遺物「風雲を薙ぎ払う勇烈」の物語
 stages:
   - from: interlude-luofu-2
     text:

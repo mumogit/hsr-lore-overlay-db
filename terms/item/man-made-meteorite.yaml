@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Man-Made Meteorite（HoYoWiki の項目 entry 9945 の英語版）
+id: man-made-meteorite
+category: item
+name:
+  ja: 人造隕石
+stages:
+  - from: jarilo-vi-2
+    # 段階: この名前に触れる用語「クライン」（klein）の本文の段階にそろえた
+    text:
+      ja: |
+        天才クラブの#9クラインが作って、#7柏環に贈った隕石。
+related: [klein, bohdan]

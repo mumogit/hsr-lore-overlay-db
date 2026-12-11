@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Divine Fall Day（HoYoWiki の遺物「折れた竜骨」entry 1235 の英語版）
+id: divine-fall-day
+category: event
+name:
+  ja: 神隕祭
+stages:
+  - from: luofu-3
+    # 段階: 遺物「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「神隕」（divine-fall）が出る段階（luofu-3）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
+    text:
+      ja: |
+        伊須磨州の祭り。神隕と、伊須磨州を守ったとされる岱輿の「神」をしのぶ。
+related: [divine-fall, insumousu, month-of-tides, xianzhou-daiyu, celestial-guild]

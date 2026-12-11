@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aether Spirit（HoYoWiki の素材「エーテル体レベルアップデータ」entry 1765「Aether Spirit Upgrade Data」の英語版）
+id: aether-spirit
+category: concept
+name:
+  ja: エーテル体
+stages:
+  - from: interlude-jarilo-vi
+    # 段階: この名前に触れる用語「エーテル戦線」（aetherium-wars）の本文の段階にそろえた
+    text:
+      ja: |
+        ゲーム「エーテル戦線」で戦わせるもの。
+related: [aetherium-wars]

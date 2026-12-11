@@ -8,6 +8,9 @@ real_name:
   ja:
     text: カスライナ
     from: amphoreus-5   # 名前そのものがネタバレ。amphoreus-5「英雄よ、哀しみの彫像を砕け」で初めて出る
+aliases:
+  ja:
+    - ファイちゃん   # 妖精たちの呼び方。遺物「夢を紡ぐ妖精の楽園」の物語
 stages:
   - from: amphoreus-1
     # 故郷が滅んだエリュシオンであることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Tumbleweed（HoYoWiki の次元界オーナメント「自転が止まったサルソット」entry 152 の英語版）
+id: tumbleweed
+category: place
+name:
+  ja: タンブルウィード
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「自転が止まったサルソット」の物語（wikiwiki「遺物/次元界オーナメント/自転が止まったサルソット」のローカルの写しと、HoYoWiki entry 152 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第六世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階。遺物「草の穂ガンマン」にも同じ語が出るが、そちらは植物の意味
+    text:
+      ja: |
+        サルソットに残る、空を飛ぶ移動都市の一つ。止まらずに明暗境界線を追い続ける。
+related: [salsotto, skyfisher, dandelion-letterbox]
+match:
+  ocr: false   # ふつうの言葉（植物のタンブルウィード）と重なる

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Grayseal Gold（HoYoWiki の遺物「知識の海に溺れる学者」entry 3161 の英語版）
+id: grayseal-gold
+category: item
+name:
+  ja: 灰玉合金
+stages:
+  - from: herta-space-station
+    # 段階: ステーションの書物「クライン直筆の手紙（抜粋）電子アーカイブ」（HoYoWiki entry 3230 の日本語版）に出る。
+    #   段階を確かめられないので、用語「クライン」（klein）と同じく序章に置いた
+    text:
+      ja: |
+        天才クラブの#9クラインの研究から生まれた合金。
+  - from: interlude-luofu-3
+    # 段階: 遺物「知識の海に溺れる学者」の物語（wikiwiki「遺物/知識の海に溺れる学者」のローカルの写しと、HoYoWiki entry 3161 の日英）にだけ出る。侵蝕トンネル・迷識の路（羅浮／幽囚獄）。幽囚獄に入るのは羅浮の幕間（interlude-luofu-2）なので、その章の最後の段階
+    text:
+      ja: |
+        燃素を捕らえてためる性質をもつ、希少な合金。
+related: [klein, phlogiston, bohdan, genius-society]

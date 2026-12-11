@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Knowable Domain（HoYoWiki の遺物「星の光を隠した隠者」entry 4013 の英語版）
+# 要確認: 何を指すか。物語ではザンダーの言葉に一度出るだけで、はっきりしない
+id: knowable-domain
+category: concept
+name:
+  ja: 全知域
+stages:
+  - from: amphoreus-8
+    # 段階: 遺物「星の光を隠した隠者」の物語（wikiwiki「遺物/星の光を隠した隠者」のローカルの写しと、HoYoWiki entry 4013 の日英）にだけ出る。侵蝕トンネル・隠救の路（オンパロス／無名のタイタンの大墓）。トンネルがある第四章の最後の段階
+    text:
+      ja: |
+        知り得るものの領域を指すとみられる言葉。ザンダー・ワン・クワバラは、静寂の主ポルカ・カカムをそこにとらわれた者と評した。
+related: [zandar-one-kuwabara, polka-kakamond, nous]

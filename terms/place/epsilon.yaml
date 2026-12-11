@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Epsilon（HoYoWiki の次元界オーナメント「千の星が集う街」entry 5009 の英語版「Astropolis on Epsilon」）
+# 要確認: イプシロン-XII・イプシロン-X連合空港のように番号の付いた形でも出るので、星系の名か惑星の名か分からない
+id: epsilon
+category: place
+name:
+  ja: イプシロン
+stages:
+  - from: penacony-5
+    # 段階: ピノコニーの書物（『ドリームメーカーアーカイブ』の「イプシロン星系出身」、冒険クエスト「銀河のスター」の書物の「イプシロン連合商会」。wikiwiki「本棚/ピノコニー」のローカルの写し）。
+    #   書物が出る段階を確かめられないので、ピノコニーの章の最後の段階に置いた
+    text:
+      ja: |
+        宇宙の星系の名。イプシロン連合商会など、この名を冠したものがある。
+  - from: planarcadia-6
+    # 段階: 用語「千星シティ」（astropolis）と同じ段階。何かは次元界オーナメント「千の星が集う街」の物語（wikiwiki「遺物/次元界オーナメント/千の星が集う街」のローカルの写しと、HoYoWiki entry 5009 の日英）
+    text:
+      ja: |
+        スターピースカンパニーの千星シティがある。
+related: [astropolis, interastral-peace-network, interastral-peace-corporation]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dandelion Letterbox（HoYoWiki の次元界オーナメント「自転が止まったサルソット」entry 152 の英語版）
+id: dandelion-letterbox
+category: item
+name:
+  ja: タンポポスト
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「自転が止まったサルソット」の物語（wikiwiki「遺物/次元界オーナメント/自転が止まったサルソット」のローカルの写しと、HoYoWiki entry 152 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第六世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        サルソットの移動都市の郵便の仕組み。明暗境界線の反対側にいる都市の人にあてて手紙を残す。
+related: [salsotto, tumbleweed]

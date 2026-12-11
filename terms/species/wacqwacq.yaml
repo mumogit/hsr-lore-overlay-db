@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wacqwacq（HoYoWiki の次元界オーナメント「生命のウェンワーク」entry 137 の英語版）
+id: wacqwacq
+category: species
+name:
+  ja: ワークワーク
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「生命のウェンワーク」の物語（wikiwiki「遺物/次元界オーナメント/生命のウェンワーク」のローカルの写しと、HoYoWiki entry 137 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第四世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        惑星ウェンワークにもとから住む種族。大樹サイスタンの果実を、信仰に近い気持ちで畏れる。
+related: [thestang, wacq-island]
