@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: atavistic experiment（HoYoWiki の派閥「源究の森」entry 3184 と書物 entry 5453 の英語版）
-# 要確認: 英語版では小文字の「atavistic experiment(s)」で、決まった名前か分からない
+# 英語の公式名: atavistic experiment（英語版では小文字。HoYoWiki の派閥「巡海レンジャー」entry 978・「源究の森」entry 3184 と、書物 entry 5453 の英語版。entry 5453 は日本語版の「人類退化実験」と同じ所）
 id: atavistic-experiment
 category: event
 name:

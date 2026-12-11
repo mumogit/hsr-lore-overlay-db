@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Galactic Geopolitics（HoYoWiki の地名「ヘルタ」entry 951 の英語版の「Research Departments」の欄。日本語版の「部署」の欄と並びを照らして当てた）
-# 要確認: 英語名。英語版の欄は日本語版と並びが違い、どれが銀河法政課かを名前の意味から当てた
+# 英語の公式名: Department of Galactic Geopolitics（HoYoWiki のイベント「ステーション特派」entry 1406 の英語版「From: Department of Galactic Geopolitics」。日本語版は「依頼元：銀河法政課」）
+# 略して Geopolitics Dept.（NPC のガン entry 728 の英語版「Geopolitics Dept. Founder」〈日本語版は「法政課創始者」〉）
 id: galactic-geopolitics
 category: faction
 name:

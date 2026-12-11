@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: plaguemark（HoYoWiki の崑岡君 entry 1437 の英語版「the respective plaguemarks of each Xianzhou ship」）
-# 要確認: 英語版では小文字の「plaguemark(s)」
+# 英語の公式名: plaguemark（英語版では小文字。HoYoWiki の崑岡君 entry 1437 の英語版「the respective plaguemarks of each Xianzhou ship」と、開拓クエスト entry 3079 の英語版「a plaguemark」）
 id: plaguemark
 category: concept
 name:

@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: dreamleaf（HoYoWiki の書物「スラーダ大百科」entry 2279 の英語版）
-# 要確認: 英語版では小文字の「dreamleaf」
+# 英語の公式名: Dreamleaf（HoYoWiki の書物 entry 2601・2596 の英語版。entry 2279 では小文字の dreamleaf）
 id: dreamleaf
 category: item
 name:

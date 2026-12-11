@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: ruler blade（HoYoWiki の緋英 entry 5005 の英語版「A single ruler blade judges right from wrong」）
-# 要確認: 英語版では小文字の「ruler blade」で、決まった名前か分からない
+# 英語の公式名: ruler blade（英語版では小文字。HoYoWiki の緋英 entry 5005 の英語版「A single ruler blade judges right from wrong」）
 id: ruler-blade
 category: item
 name:

@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Alchemist（HoYoWiki の書物「丹枢の日記」entry 818 の英語版「Chief Alchemist of the Alchemy Commission」〈丹士長〉から）
-# 要確認: 英語名。英語版で確かめられたのは「丹士長」の Chief Alchemist だけ
+# 英語の公式名: alchemist（英語版では小文字。HoYoWiki の書物「丹枢の日記」entry 818 の英語版。丹士長は「Chief Alchemist」〈NPC の丹枢 entry 1191 の英語版〉）
 id: alchemist
 category: title
 name:

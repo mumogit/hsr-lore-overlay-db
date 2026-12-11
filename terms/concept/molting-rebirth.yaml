@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: molting rebirth（HoYoWiki の天風君 entry 1440 の英語版「the punishment of molting rebirth」）
-# 要確認: 英語版では小文字の「molting rebirth」で、決まった名前か分からない
+# 英語の公式名: molting rebirth（英語版では小文字。HoYoWiki の書物「持明からの訴状」entry 1572 の英語版「the punishment of molting rebirth」と、天風君 entry 1440 の英語版）
+# 脱鱗と脱鱗輪廻: 英語版では、ふつうは 脱鱗＝hatching rebirth、脱鱗輪廻（刑）＝molting rebirth と訳される。書物「クリオ学士への手紙」entry 1396 の1か所だけ、
+#   日本語版の「脱鱗輪廻」が英語版で hatching rebirth になっていて入れ替わる。ほかの所に合わせて、上の分け方を正とした
 id: molting-rebirth
 category: concept
 name:

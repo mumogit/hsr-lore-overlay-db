@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「セーバルの履歴書」entry 5417 の英語版は、「建創紀元6█3年」を「6█3 AF」と略して書く
-# 要確認: 英語の正式な名前（略さない形）。id はローマ字にした
+# 英語の公式名: Fortification（HoYoWiki の「ヤリーロ-VI（地名）」entry 997 の年表の英語版。紀元前は「Before Fortification（BF）」、建創紀元元年は「designated as the Fortification」）
+# 紀元後は、書物「セーバルの履歴書」entry 5417 の英語版で「AF」と略して書かれる。略さない形は英語版で見ていない。id はローマ字のまま
 id: kenso-kigen
 category: concept
 name:
