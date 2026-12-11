@@ -17,6 +17,6 @@ stages:
     text:
       ja: |
         成長はとても遅い。
-related: [high-elder, vidyadhara-preceptors, scalegorge-waterscape, long-life-species, dan-heng, permanence, long, boyue-guhai, cloudhymn]
+related: [high-elder, vidyadhara-preceptors, scalegorge-waterscape, long-life-species, dan-heng, permanence, long, boyue-guhai, cloudhymn, mirage, transmutation-arcanum]
 match:
   mode: strict   # 別名「持明」は2文字の固有の言葉

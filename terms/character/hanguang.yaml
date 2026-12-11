@@ -12,6 +12,6 @@ stages:
       ja: |
         雲璃の父で、懐炎に学んだ刀匠。名声に溺れ、歳陽を鋳込んだ「魔剣」を何百も
         作った。
-related: [yunli, huaiyan, xianzhou-zhuming, heliobus]
+related: [yunli, huaiyan, xianzhou-zhuming, heliobus, cursed-sword, guyun]
 match:
   mode: strict   # 2文字の固有の名前

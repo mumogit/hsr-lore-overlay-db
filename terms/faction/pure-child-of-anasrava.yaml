@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pure Child of Anāsrava（HoYoWiki の派閥の一覧 entry 4056「Pure Child of Anāsrava — Remembrance」。id はアクセントを外した）
+id: pure-child-of-anasrava
+category: faction
+name:
+  ja: 無漏浄子
+stages:
+  - from: amphoreus-8
+    # amphoreus-8 の終わりの節で、キュレネが無漏浄子として出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）。
+    # 何かはアーカイブ（HoYoWiki entry 4056）から
+    text:
+      ja: |
+        「記憶」の運命を歩む者たち。生まれも身分もさまざまで、互いを知らない。名前から、「記憶」の星神浮黎と深くつながると考えられている。キュレネは無漏浄子の一人である。
+related: [fuli, remembrance, garden-of-recollection, cyrene]

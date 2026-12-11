@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Acha（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: acha
+category: character
+name:
+  ja: 阿茶
+stages:
+  - from: amphoreus-8
+    # amphoreus-8「魔女が追い求める課題」#34 の天才クラブの会議で名前が出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        天才クラブの#23。
+related: [genius-society]
+match:
+  mode: strict   # 2文字の名前

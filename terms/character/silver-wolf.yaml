@@ -18,6 +18,6 @@ stages:
     text:
       ja: |
         パンクロードのハッカーである。
-related: [stellaron-hunters, kafka, screwllum, punklorde, aether-cartridge]
+related: [stellaron-hunters, kafka, screwllum, punklorde, aether-cartridge, aether-editing]
 match:
   mode: strict   # 2文字の固有の名前

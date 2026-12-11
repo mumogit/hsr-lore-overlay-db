@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Creed Exequy（HoYoWiki の派閥の一覧 entry 1209「Creed Exequy — Finality」）
+id: creed-exequy
+category: faction
+name:
+  ja: 葬儀客
+stages:
+  - from: jarilo-vi-2
+    # 段階: 階差宇宙（wikiwiki のローカルの写し）とアーカイブに出る。階差宇宙は「模擬宇宙・第三世界」（jarilo-vi-2 の途中のあとに
+    #   遊べる）のクリアで開くので、第一章の最後の段階に置いた
+    text:
+      ja: |
+        星神テルミヌスの信者。宇宙のあちこちに散らばり、世界の終わりの景色を見て、そこで「終焉」と一度だけ出会うことを願っている。
+related: [terminus, finality]

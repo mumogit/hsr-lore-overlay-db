@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rubert Empire（HoYoWiki entry 9967 の奇物「ルパート帝国の機械歯車」の英語版「Rubert Empire Mechanical Cogwheel」）。
+# 別名の「機械帝国」は、黄金と機械の秘話「発端・機械帝国」entry 10749 の英語版で「The Machine Empire」
+id: rubert-empire
+category: faction
+name:
+  ja: ルパート帝国
+aliases:
+  ja:
+    - 機械帝国
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「黄金と機械」の秘話「発端・機械帝国」（wikiwiki のローカルの写し）に出る。「黄金と機械」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        天才クラブ#27「皇帝」ルパートが作った、オムニックが暮らす無機の国。
+related: [intellitron, mechanical-emperors-wars, rubert-ii, anti-organic-equation]

@@ -19,7 +19,7 @@ stages:
   - from: jarilo-vi-2
     # 段階: 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）に出る。階差宇宙は「模擬宇宙・第三世界」
     #   （jarilo-vi-2 の途中で遊べる）のクリアで開くので、第一章の最後の段階に置いた
-    # 要確認: #77 メイトの英語名（英語版の会員の一覧にない）
+    #   #77 メイトの英語名は Puzzle（HoYoWiki の奇物「利他主義者の末路」entry 3106 の英語版）
     text:
       ja: |
         #55 余清塗、#77 メイトも会員である。
@@ -40,8 +40,8 @@ stages:
   - from: penacony-5
     # 段階: 冒険クエスト「樹海は静謐に帰す」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。発生条件を確かめられないので、
     #   第三章の最後の段階に置いた。番号は HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の会員の一覧から
-    # 要確認: カルデロン・チャドウィックの英語名
+    #   英語版の NPC の項目 entry 2232 は「Chadwick」（肩書「Former member of the Genius Society, No. 79」）。名の英語は character/calderon-chadwick.yaml で要確認
     text:
       ja: |
         カルデロン・チャドウィック（#79）も会員である。
-related: [herta, ruan-mei, screwllum, dr-primitive, simulated-universe, cosmicon, stephen-lloyd, rubert-ii, anti-organic-equation]
+related: [herta, ruan-mei, screwllum, dr-primitive, simulated-universe, cosmicon, stephen-lloyd, rubert-ii, anti-organic-equation, knowledge-singularity, zandar-one-kuwabara, harald-punch, nyul-iman, polka-kakamond, bohdan, lambda, klein, aiden, acha, rubert, sserkal, yu-qingtu, elias-salas, puzzle, calderon-chadwick]

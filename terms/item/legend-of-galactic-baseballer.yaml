@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Legend of Galactic Baseballer（HoYoWiki のイベントの項目 entry 2508。id は The を外した）
+id: legend-of-galactic-baseballer
+category: item
+name:
+  ja: 銀河打者伝説
+stages:
+  - from: penacony-1
+    # 段階: イベント「銀河打者伝説」（Ver.2.2）は「黄金時代の物語」（penacony-1 #5）のクリアで遊べる（wikiwiki のローカルの写し）。
+    #   続編「銀河打者伝説～魔王編～」（Ver.3.3）は常設になった
+    text:
+      ja: |
+        開拓者をモデルに作られたゲーム。宇宙各地の敵を倒し、武器を合成して「銀河打者」の頂点を目指す。
+related: [penacony, aetherium-wars]

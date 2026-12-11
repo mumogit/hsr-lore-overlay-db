@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: okite
+category: concept
+name:
+  ja: 掟
+stages:
+  - from: penacony-finale
+    # penacony-finale「自分の死に際」（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写しの「ロビン：夢の主の過去を調べる」#8・#13・#22）
+    text:
+      ja: |
+        夢の主ゴフェルが持つ力で、4つある。夢の主は「掟」を通じて、ほかの者に力を与えたり、制限をかけたりする。
+related: [gopher-wood, dreammaster]
+match:
+  mode: strict   # 1文字の名前
+  ocr: false   # ふつうの言葉（掟）と重なる

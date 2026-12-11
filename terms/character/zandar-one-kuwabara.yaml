@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Zandar One Kuwabara（HoYoWiki の固有名詞の項目 entry 4001「Zandar One Kuwabara (Character)」。
+# 会員の一覧〈entry 955 の英語版〉では「Zandar I Kuwabara」と書く）
+id: zandar-one-kuwabara
+category: character
+name:
+  ja: ザンダー・ワン・クワバラ
+aliases:
+  ja:
+    - ザンダー
+stages:
+  - from: herta-space-station
+    # 段階: アーカイブ（ヘルタのアーカイブ、固有名詞「ザンダー・ワン・クワバラ」「知識の特異点」）にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた。
+    #   本編では amphoreus-7 で「ザンダー」の名が出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        天才クラブの#1で、「史上初の天才」とされる。人の知恵で「知恵」の星神ヌースを作り、天体計算機によって「知恵」の運命を生んだとされる。遠い昔の人で、残る記録はわずかしかない。
+related: [genius-society, nous, erudition, knowledge-singularity]

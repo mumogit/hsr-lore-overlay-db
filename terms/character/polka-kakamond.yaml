@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Polka Kakamond（HoYoWiki の固有名詞の項目 entry 1837「Polka Kakamond (Character)」。「静寂の主」は Lord of Silence）
+id: polka-kakamond
+category: character
+name:
+  ja: ポルカ・カカム
+aliases:
+  ja:
+    - 静寂の主
+stages:
+  - from: herta-space-station
+    # 段階: アーカイブ（HoYoWiki entry 1837）と、ステーションの書物「クライン直筆の手紙（抜粋）電子アーカイブ」にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた。
+    #   模擬宇宙の拡張装置と、amphoreus-8 の天才クラブの会議にも出る
+    text:
+      ja: |
+        天才クラブの#4で、「静寂の主」と呼ばれる。宇宙じゅうにある自分の肖像画や彫像を壊した。長く消息がないが、ヘルタは生きていると考え、強い関心を持っている。
+related: [genius-society, herta, device-ix]

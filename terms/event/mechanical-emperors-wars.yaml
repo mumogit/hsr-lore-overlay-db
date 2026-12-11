@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mechanical Emperor's Wars（HoYoWiki の「皇帝」ルパートの項目 entry 982 の英語版の本文「the first of the Mechanical Emperor's Wars」）
+id: mechanical-emperors-wars
+category: event
+name:
+  ja: 機械皇帝戦争
+aliases:
+  ja:
+    - 皇帝戦争
+    - 第一次機械皇帝戦争
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」の開拓秘話（wikiwiki のローカルの写し）とアーカイブに出る。「不可知域」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        機械の「皇帝」が起こした、2度の大きな戦争。第一次は天才クラブ#27「皇帝」ルパートが起こし、銀河の半分を巻き込んだ。第二次はルパート2世のころの戦争で、その終わりにルパート2世が死んだ。
+related: [rubert-ii, intellitron, genius-society, interastral-peace-corporation, anti-organic-equation]

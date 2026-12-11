@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Soliton Algorithm（要確認）
+# 要確認: 英語名。HoYoWiki の学派戦争の項目 entry 3187 の英語版には、日本語版のこの語を含む文がない。カタカナから英語にした
+id: soliton-algorithm
+category: concept
+name:
+  ja: ソリトンアルゴリズム
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」の開拓秘話「天才と予言」（wikiwiki のローカルの写し）に出る。「不可知域」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        ヘルタが解いた難題で、「ソリトンアルゴリズムの難題」と呼ばれる。ヘルタ本人は、学者としての始まりで、いちばん誇る業績だと言う。
+related: [herta, scholars-strife]

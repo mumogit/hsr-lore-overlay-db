@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Scepter System（HoYoWiki の固有名詞の項目 entry 3185「Scepter System (Technology)」）
+id: scepter-system
+category: item
+name:
+  ja: 「セプター」システム
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」の開拓秘話（wikiwiki のローカルの写し）とアーカイブに出る。「不可知域」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        ルパート2世が、「知恵」の星神ヌースの考え方を手本に作った、星の大きさの計算と干渉の装置の網。帝国のあちこちに置かれ、ルパート2世はこれで帝国全体を自分の思考でまとめた。今はすべて止まり、宇宙を漂っている。
+related: [rubert-ii, nous, knowledge-singularity, scholars-strife]

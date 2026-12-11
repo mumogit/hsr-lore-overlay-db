@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Department of Aberration Defense（HoYoWiki の書物「幻造師管理法」entry 4895 と「「死告魔事件」に関する新聞の切り抜き」entry 4917 の英語版）
+id: department-of-aberration-defense
+category: faction
+name:
+  ja: 超常現象管理局
+stages:
+  - from: planarcadia-1
+    # planarcadia-1 で名前が出る（wikiwiki「開拓行路/二相楽園」のローカルの写し）。何かは書物「幻造師管理法」と、階差宇宙「楽園漫記」から
+    text:
+      ja: |
+        二相楽園の機関で、災異の封印や届け出、幻造師の管理などを扱う。治安官が属している。
+related: [planarcadia, imagenae, aberration]

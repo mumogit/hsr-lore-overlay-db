@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Noblesse Worm（HoYoWiki の「愉悦」・アッハの項目 entry 883 の英語版。日本語版の同じ所は「ノブレス・ワーム」）
+id: noblesse-worm
+category: character
+name:
+  ja: ノブレス・ワーム
+stages:
+  - from: jarilo-vi-2
+    # 段階: 模擬宇宙の星神図鑑（wikiwiki「模擬宇宙/模擬宇宙図鑑/星神」のローカルの写し）とアーカイブに出る。模擬宇宙は第一章の途中から
+    #   遊べるので、第一章の最後の段階に置いた
+    text:
+      ja: |
+        「愉悦」の星神アッハが使令にした1匹の虫。アッハは、天才クラブに入れるかを試すために、この虫に並外れた知能を与えた。
+related: [aha, emanator, genius-society]

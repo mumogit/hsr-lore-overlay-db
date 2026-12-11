@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sserkal（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: sserkal
+category: character
+name:
+  ja: セセルカル
+stages:
+  - from: herta-space-station
+    # 段階: アーカイブと遺物「星の如く輝く天才」にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
+    text:
+      ja: |
+        天才クラブの#29。
+  - from: interlude-herta
+    # アイテム「ルアン・メェイの日記のページ」（HoYoWiki entry 1910）から。ルアン・メェイの用語の最初の段階にそろえた
+    text:
+      ja: |
+        ルアン・メェイは、セセルカルの創造物から多くの着想を得た。
+related: [genius-society, ruan-mei]

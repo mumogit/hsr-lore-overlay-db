@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はカタカナから考えた形にした
+id: pativia-adola-somerville
+category: character
+name:
+  ja: パティヴィア・アドラ・サマーヴィル
+aliases:
+  ja:
+    - パティヴィア
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「不可知域」の開拓秘話「天才と予言」「高天を覗き見る者」（wikiwiki のローカルの写し）に出る。「不可知域」は
+    #   「模擬宇宙・第五世界」（luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        博識学会の学者。ヘルタは、天才には遠いが学会でも指折りの学者で、燭炭学派に大事な業績を残した、と評する。
+related: [intelligentsia-guild, shokutan-gakuha, herta, scepter-system]

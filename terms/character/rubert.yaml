@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rubert（会員の一覧〈HoYoWiki entry 955 の英語版〉の「#27 Rubert」。固有名詞の項目 entry 982 は「Rubert the Emperor (Character)」）
+id: rubert
+category: character
+name:
+  ja: ルパート
+aliases:
+  ja:
+    - 「皇帝」ルパート
+    - 皇帝ルパート
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「黄金と機械」の秘話「皇帝ルパート」（wikiwiki のローカルの写し）に出る。「黄金と機械」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた。何かはアーカイブ（entry 982）から
+    text:
+      ja: |
+        天才クラブの#27。ゴミの山に捨てられたコンピューターが自我を持ったもの。有機の生き物は誤りだらけだと考え、知能を持つ機械を集めて「皇帝」を名乗り、「反有機方程式」を広めた。第一次機械皇帝戦争を起こした。すでに亡くなっている。
+related: [genius-society, rubert-ii, rubert-empire, mechanical-emperors-wars, anti-organic-equation, intellitron]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Oakley（HoYoWiki のイベント「開拓伝説～星間旅行スゴロク～」entry 2381 の英語版の「Navigator Profile」）
+id: oakley
+category: character
+name:
+  ja: オークリー
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「開拓伝説～星間旅行スゴロク～」（Ver.2.1）の「ナビゲーターファイル」（wikiwiki のローカルの写し、HoYoWiki entry 2381）。
+    #   参加の条件は開拓レベル21だけなので、グラハム・ドリコと同じく、そのレベルに届く第一章の最後の段階に置いた
+    text:
+      ja: |
+        星穹列車のかつてのナビゲーターで、「ガンマン」と呼ばれる。もとはスターピースカンパニーの賞金稼ぎで、臨時にナビゲーターを務めた。在任はおよそ6か月で、歴代でいちばん短い。
+related: [astral-express, interastral-peace-corporation, granholm, dolly]

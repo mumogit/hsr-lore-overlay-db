@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Goethe Restaurant（要確認）
+# 要確認: 英語名。HoYoWiki の店主ゴーディーの項目（entry 1049）の英語版は「Restaurant Owner」と書くだけで、店の名前が出ない。
+#   上層部の「ゲーテホテル」の英語 Goethe Hotel にそろえた
+id: goethe-restaurant
+category: place
+name:
+  ja: ゲーテレストラン
+stages:
+  - from: jarilo-vi-1
+    # jarilo-vi-1「夕方の逢瀬」（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
+    text:
+      ja: |
+        ベロブルグの下層部、ボルダータウンにある食堂。
+related: [boulder-town]

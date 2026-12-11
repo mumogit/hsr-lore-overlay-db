@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aetherium Wars（HoYoWiki のイベントの項目 entry 1586 の英語版）
+id: aetherium-wars
+category: item
+name:
+  ja: エーテル戦線
+stages:
+  - from: interlude-jarilo-vi
+    # 段階: イベント「エーテル戦線」（Ver.1.4）と、常設になった冒険クエスト（wikiwiki のローカルの写し）に出る。
+    #   イベントは幕間「フューチャーズマーケット・二」のあとに開くので、その幕間の段階に置いた
+    text:
+      ja: |
+        宇宙で広く遊ばれているゲームで、「エーテル体」を戦わせる。「星間決勝フェスティバル」という大会が開かれる。
+related: [belobog]

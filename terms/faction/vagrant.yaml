@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Vagrant（HoYoWiki の敵の項目「流浪者」entry 88 の英語版）
+id: vagrant
+category: faction
+name:
+  ja: 流浪者
+stages:
+  - from: jarilo-vi-1
+    # jarilo-vi-1「刃の切っ先をずっと待つ彼女」#3、「深淵に落ちた人数」#1・#4・#6（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
+    text:
+      ja: |
+        ベロブルグの下層部の鉱区にいる人々。鉱脈と地髄をめぐって、鉱夫とぶつかっている。
+related: [great-mine, geomarrow, clara]
+match:
+  ocr: false   # ふつうの言葉（流浪者）と重なる

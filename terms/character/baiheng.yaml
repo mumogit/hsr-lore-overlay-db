@@ -15,6 +15,6 @@ stages:
     text:
       ja: |
         雲上の五騎士の一人。すでに世を去っている。
-related: [high-cloud-quintet, foxian]
+related: [high-cloud-quintet, foxian, views-of-the-universe-from-a-starskiff]
 match:
   mode: strict   # 2文字の固有の名前

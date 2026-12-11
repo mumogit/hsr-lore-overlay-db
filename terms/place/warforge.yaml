@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Warforge（HoYoWiki のヴォイドレンジャーの項目 entry 126 の英語版の説明文）
+id: warforge
+category: place
+name:
+  ja: 戦争洪炉
+stages:
+  - from: herta-space-station
+    # 段階: アーカイブの敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写し）にだけ出る。ヴォイドレンジャーと終末獣が出る序章に置いた
+    text:
+      ja: |
+        反物質レギオンが、戦士や古獣の残りを鋳直して、ヴォイドレンジャーや終末獣などの兵を作るところ。
+related: [antimatter-legion, voidranger, doomsday-beast]

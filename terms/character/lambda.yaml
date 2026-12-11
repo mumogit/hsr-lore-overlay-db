@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lambda（HoYoWiki の派閥「天才クラブ - 知恵」entry 955 の英語版の会員の一覧）
+id: lambda
+category: character
+name:
+  ja: ラム
+stages:
+  - from: herta-space-station
+    # 段階: ステーションの書物「クライン直筆の手紙（抜粋）電子アーカイブ」にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
+    text:
+      ja: |
+        天才クラブの#8。#7 柏環・#9 クラインと同じ研究部で働いていた。
+  - from: jarilo-vi-2
+    # 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
+    # 第一章の最後の段階に置いた（天才クラブの本文と同じ）
+    text:
+      ja: |
+        #7 柏環・#9 クラインと同じ世紀に同じ星で生まれた。その時代は「黄金時代」と呼ばれる。
+related: [genius-society, bohdan, klein]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false   # ふつうの言葉（ラム）と重なる

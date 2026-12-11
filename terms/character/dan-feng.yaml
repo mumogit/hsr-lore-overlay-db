@@ -25,6 +25,6 @@ stages:
     text:
       ja: |
         丹楓の起こした乱は「羅浮飲月の乱」と呼ばれる。
-related: [dan-heng, imbibitor-lunae, high-cloud-quintet, caelorum-venti, vidyadhara]
+related: [dan-heng, imbibitor-lunae, high-cloud-quintet, caelorum-venti, vidyadhara, transmutation-arcanum]
 match:
   mode: strict   # 2文字の固有の名前

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wubbaboo（HoYoWiki の NPC の項目 entry 834 の英語版）
+id: wubbaboo
+category: species
+name:
+  ja: ウーウーボ
+stages:
+  - from: herta-space-station
+    # 段階: ステーションにいる NPC（HoYoWiki entry 834）で、界種課の書物「星域界種要旨：ウーウーボ」（entry 508）がある。
+    #   本編の節には出ない。ステーションでいつから見られるかは確かめていないが、序章は1つの段階だけなので、そこに置いた
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」にいる、霊質の生き物。星域界種課の奇物とされる。
+related: [herta-space-station, ecology, curio]

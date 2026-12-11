@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Arbitrators（HoYoWiki の派閥の一覧 entry 979「The Arbitrators — Equilibrium」。id は The を外した）
+id: arbitrators
+category: faction
+name:
+  ja: 仲裁官
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「宇宙の蝗害」の開拓秘話（wikiwiki のローカルの写し）とアーカイブに出る。「宇宙の蝗害」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた
+    text:
+      ja: |
+        「均衡」の派閥。星神互の忍耐をたたえ、善と悪のような極端なものを世の中から消そうとする。
+related: [lan, equilibrium]
+match:
+  ocr: false   # ふつうの言葉（仲裁官）と重なる

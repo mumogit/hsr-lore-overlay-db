@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした（オークはオーク家の英語 Oak にそろえた）
+id: mushibamareta-oak-no-yume
+category: place
+name:
+  ja: 蝕まれたオークの夢
+stages:
+  - from: penacony-finale
+    # penacony-finale「自分の死に際」（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写しの「ロビン：夢の主の過去を調べる」）
+    text:
+      ja: |
+        夢の主の夢境で、夢の主があらゆる陰謀を行う場所とされる。
+related: [gopher-wood, oak-family, dreamscape]

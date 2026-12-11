@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moltammerville（HoYoWiki のルカの項目 entry 801 の英語版のキャラクターストーリー。日本語版の同じ所は「ハンマータウン」）
+id: moltammerville
+category: place
+name:
+  ja: ハンマータウン
+stages:
+  - from: jarilo-vi-2
+    # 段階: ルカの同行クエスト（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写しの同行クエストの欄）とアーカイブに出る。
+    #   同行クエストは第一章のあとに遊べるので、第一章の最後の段階に置いた
+    text:
+      ja: |
+        ベロブルグの下層部の町。ルカはここで育った。
+related: [luka, belobog]
