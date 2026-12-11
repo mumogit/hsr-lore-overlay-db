@@ -3,6 +3,9 @@ id: clock-studios-theme-park
 category: place
 name:
   ja: クラークフィルムランド
+aliases:
+  ja:
+    - クラーク・スタジオ   # ピノコニーの書物の旅行ガイド（wikiwiki「本棚/ピノコニー」のローカルの写し）での呼び方。英語版は Clock Studios Theme Park
 stages:
   - from: penacony-2
     text:

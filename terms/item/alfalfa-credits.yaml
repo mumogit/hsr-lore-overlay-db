@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Alfalfa credits（HoYoWiki の書物「クラークフィルム決算短信」 entry 2463 の英語版。書物「『夢境旅行ガイド-ショッピング編』」entry 2286 も同じ）
+# 要確認: 段階。本編で出るのを確かめられたのは penacony-4「浮生若夢」で、書物（クラークフィルム決算短信。penacony-2 のクラークフィルムランドで手に入る）より遅い。本編の段階に置いた
+id: alfalfa-credits
+category: item
+name:
+  ja: ルーサン幣
+aliases:
+  ja:
+    - ルーサンコイン
+stages:
+  - from: penacony-4
+    # 段階: penacony-4「浮生若夢」の台詞に出る（wikiwiki「第三章/テキスト/浮生若夢」のローカルの写し）。書物「クラークフィルム決算短信」など（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る。
+    #   発行するのがルーサン家であることは、用語「ルーサン家」（alfalfa-family）の本文から
+    text:
+      ja: |
+        ピノコニーの通貨。ルーサン家が発行する。
+related: [alfalfa-family, penacony, alfalfa-bank]

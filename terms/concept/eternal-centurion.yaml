@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eternal Centurion（HoYoWiki の用語「調和衆弦（現象）」entry 2133 の英語版「the commander of the Eternal Centurion」）
+# 要確認: 段階。書物「クラウディアの素材帳」のこの語が出る項が2ページ目だということは、HoYoWiki entry 2448 の1ページ目にないことと、2ページ目が大劇場で手に入ること（wikiwiki「本棚/書物の入手方法」のローカルの写し）から考えた
+id: eternal-centurion
+category: concept
+name:
+  ja: エターナリオン
+stages:
+  - from: penacony-3
+    # 段階: 書物「クラウディアの素材帳」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。この項は2ページ目にあり、2ページ目はピノコニー大劇場で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。大劇場に入る penacony-3 に置いた。
+    #   用語「調和衆弦」（harmonic-strings）の段階でもある。名の「衆命のアイリネフ」は HoYoWiki の用語「調和衆弦（現象）」entry 2133 から
+    text:
+      ja: |
+        「調和」の星神シペの化身の一つで、衆命のアイリネフとも呼ばれる。怒りに満ちた姿とされ、ふだんの調和セレモニーで降りるハルモニア聖歌隊とは別のもの。
+related: [xipe, harmonious-choir, harmonic-strings, the-family, antimatter-legion]

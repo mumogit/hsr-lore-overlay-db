@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Syrupism（HoYoWiki の書物「スラーダ小百科」 entry 2279 の英語版）
+id: syrupism
+category: concept
+name:
+  ja: シロップ主義
+stages:
+  - from: penacony-1
+    # 段階: penacony-1「黄金時代の物語」でホタルが紹介する（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。書物「スラーダ小百科」（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る。
+    #   「新しい暮らし方」は、HoYoWiki の用語「ピノコニー（地名）」entry 1804 が引くこの節の台詞から
+    text:
+      ja: |
+        ピノコニーのソーダ「スラーダ」が掲げる楽観的な考え方。スラーダを飲むことを新しい暮らし方とし、宇宙の各地に夢を届けることをうたう。
+  - from: penacony-5
+    # 段階: 用語「エディオン」（aideen）の段階にそろえた。出どころは HoYoWiki の用語「ピノコニー（地名）」entry 1804
+    text:
+      ja: |
+        夢追い人エディオンが打ち立てた。
+related: [soulglad, aideen-park, soulglad-company]

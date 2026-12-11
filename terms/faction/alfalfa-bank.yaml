@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Alfalfa Bank（HoYoWiki の書物「『ルーサン銀行保険パッケージ紹介チラシ』」 entry 2443 の英語版）
+id: alfalfa-bank
+category: faction
+name:
+  ja: ルーサン銀行
+stages:
+  - from: penacony-1
+    # 段階: 書物「いくつかのニュースリリース」「『ルーサン銀行保険パッケージ紹介チラシ』」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物は黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの銀行。保険も売っている。
+related: [penacony, dreamscape]

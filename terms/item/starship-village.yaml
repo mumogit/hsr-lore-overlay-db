@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Starship Village（HoYoWiki の書物「『マシーンタウン』創作日誌」 entry 2462 の英語版）。書物「ドリームリーフ旅行ガイド19.0」entry 2606 では Clockie's Big Adventure: Starshipville
+# 要確認: 英語名。書物によって Starship Village と Starshipville の2通りがある。id は先に手に入る書物の形にした。別名の段階。書物「ドリームリーフ旅行ガイド19.0」が手に入る場所を確かめられないので、章の最後の段階にした
+id: starship-village
+category: item
+name:
+  ja: スターシップタウン
+aliases:
+  ja:
+    - text: クロックボーイの大冒険：スターシップタウン
+      from: penacony-5
+stages:
+  - from: penacony-2
+    # 段階: 書物「『マシーンタウン』創作日誌」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物はクラークフィルムランドで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        クラークフィルムのクロックボーイの映画の一つで、名作に数えられる。
+related: [clockie, clock-studios, mecha-town, clockie-cyber-town]

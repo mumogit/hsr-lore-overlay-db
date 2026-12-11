@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Blue Hour（HoYoWiki の書物「『記憶域ミームの被害者リストの一部』」 entry 2292 の英語版。書物「『ブルースの夜』のチラシ」entry 2290、書物 entry 2460（英語の題 Watchmaker Investigation Record）も同じ）
+# 要確認: 別名。日本語では「ブルーの刻」「ブルースの刻」とも書かれ、英語版ではどれも Blue Hour なので、同じ場所とみて別名にした
+id: blue-hour
+category: place
+name:
+  ja: ブルーアワーの刻
+aliases:
+  ja:
+    - text: ブルースの刻
+      from: penacony-2
+    - text: ブルーの刻
+      from: penacony-4
+stages:
+  - from: penacony-1
+    # 段階: 書物「『記憶域ミームの被害者リストの一部』」「『ブルースの夜』のチラシ」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物はドリームボーダーと黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの夢境の一つ。ロマンチックな雰囲気で知られ、恋人たちが訪れる。
+  - from: penacony-5
+    # 段階: 用語「十二の刻」（twelve-moments）の段階にそろえた
+    text:
+      ja: |
+        十二の刻の一つ。
+related: [dreamscape, penacony, memory-zone-meme]

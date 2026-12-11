@@ -8,6 +8,7 @@ name:
 aliases:
   ja:
     - 星辰ノ刻
+    - 星々の刻   # ピノコニーの書物（wikiwiki「本棚/ピノコニー」のローカルの写し）での表記。英語版はどれも Moment of Stars
 stages:
   - from: penacony-5
     # 段階: ピノコニーの書物（『ドリームメーカーアーカイブ』など。wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。

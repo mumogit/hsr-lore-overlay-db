@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Midnight（HoYoWiki の書物「VIPスケジュールプラン参考用」 entry 2742 の英語版。書物「折り紙大学怪奇現象募集スレ」entry 2450 も同じ）
+id: moment-of-midnight
+category: place
+name:
+  ja: 子夜の刻
+stages:
+  - from: penacony-2
+    # 段階: 書物「折り紙大学怪奇現象募集スレ」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物はクラークフィルムランドで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの夢境の一つ。幽霊がさまようとうわさされる。
+  - from: penacony-5
+    # 段階: 用語「十二の刻」（twelve-moments）の段階にそろえた。夢の起点は書物「VIPスケジュールプラン参考用」（wikiwiki「本棚/ピノコニー」のローカルの写し）から（手に入る場所は確かめられない）
+    text:
+      ja: |
+        十二の刻の一つで、夢の起点とされる。
+related: [dreamscape, penacony]

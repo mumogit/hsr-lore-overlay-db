@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clockwork（HoYoWiki の項目「クロックトリック」entry 2802 の英語版。書物「『ちびっ子ハヌの大作戦』」entry 2276 も同じ）
+id: clockwork
+category: concept
+name:
+  ja: クロックトリック
+stages:
+  - from: penacony-1
+    # 段階: penacony-1「優しさという名の夜」でクロックボーイが開拓者に教える（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。時間のことは書物「『ちびっ子ハヌの大作戦』」（wikiwiki「本棚/ピノコニー」のローカルの写し）から
+    text:
+      ja: |
+        クロックボーイの不思議な力。文字盤の針を動かして人の気持ちを変えられ、時間を戻すこともできるとされる。
+related: [clockie, clockie-plaza, trailblazer]

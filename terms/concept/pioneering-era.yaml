@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pioneering Era（HoYoWiki の書物「『クロックボーイ：熱砂の大冒険』に関する審査意見」 entry 2457 の英語版。書物「折り紙大学怪奇現象募集スレ」entry 2450 も同じ）
+id: pioneering-era
+category: concept
+name:
+  ja: 夢境開拓時代
+stages:
+  - from: penacony-2
+    # 段階: 書物「『クロックボーイ：熱砂の大冒険』に関する審査意見」「折り紙大学怪奇現象募集スレ」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物はクラークフィルムランドで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの夢境の荒野が切り開かれていった昔の時代。
+  - from: penacony-3
+    # 段階: 用語「夢追い人」（dreamchasers）の段階にそろえた。出どころは書物「『クロックボーイ：熱砂の大冒険』に関する審査意見」
+    text:
+      ja: |
+        夢追い人が開拓をになった時代で、夢追い人どうしの争いも多かったとされる。
+related: [dreamscape, penacony]

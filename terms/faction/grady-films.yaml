@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Grady Films（HoYoWiki の書物「『銀幕の衝撃波』第280期」 entry 2283 の英語版。書物「『ニッケルシアター特別上映：スリルナイト』」entry 2280 では Grady Films' Nickodeum Cinemas）
+id: grady-films
+category: faction
+name:
+  ja: グレイディ・シネマズ
+aliases:
+  ja:
+    - グレイディ社
+stages:
+  - from: penacony-1
+    # 段階: 書物「『ニッケルシアター特別上映：スリルナイト』」「『銀幕の衝撃波』第280期」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物は黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの映画会社。映画館のニッケルシアターを傘下に持ち、夢の泡の映画も作る。
+related: [penacony, himemia-films, dream-bubble]
