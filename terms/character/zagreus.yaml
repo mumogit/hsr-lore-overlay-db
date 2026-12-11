@@ -7,7 +7,6 @@ name:
 aliases:
   ja:
     - 「飛翔する幣」
-    - 貧者と凡人の神
 stages:
   - from: amphoreus-1
     # 名前は「ザグレウスの手」として 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で出る
@@ -26,4 +25,4 @@ stages:
       ja: |
         モネータになりすましたことがある。「ザグレウスの手」は、死んだザグレウスの
         体の一部を、人が作り変えたものである。
-related: [cipher, dolos, three-titans-of-calamity, titan-trickery, mnestia, hand-of-zagreus]
+related: [cipher, dolos, three-titans-of-calamity, titan-trickery, mnestia]
