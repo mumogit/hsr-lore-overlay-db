@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
 # 英語の公式名: Amphoreus（HoYoWiki 英語版の地名の項目 entry 3385）
 # 名前が初めて出るのは第三章の penacony-5「目覚めたすべての人たち」。
-# 第三章の調査で「第四章の用語」としたので、第四章の用語として書いた
+# 第四章の舞台なので、第四章の用語として書いた
 id: amphoreus
 category: place
 name:
