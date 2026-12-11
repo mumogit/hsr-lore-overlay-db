@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Troops of the Learned（HoYoWiki の書物「要薬分剤」entry 1386 の英語版）
+# 要確認: 段階。冒険クエスト「トッド・ライオットの学術研究：青嚢観察」が遊べる段階は確かめられていない（用語「博識学会」の段階にそろえた）
+id: troops-of-the-learned
+category: faction
+name:
+  ja: 博学士軍団
+stages:
+  - from: interlude-herta
+    # 段階: 書物「要薬分剤」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。書物は冒険クエスト「トッド・ライオットの学術研究：青嚢観察」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し、HoYoWiki entry 1386 の日本語版の入手方法）。
+    #   本文が前提にしている用語「博識学会」（intelligentsia-guild）の段階にそろえた
+    text:
+      ja: |
+        博識学会の一団。昔、丹鼎司を学術訪問した。
+related: [intelligentsia-guild, alchemy-commission]

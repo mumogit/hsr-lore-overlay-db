@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Goldhammer Residence（HoYoWiki の書物「金槌屋形安全規制」entry 5433 の英語版）
+# 要確認: 本文。書物は花火が推理ゲームのために作ったものとされ、屋形が本当にあるかは書かれていない。段階。同行クエストが penacony-1 のクリア後に遊べるので penacony-1 にしたが、次の段階にすべきか
+id: goldhammer-residence
+category: place
+name:
+  ja: 金槌屋形
+stages:
+  - from: penacony-1
+    # 段階: 書物「金槌屋形安全規制」（wikiwiki「本棚/収録なし」のローカルの写し）と、同行クエスト「仮面幻想曲」#8（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。
+    #   同行クエストは penacony-1 の最後の節「誰が殺した…」のクリアで遊べるので、penacony-1 に置いた
+    text:
+      ja: |
+        花火の屋形の名。出入りには顔認識を通る決まりがあるとされる。
+related: [sparkle, masked-fools, black-swan, sampo]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Treaty of Harmony（HoYoWiki の書物「『仙舟通鑑』拾遺」entry 821 の英語版）
+id: treaty-of-harmony
+category: item
+name:
+  ja: 睦音合議
+stages:
+  - from: luofu-1
+    # 段階: 書物「『仙舟通鑑』拾遺」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。書物は太卜司・星槎海中枢・長楽天で手に入る（HoYoWiki entry 821 の日本語版の入手方法）。それらが開く luofu-1 に置いた
+    text:
+      ja: |
+        各仙舟が合同で起草した取り決め。不法の追及や信賞必罰などを定めた。
+related: [xianzhou-alliance, xianzhou-alliance-declaration, gekiheki]

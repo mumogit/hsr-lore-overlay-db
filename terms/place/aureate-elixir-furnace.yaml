@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aureate Elixir Furnace（HoYoWiki の書物「雲騎軍より十王司に引き渡した重罪人リスト」entry 1684、アチーブメント「衆秘探奇」entry 872 の英語版）
+id: aureate-elixir-furnace
+category: place
+name:
+  ja: 太真丹室
+stages:
+  - from: luofu-2
+    # 段階: luofu-2「金鼎に霊樹、窮地に梼杌」の目標に出る（wikiwiki「第二章」のローカルの写し）。
+    #   書物「雲騎軍より十王司に引き渡した重罪人リスト」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        丹鼎司の奥にある丹室。
+related: [alchemy-commission, disciples-of-sanctus-medicus, dan-shu]

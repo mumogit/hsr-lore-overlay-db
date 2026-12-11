@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Belobog Cadet School（HoYoWiki の書物「セーバルの履歴書」entry 5417・「ジェパードの履歴書」entry 5420 の英語版）
+id: belobog-cadet-school
+category: faction
+name:
+  ja: ベロブルグ士官学校
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「ボランティアガイド履歴書」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。書物はイベント「冬城博物珍奇簿」（Ver.1.1）のあと、ベロブルグ歴史文化博物館で読める（同じ写しの説明）。
+    #   用語「ベロブルグ歴史文化博物館」（belobog-history-and-culture-museum）と同じく、第一章の最後の段階に置いた。
+    #   用語「ペラ」（pela）の本文も jarilo-vi-2 で「士官学校」に触れる。ペラのキャラクターストーリー（wikiwiki「ペラ」のローカルの写し）にも出る
+    text:
+      ja: |
+        ベロブルグの士官学校。社工学院や社会科学部があり、セーバルやジェパードが卒業した。
+related: [belobog, serval, gepard, pela]

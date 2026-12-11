@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sableclaw Pack（HoYoWiki の書物「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986、敵「狼兵・玄爪」entry 2983 の英語版）
+# 要確認: 段階。敵「狼兵・玄爪」が本編でいつ出るかを確かめていない
+id: sableclaw-pack
+category: faction
+name:
+  ja: 玄爪猟群
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の神策府で手に入るが（wikiwiki「本棚/書物の入手方法」のローカルの写し）、Ver.2.4 以降に足された書物とみられるので interlude-luofu-2 に置いた。
+    #   敵「狼兵・玄爪」の説明（wikiwiki「アーカイブ/敵対種」のローカルの写し）にも出る
+    text:
+      ja: |
+        歩離人の猟群の一つで、傭兵として働く。鋭い嗅覚と身を隠す技に長ける。
+related: [pack, borisin]

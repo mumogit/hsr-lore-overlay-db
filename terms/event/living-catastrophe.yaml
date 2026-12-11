@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Living Catastrophe（HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版）
+id: living-catastrophe
+category: event
+name:
+  ja: 生劫
+stages:
+  - from: luofu-3
+    # 段階: 書物「『帝弓足跡歌』注釈」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。長楽天の三余書肆で買える）と「羅浮古代紋様の拓本に対する考察」に出る。
+    #   本文が前提にしている用語「三劫」（three-sufferings）の段階にそろえた
+    text:
+      ja: |
+        三劫のうち最初の時代。長命種となった仙舟人の人口が増えすぎ、内乱が続いたとされる。
+related: [three-sufferings, gekiheki, kappu, kichu, long-life-species]
+match:
+  mode: strict   # 名前が2文字以下

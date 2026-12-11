@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「『仙舟通鑑』拾遺」entry 821・「魔陰の身の考証」entry 1576 の英語版では小文字の「the coarse」
+# 要確認: 英語名。英語版ではふつうの言葉の「the coarse」で、決まった名前か分からない。id はローマ字にした
+id: kappu
+category: title
+name:
+  ja: 褐夫
+stages:
+  - from: luofu-1
+    # 段階: 書物「『仙舟通鑑』拾遺」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は太卜司・星槎海中枢・長楽天で手に入る（HoYoWiki entry 821 の日本語版の入手方法）。それらが開く luofu-1 に置いた。
+    #   書物「魔陰の身の考証」「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟の古い内乱の時代に、富も力も持たなかった多くの仙舟人の呼び名。権力を握る耆宿や貴冑と争った。
+related: [kishuku, kichu, gekiheki, xianzhou-natives]
+match:
+  mode: strict   # 名前が2文字以下

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Arma Correctional Group（HoYoWiki の書物「アハマ鉄窓グループ求人案内」entry 2987 の英語版）
+id: arma-correctional-group
+category: faction
+name:
+  ja: アハマ鉄窓グループ
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「アハマ鉄窓グループ求人案内」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は幽囚獄で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。幽囚獄が開く interlude-luofu-2 に置いた。
+    #   Ver.2.4 のアチーブメントや消耗品（wikiwiki のローカルの写し）にも出る
+    text:
+      ja: |
+        幽囚獄の中で囚人たちが営む集団。囚人を仲間に誘い、自分たちの品物を作って扱う。
+related: [shackling-prison, ten-lords-commission]

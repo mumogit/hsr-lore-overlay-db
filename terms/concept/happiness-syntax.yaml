@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Happiness Syntax（HoYoWiki の書物「満願のカルテ」entry 4940 の英語版）
+id: happiness-syntax
+category: concept
+name:
+  ja: 幸福文法
+stages:
+  - from: planarcadia-3
+    # 段階: 本編の planarcadia-3「笑い声が私たちの言葉なら」と火花の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に出る。症状は書物「満願のカルテ」（wikiwiki「本棚/収録なし」のローカルの写し）から
+    text:
+      ja: |
+        満願の症状に付けられた仮の名。他人の欲望を言い当て、言葉にしている間、相手に強い幻覚を見せて理性を失わせる。
+related: [fulwish, sparxie]

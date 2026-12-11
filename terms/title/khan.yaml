@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Khan（HoYoWiki の書物「『帰正本末』序文」entry 2989 の英語版「Hosing Khan」、「強きを尊ぶ：歩離文化の考察と弁明」entry 2988 の英語版「Geliko Khan」）
+id: khan
+category: title
+name:
+  ja: 可汗
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「『帰正本末』序文」「強きを尊ぶ：歩離文化の考察と弁明」「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。前の2冊は幽囚獄で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。幽囚獄が開く interlude-luofu-2 に置いた
+    text:
+      ja: |
+        歩離人の猟群の首領が名乗る称号。
+related: [pack, borisin, rhinohound-pack]
+match:
+  mode: strict   # 名前が2文字以下

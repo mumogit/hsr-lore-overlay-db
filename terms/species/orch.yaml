@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: orch（HoYoWiki の書物「オルクの履歴書」entry 5493・「一般教養読本：あなたはどこから来たのか？」entry 4939 の英語版）
+# 要確認: 段階。書物やぽんぽこ通信の記事が読める段階を確かめられないので、第五章の最後の段階に置いた
+id: orch
+category: species
+name:
+  ja: オルク
+stages:
+  - from: planarcadia-8
+    # 段階: 書物「オルクの履歴書」（wikiwiki「本棚/収録なし」のローカルの写し。ぽんぽこ通信の記事）と、書物「一般教養読本：あなたはどこから来たのか？」（wikiwiki「本棚/二相楽園」のローカルの写し）、ぽんぽこ通信の投稿（wikiwiki「ぽんぽこ通信」のローカルの写し）に出る
+    text:
+      ja: |
+        二相楽園に住む幻造種の種族の一つ。
+related: [imagenae, ploo, moonlull, lightpaw]
