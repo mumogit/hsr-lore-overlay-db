@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: As I've Written（HoYoWiki の「紡がれた物語」entry 3654・entry 4993 の英語版）
+id: as-ive-written
+category: item
+name:
+  ja: 紡がれた物語
+stages:
+  - from: amphoreus-6
+    # 段階: amphoreus-6「英雄は死ぬまでに」で、開拓者がページを裂く場面に初めて出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        開拓者が持つ物語の書。書き込んだりページを裂いたりして、物語の中の出来事に働きかけられる。
+  - from: amphoreus-7
+    # 段階: amphoreus-7「長き夜に再び大地へ」（同じ写し）
+    text:
+      ja: |
+        「記憶」の力で作られた情報端末で、大墓のセプターシステムの鍵にもなる。
+  - from: amphoreus-8
+    # 段階: 次元界オーナメント「永遠の地オンパロス」の物語（wikiwiki「遺物/次元界オーナメント/永遠の地オンパロス」のローカルの写しと、HoYoWiki entry 4068 の日英）と、amphoreus-8「明日は昨日に」（同じ写し）
+    text:
+      ja: |
+        その1章が「永遠の1ページ」である。
+related: [eternal-page, cyrene, trailblazer, amphoreus]
+match:
+  ocr: false   # ふつうの言葉（紡がれた物語）と重なる

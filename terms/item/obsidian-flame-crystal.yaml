@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: obsidian flame crystal（HoYoWiki の遺物「溶岩で鍛造する火匠」entry 150 の英語版。小文字で書かれる）
+# 要確認: 英語名。小文字で書かれ、決まった名前か分からない
+id: obsidian-flame-crystal
+category: item
+name:
+  ja: 黒曜炎晶
+stages:
+  - from: luofu-3
+    # 段階: 遺物「溶岩で鍛造する火匠」の物語（wikiwiki「遺物/溶岩で鍛造する火」のローカルの写しと、HoYoWiki entry 150 の日英）にだけ出る。侵蝕トンネル・野焔の路（仙舟「羅浮」／廻星港）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        火山のふもとで見つかる、珍しい黒い結晶。磨いてレンズにすると、激しい火花もかすかな影にしか見えなくなる。火匠のゴーグルに使われた。
+related: [firesmith, warforge]

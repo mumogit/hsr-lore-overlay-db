@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lisalit（HoYoWiki の遺物「灰燼を燃やし尽くす大公」entry 1601 の英語版「planet Lisalit」）
+id: lisalit
+category: place
+name:
+  ja: リサリット星
+stages:
+  - from: luofu-3
+    # 段階: 遺物「灰燼を燃やし尽くす大公」の物語（wikiwiki「遺物/灰燼を燃やし尽くす大公」のローカルの写しと、HoYoWiki entry 1601 の日英）にだけ出る。侵蝕トンネル・幽冥の路（仙舟「羅浮」／綏園）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        冥火大公に歴史と文化を焼き尽くされたとされる星。
+related: [duke-inferno, annihilation-gang]

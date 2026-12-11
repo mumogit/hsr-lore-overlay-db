@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。英語版では「seven primary schools of thought」と書かれ、決まった名前か分からない。id はローマ字にした。段階。用語「七賢人」（seven-sages）は書物で amphoreus-3 に置いた。そろえるかどうか
+id: nanadai-gakuha
+category: faction
+name:
+  ja: 七大学派
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki「遺物/次元界オーナメント/深慮に浸る巨樹」のローカルの写しと、HoYoWiki entry 3565 の日英）にだけ出る。次元界オーナメント（階差宇宙・止まぬ紛争）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        神悟の樹庭の思想の主流をなす7つの学派。それぞれを七賢人が率い、学派の間に上下はない。
+related: [seven-sages, grove-of-epiphany, venerationists, nousporists, nodist-school]

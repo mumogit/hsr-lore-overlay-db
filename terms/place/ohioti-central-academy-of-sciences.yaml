@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ohioti Central Academy of Sciences（HoYoWiki の遺物「知識の海に溺れる学者」entry 3161 の英語版）
+id: ohioti-central-academy-of-sciences
+category: place
+name:
+  ja: オハイティ中央総合アカデミー
+stages:
+  - from: interlude-luofu-3
+    # 段階: 遺物「知識の海に溺れる学者」の物語（wikiwiki「遺物/知識の海に溺れる学者」のローカルの写しと、HoYoWiki entry 3161 の日英）にだけ出る。侵蝕トンネル・迷識の路（羅浮／幽囚獄）。幽囚獄に入るのは羅浮の幕間（interlude-luofu-2）なので、その章の最後の段階
+    text:
+      ja: |
+        エネルギー研究部をもつアカデミー。天才クラブの#7柏環の研究室がある。
+related: [bohdan, klein, lambda, genius-society]

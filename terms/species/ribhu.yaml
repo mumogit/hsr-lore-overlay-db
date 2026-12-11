@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。次元界オーナメント「劫火と蓮灯の鋳煉宮」entry 2651 の英語版では「Disatta」、遺物「神業を探求する名匠」entry 5344 の英語版では「Ribhu」で、そろっていない。id は新しいほう（Ribhu）にした。段階。用語「仙舟「朱明」」（interlude-luofu-2）・「焔輪鋳煉宮」（interlude-luofu-3）より早い。そろえるなら interlude-luofu-3
+id: ribhu
+category: species
+name:
+  ja: 梨菩
+aliases:
+  ja:
+    - 梨菩一族
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「劫火と蓮灯の鋳煉宮」の物語（wikiwiki「遺物/次元界オーナメント/劫火と蓮灯の鋳煉宮」のローカルの写しと、HoYoWiki entry 2651 の日英）に出る（遺物だけに出る）。次元界オーナメント（階差宇宙・永遠の喜劇）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）。
+    #   遺物「神業を探求する名匠」の物語（wikiwiki「遺物/神業を探求する名匠」のローカルの写しと、HoYoWiki entry 5344 の日英）（planarcadia-8）にも出る
+    text:
+      ja: |
+        仙舟「朱明」の焔輪鋳煉宮と偽陽のあいだを行き来する、ずんぐりとたくましい星民。強い重力の中でも生き、生まれつきの職人として朱明の盟友とされる。
+related: [xianzhou-zhuming, flamewheel-forge, furnace-master]
+match:
+  mode: strict   # 名前が2文字以下

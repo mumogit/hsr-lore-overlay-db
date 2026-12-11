@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: An Eternal Page（HoYoWiki の楽曲「永遠の1ページ」entry 4128 と、次元界オーナメント「永遠の地オンパロス」entry 4068 の英語版）
+id: eternal-page
+category: place
+name:
+  ja: 永遠の1ページ
+aliases:
+  ja:
+    - 「歳月の彼方」
+stages:
+  - from: amphoreus-8
+    # 段階: amphoreus-8「明日は昨日に」で入り、キュレネが作ったことが明かされる（wikiwiki「開拓行路/オンパロス」のローカルの写し）。
+    #   次元界オーナメント「永遠の地オンパロス」の物語（wikiwiki「遺物/次元界オーナメント/永遠の地オンパロス」のローカルの写しと、HoYoWiki entry 4068 の日英）にも出る。遺物は第一章の最後の段階から手に入るが、正体は本編で明かされる段階に置いた
+    text:
+      ja: |
+        『紡がれた物語』の1章で、美しい瞬間のまま時が止まった庭。キュレネの「記憶」でできており、オンパロスの3千万回の輪廻の記憶が眠るとされる。
+related: [as-ive-written, cyrene, amphoreus, eternal-recurrence]

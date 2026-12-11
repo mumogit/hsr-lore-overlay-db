@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nousporists（HoYoWiki のキャラクター「アナイクス」entry 3561 の英語版の台詞と、書物「サーシスの二元性について」entry 3629 の英語版。次元界オーナメント「深慮に浸る巨樹」entry 3565 の英語版では「The Nousporist」）
+id: nousporists
+category: faction
+name:
+  ja: 知種学派
+stages:
+  - from: amphoreus-2
+    # 段階: 本編の amphoreus-2「記憶よ、熱き霧に包まれて」#5 の会話に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、その段階に置いた。
+    #   学派の説明は、次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 3565 の日英）から
+    text:
+      ja: |
+        神悟の樹庭の学派の一つで、いちばん新しい。「最初の学者」の魂の教えを継ぎ、生命と物質の転じ方や昇華を論じる。
+related: [grove-of-epiphany, nanadai-gakuha, seven-sages]

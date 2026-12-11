@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wastelander（HoYoWiki の遺物「荒地で盗みを働く廃土客」entry 148 の英語版「Wastelander of Banditry Desert」。次元界オーナメント「盗賊公国タリア」entry 143 の英語版では小文字の「wastelanders」）
+id: wastelander
+category: faction
+name:
+  ja: 廃土客
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「盗賊公国タリア」の物語（wikiwiki「遺物/次元界オーナメント/盗賊公国タリア」のローカルの写しと、HoYoWiki entry 143 の日英）と、階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）に出る。階差宇宙は「模擬宇宙・第三世界」のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階に置いた（用語「第IX機関」と同じ考え）。
+    #   遺物「荒地で盗みを働く廃土客」の物語（wikiwiki「遺物/荒地で盗みを働く廃土客」のローカルの写しと、HoYoWiki entry 148 の日英）にも出る
+    text:
+      ja: |
+        タリアで生きる命知らずの流れ者たち。廃材から道具や武具をこしらえ、地下の闘技場で戦う。
+related: [talia, nailscrap-town, sensory-technology]

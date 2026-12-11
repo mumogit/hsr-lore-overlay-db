@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Furnace Master（HoYoWiki の遺物「神業を探求する名匠」entry 5344 と、次元界オーナメント「劫火と蓮灯の鋳煉宮」entry 2651 の英語版）
+# 要確認: 段階。書物が手に入る段階を確かめていない。育成素材「逐星の矢」（HoYoWiki entry 386）の説明にも「仙舟の匠の頭「百冶」」として出るので、もっと早い段階になるかもしれない
+id: furnace-master
+category: title
+name:
+  ja: 百冶
+stages:
+  - from: luofu-3
+    # 段階: 羅浮の書物（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写しの、金人巷の店の案内）に「伝説の「百冶」応星」として出る。
+    #   金人巷に行ける luofu-3 に置いた（用語「金人巷」（aurum-alley）と同じ段階）
+    text:
+      ja: |
+        仙舟の職人の頭に与えられる称号。応星がこの称号をもっていた。
+  - from: interlude-luofu-2
+    # 段階: 用語「仙舟「朱明」」（xianzhou-zhuming）と同じ段階。中身は次元界オーナメント「劫火と蓮灯の鋳煉宮」の物語（wikiwiki「遺物/次元界オーナメント/劫火と蓮灯の鋳煉宮」のローカルの写しと、HoYoWiki entry 2651 の日英）から
+    text:
+      ja: |
+        仙舟「朱明」の工造司の位で、朱明の将軍は代々この位をもつ。
+related: [xianzhou-zhuming, huaiyan, blade, flamewheel-forge]
+match:
+  mode: strict   # 名前が2文字以下

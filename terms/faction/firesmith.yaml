@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Firesmith（HoYoWiki の遺物「溶岩で鍛造する火匠」entry 150 の英語版「Firesmith clan」）
+id: firesmith
+category: faction
+name:
+  ja: 火匠
+aliases:
+  ja:
+    - 火匠一族
+stages:
+  - from: luofu-3
+    # 段階: 遺物「溶岩で鍛造する火匠」の物語（wikiwiki「遺物/溶岩で鍛造する火」のローカルの写しと、HoYoWiki entry 150 の日英）にだけ出る。侵蝕トンネル・野焔の路（仙舟「羅浮」／廻星港）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        神兵の武器を鍛える一族。戦争洪炉で、反物質レギオンの兵や武器を鍛えるとされる。
+related: [warforge, antimatter-legion, destruction, obsidian-flame-crystal]
+match:
+  mode: strict   # 名前が2文字以下
