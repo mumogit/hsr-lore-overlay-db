@@ -3,6 +3,10 @@ id: memory-zone
 category: place
 name:
   ja: 記憶域
+aliases:
+  ja:
+    - text: 原始の記憶域
+      from: penacony-3   # ファミリーの夢境の外に広がる、手の入っていない記憶域の呼び方。開拓クエスト「小さな町の奇人」（penacony-3。wikiwiki「第三章」のローカルの写し）と書物「「夢の主」からの返信」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る
 stages:
   - from: penacony-1
     text:

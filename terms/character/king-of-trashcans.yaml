@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: King of Trashcans（HoYoWiki の書物『往日の美しき夢外伝』entry 2594 の英語版）
+# 要確認: 同じもの。サンポの夢の泡に出る「ゴミキング」タルタロフ（英語版は Garbage King）と同じものかは確かめられないので、ここには書物の『クロックボーイ』外伝のゴミの王だけを書いた
+id: king-of-trashcans
+category: character
+name:
+  ja: ゴミキング
+stages:
+  - from: penacony-5
+    # 段階: 書物『往日の美しき夢外伝』（wikiwiki「本棚/ピノコニー」のローカルの写し）とイベント『クロックボーイ：往日の美しき夢』（Ver.2.2）から。用語「クロックボーイ」（clockie）の penacony-5 と同じ段階
+    text:
+      ja: |
+        『クロックボーイ』の外伝に出てくる、忘れられたゴミの王。
+related: [clockie, boss-stone]
