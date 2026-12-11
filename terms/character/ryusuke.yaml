@@ -16,6 +16,12 @@ stages:
     text:
       ja: |
         姫子が父として知る隆介は、絶滅大君の帰寂が成り代わった姿である。
-related: [himeko, graphia-academy, asat-pramad, roan, starblazer]
+  - from: planarcadia-8
+    # 書物『栄への手紙』（HoYoWiki entry 10695）の中身から。物語が始まる前の身の上。書物が出る段階を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        かつては商船に乗って星々を旅し、グラフィエ一族の血に呪いをかけた者の行方を
+        追っていた。
+related: [himeko, graphia-academy, asat-pramad, roan, starblazer, letter-to-roan, graphia-family]
 match:
   mode: strict   # 2文字の固有の名前
