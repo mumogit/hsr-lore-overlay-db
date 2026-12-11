@@ -10,7 +10,7 @@ aliases:
     - ぽんぽこ通信雑誌社
 stages:
   - from: planarcadia-1
-    # planarcadia-1 で名前が出る（wikiwiki「開拓行路/二相楽園」のローカルの写し。開発用の調査の「そのほかの名前」）。
+    # planarcadia-1 で名前が出る（wikiwiki「開拓行路/二相楽園」のローカルの写し）。
     #   たぬきの記者のことは、本棚「ぽんぽこ通信」の記事（wikiwiki のローカルの写し）と書物（entry 4890）から
     text:
       ja: |

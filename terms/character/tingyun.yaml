@@ -6,7 +6,7 @@ name:
 aliases:
   ja:
     - text: 帰忘の流離人
-      from: penacony-5   # penacony-5「生き残った者の名は不幸」で出る姿（調査の案）
+      from: penacony-5   # penacony-5「生き残った者の名は不幸」で出る姿（wikiwiki「開拓行路/ピノコニー」のローカルの写し。名前は HoYoWiki の遊べるキャラクターの項目 entry 3151）
 stages:
   - from: luofu-1
     text:

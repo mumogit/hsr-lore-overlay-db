@@ -6,7 +6,7 @@ name:
 aliases:
   ja:
     - text: マダム・ヘルタ
-      from: amphoreus-1   # HoYoWiki のキャラクター名。amphoreus-1「魔女の科学的余剰」（調査の案）
+      from: amphoreus-1   # HoYoWiki のキャラクター名。amphoreus-1「魔女の科学的余剰」（wikiwiki「開拓行路/オンパロス」のローカルの写し）
 stages:
   - from: herta-space-station
     text:

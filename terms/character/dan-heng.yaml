@@ -6,9 +6,9 @@ name:
 aliases:
   ja:
     - text: 丹恒・飲月
-      from: luofu-2   # 持明族の本来の姿。luofu-2 で明かされる（調査の案）
+      from: luofu-2   # 持明族の本来の姿。luofu-2 で明かされる（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）
     - text: 丹恒・騰荒
-      from: amphoreus-7   # 「大地」の神権を継いだ姿。amphoreus-7「大地よ、万物の苦を背負え」（調査の案）
+      from: amphoreus-7   # 「大地」の神権を継いだ姿。amphoreus-7「大地よ、万物の苦を背負え」（wikiwiki「開拓行路/オンパロス」のローカルの写し。名前は HoYoWiki の遊べるキャラクターの項目 entry 3957）
 stages:
   - from: herta-space-station
     text:

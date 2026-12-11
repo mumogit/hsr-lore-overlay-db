@@ -6,7 +6,7 @@ name:
   ja: 山の民
 stages:
   - from: amphoreus-1
-    # 調査リストでは名前が出るのは amphoreus-7 だが、amphoreus-1 の地図の説明（HoYoWiki 英語版 entry 3385 の
+    # 開拓行路で名前が出るのは amphoreus-7（wikiwiki「開拓行路/オンパロス」のローカルの写し）だが、amphoreus-1 の地図の説明（HoYoWiki 英語版 entry 3385 の
     # ハートヌスの鍛冶屋とクレムノスの石切り場）に出る
     # 要確認: 日本語の地図の説明で「山の民」の語が amphoreus-1 で出るか
     text:
