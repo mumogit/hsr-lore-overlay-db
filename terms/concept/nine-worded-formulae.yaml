@@ -6,7 +6,7 @@ name:
   ja: 九字算法
 stages:
   - from: herta-space-station
-    # 段階: 調査で見た、この名前に触れる用語「リルタ」（aiden）の本文の段階にそろえた。HoYoWiki の entry 989 の日英から
+    # 段階: この名前に触れる用語「リルタ」（aiden）の本文の段階にそろえた。HoYoWiki の entry 989 の日英から
     text:
       ja: |
         天才クラブの#22リルタが作った算法。代数学と幾何学に取って代わり、今も自然法則を表すのに使われているという。

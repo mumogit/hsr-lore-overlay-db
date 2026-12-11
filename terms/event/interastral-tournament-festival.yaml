@@ -6,7 +6,7 @@ name:
   ja: 星間決勝フェスティバル
 stages:
   - from: interlude-jarilo-vi
-    # 段階: 調査で見た、この名前に触れる用語「エーテル戦線」（aetherium-wars）の本文の段階にそろえた
+    # 段階: この名前に触れる用語「エーテル戦線」（aetherium-wars）の本文の段階にそろえた
     text:
       ja: |
         ゲーム「エーテル戦線」の大会。

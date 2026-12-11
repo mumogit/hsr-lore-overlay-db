@@ -6,7 +6,7 @@ name:
   ja: ペガーナ
 stages:
   - from: herta-space-station
-    # 段階: 調査で見た、この名前に触れる用語「開拓暦」（trailblaze-calendar）の本文の段階にそろえた
+    # 段階: この名前に触れる用語「開拓暦」（trailblaze-calendar）の本文の段階にそろえた
     text:
       ja: |
         「開拓」の星神アキヴィリの故郷とされる、孤独な世界。星穹列車が使う開拓暦は、ペガーナの暦だと言われる。

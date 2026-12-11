@@ -6,7 +6,7 @@ name:
   ja: 治安官
 stages:
   - from: planarcadia-1
-    # 段階: 調査で見た、この名前に触れる用語「超常現象管理局」（department-of-aberration-defense）の本文の段階にそろえた。機関の日本語名は HoYoWiki の書物「幻造師管理法」entry 4895 の日本語版から
+    # 段階: この名前に触れる用語「超常現象管理局」（department-of-aberration-defense）の本文の段階にそろえた。機関の日本語名は HoYoWiki の書物「幻造師管理法」entry 4895 の日本語版から
     text:
       ja: |
         二相楽園の超常現象管理局に属する役人。

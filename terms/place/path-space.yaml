@@ -6,7 +6,7 @@ name:
   ja: 運命の狭間
 stages:
   - from: jarilo-vi-2
-    # 段階: 調査で見た、この名前に触れる用語「建創者の炎槍」（kensosha-no-enso）の本文の段階にそろえた
+    # 段階: この名前に触れる用語「建創者の炎槍」（kensosha-no-enso）の本文の段階にそろえた
     text:
       ja: |
         開拓者が建創者の炎槍を手にする所。

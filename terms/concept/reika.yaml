@@ -7,7 +7,7 @@ name:
   ja: 霊火
 stages:
   - from: herta-space-station
-    # 段階: 調査で見た、この名前に触れる用語「ハラルド・パンチ」（harald-punch）の本文の段階にそろえた。HoYoWiki の素材「燃素」entry 563 の日本語版から
+    # 段階: この名前に触れる用語「ハラルド・パンチ」（harald-punch）の本文の段階にそろえた。HoYoWiki の素材「燃素」entry 563 の日本語版から
     text:
       ja: |
         微粒子「燃素」からできるとされる火。

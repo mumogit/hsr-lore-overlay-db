@@ -7,7 +7,7 @@ name:
   ja: 厄龍
 stages:
   - from: luofu-3
-    # 段階: 調査で見た、この名前に触れる用語「龍化妙法」（transmutation-arcanum）の本文の段階にそろえた
+    # 段階: この名前に触れる用語「龍化妙法」（transmutation-arcanum）の本文の段階にそろえた
     text:
       ja: |
         丹楓が龍化妙法で生み出したもの。

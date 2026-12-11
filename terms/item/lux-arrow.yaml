@@ -6,7 +6,7 @@ name:
   ja: 帝弓の光矢
 stages:
   - from: interlude-luofu-3
-    # 段階: 調査で見た、この名前に触れる用語「瞰雲鏡」（cloudpeer-telescope）の本文の段階にそろえた。HoYoWiki の entry 810 の日英から
+    # 段階: この名前に触れる用語「瞰雲鏡」（cloudpeer-telescope）の本文の段階にそろえた。HoYoWiki の entry 810 の日英から
     text:
       ja: |
         帝弓の司命が放つ矢。仙舟の瞰雲鏡が、その痕跡をとらえる。
