@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: cash-spewer（HoYoWiki のアチーブメント「君との思い出」entry 873 と書物「折り紙大学図書館司書日誌」entry 3236 の英語版。小文字のふつうの言い方）
+id: cash-spewer
+category: item
+name:
+  ja: マネーギフター
+stages:
+  - from: penacony-1
+    # 段階: 隠しクエスト「詰まったマネーギフター」（Ver.2.0、黄金の刻。wikiwiki「隠しクエスト/ピノコニー」のローカルの写し）とアチーブメント「オーディ経済学」（Ver.2.0）に出る。
+    #   黄金の刻が開く penacony-1 に置いた。書物「折り紙大学図書館司書日誌」（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る
+    text:
+      ja: |
+        ピノコニーの夢境の道ばたにある、お金を出す機械。
+related: [golden-hour, dreamscape]

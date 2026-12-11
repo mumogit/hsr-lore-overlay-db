@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Oak Cake Rolls（HoYoWiki の消耗品「オークロール」entry 2210 の英語版）
+id: oak-cake-rolls
+category: item
+name:
+  ja: オークロール
+stages:
+  - from: penacony-1
+    # 段階: 開拓クエスト「黄金時代の物語」（penacony-1。wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。売り場は消耗品の文（wikiwiki「消耗品(アイテム)」のローカルの写しと HoYoWiki entry 2210）。
+    #   書物『彩の夢学園祭特集号』（抜粋）（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る
+    text:
+      ja: |
+        ピノコニーで売られている、オークの木に似せたロールケーキ。味はありふれているとされる。黄金の刻のクロックレストランで買える。
+related: [golden-hour, penacony]

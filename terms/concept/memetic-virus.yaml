@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: memetic virus（HoYoWiki の書物「「バナーネモンキー」ミームウイルス事故報告書」entry 3227 の英語版。小文字のふつうの言い方）
+id: memetic-virus
+category: concept
+name:
+  ja: ミームウイルス
+stages:
+  - from: jarilo-vi-1
+    # 段階: 冒険クエスト「人非木石・その1」（宇宙ステーション「ヘルタ」。「刃の切っ先をずっと待つ彼女」のクリアで始まる。wikiwiki「冒険クエスト/宇宙ステーション「ヘルタ」」のローカルの写し）に出る
+    text:
+      ja: |
+        ミームの一種で、ウイルスのように人や物に取りついて広がる。奇物に取りつくこともある。
+  - from: interlude-penacony
+    # 段階: 開拓クエスト「バナ悪非道・忍義なき戦い」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）と、書物「「バナーネモンキー」ミームウイルス事故報告書」（wikiwiki「本棚/ピノコニー」のローカルの写し）から
+    text:
+      ja: |
+        ピノコニーの夢境で広まった「バナーネモンキー」もその一つ。
+related: [curio, asta, herta-space-station]

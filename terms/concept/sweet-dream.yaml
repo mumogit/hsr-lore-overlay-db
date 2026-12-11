@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版では小文字の「sweet dream(s)」（書物 entry 2742・2454 など）で出て、決まった名前か分からない。id はこの英語の形にした
+id: sweet-dream
+category: concept
+name:
+  ja: 美しい夢
+stages:
+  - from: penacony-1
+    # 段階: 開拓クエスト「北風の子守唄」（penacony-1。wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。書物「クラウディアの素材帳」（wikiwiki「本棚/ピノコニー」のローカルの写し）ほか多くの書物にも出る
+    text:
+      ja: |
+        ファミリーが作ったピノコニーの夢境を、楽しい夢の世界としてたたえる言い方。
+  - from: penacony-3
+    # 段階: 開拓クエスト「小さな町の奇人」（penacony-3。wikiwiki「第三章」のローカルの写し）から
+    text:
+      ja: |
+        その外に広がる手つかずの記憶域を、ファミリーは「悪夢」と呼ぶ。
+related: [the-family, dreamscape, penacony, memory-zone]
+match:
+  ocr: false   # ふつうの言葉（美しい夢）と重なる

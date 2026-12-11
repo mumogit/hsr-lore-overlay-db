@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Primordial Dreamscape art（HoYoWiki の書物『ピノコニー芸術史』抜粋 entry 3238 の英語版）
+# 要確認: 段階。書物『ピノコニー芸術史』抜粋が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: primordial-dreamscape-art
+category: concept
+name:
+  ja: 原初夢境芸術
+stages:
+  - from: penacony-5
+    # 段階: 書物『ピノコニー芸術史』抜粋（wikiwiki「本棚/ピノコニー」のローカルの写し）にだけ出る。書物が手に入る場所を確かめられないので、第三章の最後の段階に置いた
+    text:
+      ja: |
+        ピノコニーの夢境に芸術が根づき始めたころの、どこにでもある素朴な絵。今はラクガキの原型とされる。
+related: [penacony, dreamscape, dreamweaver]

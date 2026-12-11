@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版で確かめられない。id はローマ字にした。段階。書物「宴の星コレクションカード」のこの人の頁が手に入る冒険クエスト「銀河のスター」の段階を確かめられないので、章の最後の段階に置いた
+id: mefun-iris
+category: character
+name:
+  ja: メーフン・アイリス
+stages:
+  - from: penacony-5
+    # 段階: 書物「宴の星コレクションカード」（wikiwiki「本棚/ピノコニー」のローカルの写し）と、依頼「魂震える悪夢」の文（wikiwiki「依頼」のローカルの写しと HoYoWiki の「ピノコニー（地名）」entry 1804）に出る。
+    #   どちらも出る段階を確かめられないので、第三章の最後の段階に置いた
+    text:
+      ja: |
+        ピノコニーを治めるファミリーのアイリス家の当主。
+related: [iris-family, the-family, five-lineages]

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamweaver Project（HoYoWiki の書物『ドリームメーカーアーカイブ』entry 2603 の英語版）
+# 要確認: 段階。書物『ドリームメーカーアーカイブ』が手に入る冒険クエスト「ドリームポエム」が遊べる段階を確かめられないので、章の最後の段階に置いた
+id: dreamweaver-project
+category: concept
+name:
+  ja: ドリームメイクプロジェクト
+stages:
+  - from: penacony-5
+    # 段階: 書物『ドリームメーカーアーカイブ』（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物は冒険クエスト「ドリームポエム」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。
+    #   クエストが遊べる段階を確かめられないので、第三章の最後の段階に置いた。ほかの書物（「容疑者リスト」など）にも出る
+    text:
+      ja: |
+        ピノコニーの夢境を築くための計画。銀河の各地から人材が集まり、そのドリームメーカーたちはカタルス家のもとで夢境を建てた。
+related: [dreamweaver, nightingale-family, glaux, dreamscape]

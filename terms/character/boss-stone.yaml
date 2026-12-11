@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Boss Stone（HoYoWiki の書物『往日の美しき夢外伝』entry 2594 の英語版）
+id: boss-stone
+category: character
+name:
+  ja: ボス・ストーン
+stages:
+  - from: penacony-1
+    # 段階: 開拓クエスト「優しさという名の夜」（penacony-1。wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。書物『ちびっ子ハヌの大作戦』『往日の美しき夢外伝』など（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る
+    text:
+      ja: |
+        クロックボーイの物語に出てくる悪役。太ったワニで、ドリームタウンをねらっている。
+related: [clockie, golden-hour]

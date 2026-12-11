@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: dream device（HoYoWiki の書物「ジョヴァンナの業務日誌」entry 2294 と『ルーサン銀行保険パッケージ紹介チラシ』entry 2443 の英語版。小文字のふつうの言い方）
+# 要確認: 同じもの。ホテルの客室で夢に入る装置なので、用語「ドリームプール」（dreampool）の別の呼び方かもしれない。そうなら作らずに別名にする手もある
+id: dream-device
+category: item
+name:
+  ja: ドリームマシン
+stages:
+  - from: penacony-1
+    # 段階: 書物「ジョヴァンナの業務日誌」『ルーサン銀行保険パッケージ紹介チラシ』（wikiwiki「本棚/ピノコニー」のローカルの写し）にだけ出る。チラシは黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。黄金の刻が開く penacony-1 に置いた
+    text:
+      ja: |
+        ホテル・レバリーの客室にある、夢に入るための装置。
+related: [dreampool, the-reverie]
+match:
+  ocr: false   # ふつうの言葉（ドリームマシン）と重なる
