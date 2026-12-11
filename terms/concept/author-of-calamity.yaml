@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Author of Calamity（HoYoWiki の書物『覗密集』entry 823 の英語版「The Authors of Calamity」。「Plagues Author」などの形でも出る）
+id: author-of-calamity
+category: concept
+name:
+  ja: 禍祖
+stages:
+  - from: luofu-1
+    # 段階: 書物『覗密集』（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。本編の luofu-1「蝮に鴆鳥、万寿迢迢」（wikiwiki「第二章」のローカルの写し）にも「寿瘟禍祖」の形で出る。用語「星神」（aeon）の luofu-1 の本文も「寿瘟禍祖」に触れる
+    text:
+      ja: |
+        仙舟の太卜司が星神を分ける3つの呼び名の一つ。あらゆる災いの元で、避けなければ滅びを招く星神をいう。薬師（寿瘟禍祖）、ナヌーク、タイズルス（螟蝗禍祖）がこれにあたる。
+related: [aeon, yaoshi, nanook, tayzzyronth, arbiter]
+match:
+  mode: strict   # 名前が2文字以下

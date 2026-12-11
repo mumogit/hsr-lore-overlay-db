@@ -3,6 +3,9 @@ id: amber-era
 category: concept
 name:
   ja: 琥珀紀
+aliases:
+  ja:
+    - 琥珀暦   # 書物の年の書き方（「琥珀暦2158紀」。wikiwiki「本棚/ピノコニー」のローカルの写し。HoYoWiki の英語版では琥珀紀と同じ AE）
 stages:
   - from: jarilo-vi-1
     # 段階: スターピースカンパニーの解説が、この段階で琥珀紀に触れているのにそろえた

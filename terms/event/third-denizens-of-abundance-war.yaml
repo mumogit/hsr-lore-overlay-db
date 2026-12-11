@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Third Denizens of Abundance War（HoYoWiki の書物「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986・「強きを尊ぶ：歩離文化の考察と弁明」entry 2988 の英語版）
+id: third-denizens-of-abundance-war
+category: event
+name:
+  ja: 第三次豊穣戦争
+stages:
+  - from: luofu-3
+    # 段階: 書物「「薬王秘伝」の起源探求及び誤謬」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。丹鼎司で手に入る）に出るが、本文が前提にしている用語「豊穣の民」（denizens-of-abundance）の段階にそろえた。
+    #   ほかに書物「仙舟同盟快遊冊子」（金人巷）、「強きを尊ぶ：歩離文化の考察と弁明」「曜青新兵一般教養マニュアル：歩離猟群概説」「仙舟「羅浮」演武典礼案内」にも出る
+    text:
+      ja: |
+        仙舟同盟と豊穣の民の、3度目の大きな戦争。
+  - from: interlude-luofu-3
+    # 段階: 本文が前提にしている用語「豊穣戦争」（denizens-of-abundance-war）・「仙舟「方壺」」（xianzhou-fanghu）の段階にそろえた。出どころは書物「仙舟同盟快遊冊子」
+    text:
+      ja: |
+        仙舟「方壺」が大きな損害を受けた。
+related: [denizens-of-abundance, xianzhou-alliance, cloud-knights]

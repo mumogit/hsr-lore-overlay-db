@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sparxie Virus（HoYoWiki の書物「「火花ウイルス」の症例と治療方針」entry 5498 の英語版）
+# 要確認: 本文。うつり方は書物（開拓クエスト「月満ちる時に神はなし」で読める）から書いたので、planarcadia-1 で書いてよいか
+id: sparxie-virus
+category: concept
+name:
+  ja: 火花ウイルス
+stages:
+  - from: planarcadia-1
+    # 段階: 本編の planarcadia-1「阿呆船での医療トラブル」「ライバー女子の慎ましやかな魅力」に出る（wikiwiki「開拓行路/二相楽園」のローカルの写し）。
+    #   うつり方は書物「「火花ウイルス」の症例と治療方針」（wikiwiki「本棚/収録なし」のローカルの写し）から
+    text:
+      ja: |
+        人の自己認識を少しずつ火花に書き換えていくミームウイルス。文字・音・絵などを通してうつる。
+related: [sparxie, graphia-academy, department-of-aberration-defense]

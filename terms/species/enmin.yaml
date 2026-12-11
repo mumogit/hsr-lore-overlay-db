@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。英語版では「the sea-people of Thalassa」（書物「紛失星槎名録」entry 5411）、「locals」（書物「猟剣日記：赤棘」entry 2991）と訳が分かれ、決まった名前か分からない。id はローマ字にした
+id: enmin
+category: species
+name:
+  ja: 淵民
+stages:
+  - from: luofu-3
+    # 段階: 書物「紛失星槎名録」（wikiwiki「本棚/収録なし」のローカルの写し。同行クエスト「霜刃一試し」で手に入る。luofu-1）と「猟剣日記：赤棘」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。Ver.2.4 からの書物）に出る。
+    #   本文が前提にしている用語「タラサ」（thalassa）・「伊須磨州」（insumousu）の段階にそろえた
+    text:
+      ja: |
+        タラサの住民の呼び名。伊須磨州にも住む。
+related: [thalassa, insumousu]
+match:
+  mode: strict   # 名前が2文字以下

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sweetsand Startoad（HoYoWiki の書物「珠守り人の通信石碑」entry 1265 の英語版）
+id: sweetsand-startoad
+category: species
+name:
+  ja: スイートサンドガエル
+stages:
+  - from: luofu-2
+    # 段階: 書物「珠守り人の通信石碑」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた
+    text:
+      ja: |
+        外の世界から持ち込まれたカエル。直接の害はないが、外来の種として扱われる。
+related: [scalegorge-waterscape, realm-keeping-commission]

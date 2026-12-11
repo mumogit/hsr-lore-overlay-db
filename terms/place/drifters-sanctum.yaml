@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Drifters Sanctum（HoYoWiki の書物「大毫の日記」entry 822 と「紛失星槎名録」entry 5411 の英語版）
+id: drifters-sanctum
+category: place
+name:
+  ja: 閑雲天
+stages:
+  - from: luofu-1
+    # 段階: 書物「大毫の日記」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）、「紛失星槎名録」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。「大毫の日記」は長楽天の地衡司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        羅浮の洞天の一つ。人の住む街がある。
+related: [delves, xianzhou-luofu, realm-keeping-commission]

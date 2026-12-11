@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329・「『仙舟通鑑』拾遺」entry 821 の英語版では小文字の「nobles」
+# 要確認: 英語名。英語版ではふつうの言葉の「nobles」で、決まった名前か分からない。id はローマ字にした
+id: kichu
+category: title
+name:
+  ja: 貴冑
+stages:
+  - from: luofu-1
+    # 段階: 書物「『仙舟通鑑』拾遺」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は太卜司・星槎海中枢・長楽天で手に入る（HoYoWiki entry 821 の日本語版の入手方法）。それらが開く luofu-1 に置いた。
+    #   書物「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟の古い時代に、資源と権力を握っていた階級の呼び名。
+related: [kappu, kishuku, gekiheki, xianzhou-natives]
+match:
+  mode: strict   # 名前が2文字以下

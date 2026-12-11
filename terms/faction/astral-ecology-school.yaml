@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Astral Ecology School（HoYoWiki の書物「寒食、歳陽と冤罪：禁火の日に対する民俗考察」entry 1585 と「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版）
+# 要確認: 段階。書物「ヘルタの手稿」（宇宙ステーション「ヘルタ」で手に入る）や羅浮の書物のほうが早いが、用語「博識学会」の段階にそろえた
+id: astral-ecology-school
+category: faction
+name:
+  ja: 星空生態学派
+stages:
+  - from: interlude-herta
+    # 段階: 書物「寒食、歳陽と冤罪：禁火の日に対する民俗考察」「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物「ヘルタの手稿」（wikiwiki「本棚/宇宙ステーション「ヘルタ」/ヘルタの手稿」のローカルの写し）にも出る。用語「博識学会」（intelligentsia-guild）の段階にそろえた
+    text:
+      ja: |
+        博識学会の学派の一つ。宇宙をひとつの大きな生態系とみて、宇宙に棲む生き物を研究する。
+related: [intelligentsia-guild, erudition]

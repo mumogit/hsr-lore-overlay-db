@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interstellar Energy War（HoYoWiki の階差宇宙の奇物「血錦の徽章」entry 1517 の英語版。書物「折り紙大学図書館司書日誌」entry 3236 の英語版では Energy Wars）
+# 要確認: 名前。書物では本の題『エネルギー戦争新聞摘要』の中に「エネルギー戦争」として出るだけで、ほかのページの多くは「星間エネルギー戦争」と書くので、こちらを名前にし「エネルギー戦争」を別名にした
+id: interstellar-energy-war
+category: event
+name:
+  ja: 星間エネルギー戦争
+aliases:
+  ja:
+    - エネルギー戦争
+stages:
+  - from: jarilo-vi-2
+    # 段階: 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）に出る。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
+    #   第一章の最後の段階に置いた（用語「ボフダン」（bohdan）と同じ）。書物「折り紙大学図書館司書日誌」（wikiwiki「本棚/ピノコニー」のローカルの写し）、姫子のキャラクターストーリーにも出る
+    text:
+      ja: |
+        銀河の「第二次繁栄」（血錦時代）のあとに起きた、大災厄とされるほどの戦争。
+related: [first-prosperity, amber-era]

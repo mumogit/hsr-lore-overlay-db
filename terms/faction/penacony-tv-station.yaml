@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Penacony TV Station（HoYoWiki の書物「いくつかのニュースリリース」entry 2282 と、イベント「ナイトメアテレビ局」entry 2131 の英語版）
+id: penacony-tv-station
+category: faction
+name:
+  ja: ピノコニーテレビ局
+stages:
+  - from: penacony-1
+    # 段階: 書物「いくつかのニュースリリース」（wikiwiki「本棚/ピノコニー」のローカルの写し）（黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し））と、イベント「ナイトメアテレビ局」（Ver.2.0。参加の条件は penacony-1 の最後の節のクリア。HoYoWiki entry 2131）に出る。
+    #   本部は wikiwiki「隠しクエスト/ピノコニー」のローカルの写しから
+    text:
+      ja: |
+        ピノコニーのテレビ局。夢境のニュースや特別番組を流す。黄金の刻に本部がある。
+related: [penacony, dreamscape, golden-hour]

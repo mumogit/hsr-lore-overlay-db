@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clockie and Captain Revolver（HoYoWiki の書物『クロックボーイとキャプテン・リボルバー』entry 2602 の英語版）
+# 要確認: 段階。書物「クロックボーイとキャプテン・リボルバー」が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: clockie-and-captain-revolver
+category: item
+name:
+  ja: クロックボーイとキャプテン・リボルバー
+stages:
+  - from: penacony-5
+    # 段階: 書物『クロックボーイとキャプテン・リボルバー』（wikiwiki「本棚/ピノコニー」のローカルの写し）にだけ出る（wikiwiki「年表」のローカルの写しにも名前がある）。書物が手に入る場所は入手方法の写しで空欄
+    text:
+      ja: |
+        『クロックボーイ』の名作映画の一つ。クロックボーイと、頭がリボルバー拳銃のキャプテン・リボルバーが出る。
+related: [clockie, clock-studios, origami-bird]

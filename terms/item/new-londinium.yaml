@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: New Londinium（HoYoWiki の書物「スターピースカンパニー羅浮駐在オフィスからの届出」entry 3016 の英語版）
+id: new-londinium
+category: item
+name:
+  ja: ニューロンテネオン号
+aliases:
+  ja:
+    - ニューロンデネオン号
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「ニューロンテネオン号貨物検査報告書」「輸送船ニューロンテネオン号の航海日誌」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「スターピースカンパニー羅浮駐在オフィスからの届出」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）にだけ出る。
+    #   航海日誌は幽囚獄で手に入り（wikiwiki「本棚/書物の入手方法」のローカルの写し）、どれも Ver.2.4 以降に足された書物とみられる。幽囚獄が開く interlude-luofu-2 に置いた
+    text:
+      ja: |
+        スターピースカンパニーの物流輸送部の輸送船。
+related: [interastral-peace-corporation, intelligentsia-guild, xianzhou-luofu]

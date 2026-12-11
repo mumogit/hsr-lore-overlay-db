@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: List of Archenemies（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+id: list-of-archenemies
+category: item
+name:
+  ja: 大敵名簿
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」そのもの（wikiwiki「本棚/仙舟「羅浮」(2)/大敵名簿」のローカルの写し）。書物は長楽天の神策府の巻物棚で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。神策府が開く luofu-1 に置いた。
+    #   書物「歳陽祓い指導手帳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。綏園）にも名前が出る
+    text:
+      ja: |
+        神策府にある公文書。仙舟の敵となる勢力を、種族や勢力ごとに記録している。
+related: [seat-of-divine-foresight, xianzhou-alliance, lord-ravager]

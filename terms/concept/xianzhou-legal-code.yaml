@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Xianzhou Legal Code（HoYoWiki の書物「処分されなかった筆記」entry 1267 と「要薬分剤」entry 1386 の英語版）
+id: xianzhou-legal-code
+category: concept
+name:
+  ja: 仙舟律
+stages:
+  - from: luofu-2
+    # 段階: 書物「要薬分剤」「処分されなかった筆記」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた。書物「不赦十悪詳細解釈」「雲騎軍より十王司に引き渡した重罪人リスト」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）と、刃・寒鴉のボイス（wikiwiki「刃」「寒鴉」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟の法。民間で作ってはならない薬などを定め、最も重い罪を「十悪」とする。
+related: [xianzhou-alliance, ten-lords-commission, judge]

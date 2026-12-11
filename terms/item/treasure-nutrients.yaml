@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: treasure nutrients（英語版では小文字。HoYoWiki の書物「薬王秘伝・証拠物集」entry 1578 の英語版。店の「宝餌堂」は NutriTreasures〈NPC の康図 entry 1172〉）
+# 要確認: 英語名。英語版では小文字の言い回しで、決まった名前か分からない
+id: treasure-nutrients
+category: item
+name:
+  ja: 宝餌
+stages:
+  - from: luofu-1
+    # 段階: 書物「瞑想忘却療法：健康と長寿、永遠に！」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に「宝餌堂の健康食料」と出る。書物は長楽天の宝餌堂で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟で、体を養うために口にする薬や食べ物。長楽天には宝餌を扱う店「宝餌堂」がある。
+  - from: luofu-2
+    # 段階: 書物「薬王秘伝・証拠物集冊」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は開拓クエストの途中と長楽天・丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        薬王秘伝の信者も、修行のために服用する。
+related: [exalting-sanctum, disciples-of-sanctus-medicus, alchemy-commission]
+match:
+  mode: strict   # 名前が2文字以下

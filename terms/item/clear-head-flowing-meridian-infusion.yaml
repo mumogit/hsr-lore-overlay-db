@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clear-Head Flowing-Meridian Infusion（HoYoWiki の書物「要薬分剤」entry 1386 の英語版）
+id: clear-head-flowing-meridian-infusion
+category: item
+name:
+  ja: 還神通気散
+stages:
+  - from: luofu-2
+    # 段階: 書物「要薬分剤」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は冒険クエスト「トッド・ライオットの学術研究：青嚢観察」の中で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。冒険クエスト「トッド・ライオットの学術研究」は、wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写しで luofu-2（重楼を遮りし百丈の雲樹）の欄に載るので luofu-2 に置いた
+    text:
+      ja: |
+        仙舟の丹薬の処方。恐れや驚きなど、激しい情緒の乱れを鎮める。
+  - from: interlude-luofu-2
+    # 段階: 用語「歩離人」（borisin）の段階にそろえた。出どころは書物「要薬分剤」
+    text:
+      ja: |
+        歩離人の出すフェロモンが起こす恐れを抑えるため、雲騎軍が歩離人と戦うときに欠かせない。
+related: [alchemy-commission, cloud-knights]

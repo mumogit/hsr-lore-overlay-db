@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chiseltooth Pack（HoYoWiki の書物「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986・「強きを尊ぶ：歩離文化の考察と弁明」entry 2988 の英語版）
+id: chiseltooth-pack
+category: faction
+name:
+  ja: 鑿歯猟群
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「強きを尊ぶ：歩離文化の考察と弁明」「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。「強きを尊ぶ」は幽囚獄で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。幽囚獄が開く interlude-luofu-2 に置いた
+    text:
+      ja: |
+        歩離人の猟群の一つ。戦いよりも遺伝子祈祷術に長け、歩離人の獣や武器のひな型の多くを作る。
+related: [pack, borisin]

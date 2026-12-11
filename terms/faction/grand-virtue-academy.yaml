@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Grand Virtue Academy（HoYoWiki の書物「歩離人民謡集」entry 1692・「強きを尊ぶ：歩離文化の考察と弁明」entry 2988 の英語版）
+id: grand-virtue-academy
+category: faction
+name:
+  ja: 善宏学宮
+stages:
+  - from: interlude-luofu-1
+    # 段階: 書物「歩離人民謡集」「『帰正本末』序文」「強きを尊ぶ：歩離文化の考察と弁明」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。いちばん早い「歩離人民謡集」は綏園で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。綏園が開く interlude-luofu-1 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の学府。文化人類学科がある。
+related: [xianzhou-luofu, xianzhou-natives]

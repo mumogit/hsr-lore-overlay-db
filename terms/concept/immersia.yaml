@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: immersia（英語版では小文字。HoYoWiki の書物「仙舟同盟快遊冊子」entry 1580 と「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版）
+id: immersia
+category: concept
+name:
+  ja: 幻戯
+stages:
+  - from: luofu-1
+    # 段階: 書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）などに出る。書物は長楽天の三余書肆で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        胡蝶の幻境の作品のこと。また、その芸術の分野。
+related: [butterfly-immersia, foxian]
+match:
+  mode: strict   # 名前が2文字以下

@@ -4,12 +4,21 @@ id: idrila
 category: character
 name:
   ja: イドリラ
+aliases:
+  ja:
+    - text: 妙見天君
+      from: luofu-1   # 仙舟での呼び名。書物「『覗密集』」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写しと、HoYoWiki entry 823）に出る。書物は太卜司で手に入る
 stages:
   - from: herta-space-station
     # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
     text:
       ja: |
         「純美」の運命を司る星神。
+  - from: luofu-1
+    # 段階: 書物「『覗密集』」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写しと、HoYoWiki entry 823）から。書物は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        仙舟では「妙見天君」と呼ばれる。
   - from: penacony-3
     # 段階: 純美の騎士団の penacony-3 の本文（「イドリラの死を信じていない」）にそろえた。
     #       出典はアルジェンティ・純美の騎士団のアーカイブ

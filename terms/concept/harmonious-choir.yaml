@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Harmonious Choir（HoYoWiki の用語「調和衆弦（現象）」entry 2133 の英語版、敵「「ハルモニア聖歌隊」ディエス・ドミニ」entry 2518 の英語版）
+id: harmonious-choir
+category: concept
+name:
+  ja: ハルモニア聖歌隊
+aliases:
+  ja:
+    - text: ドミニクス
+      from: penacony-3   # この化身の名（「ハルモニア聖歌隊」衆願のドミニクス。HoYoWiki の用語「調和衆弦（現象）」entry 2133）。書物『衆弦万相歌』「ルーサン家からの手紙」（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る
+stages:
+  - from: penacony-1
+    # 段階: penacony-1「黄金時代の物語」でホタルが話す（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        調和セレモニーのとき、ピノコニーに降りてくるとされる「調和」の姿の名。
+  - from: penacony-3
+    # 段階: penacony-3「上昇するすべては一点に集まる」に出る（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。化身の一つであることは HoYoWiki の用語「調和衆弦（現象）」entry 2133 から
+    text:
+      ja: |
+        「調和」の星神シペの化身の一つで、「衆願のドミニクス」とも呼ばれる。ディエス・ドミニの名で姿を現す。
+related: [charmony-festival, harmony, xipe, penacony-grand-theater]

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flaming Catastrophe（HoYoWiki の書物「『帝弓足跡歌』注釈」entry 800 の英語版）
+id: flaming-catastrophe
+category: event
+name:
+  ja: 火劫
+aliases:
+  ja:
+    - 火劫の戦   # 書物「『帝弓足跡歌』注釈」など（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）での呼び方
+    - 火劫の大戦   # 書物（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）での呼び方
+stages:
+  - from: luofu-3
+    # 段階: 書物「『帝弓足跡歌』注釈」「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）などに出る。書物は長楽天で手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「三劫」（three-sufferings）の段階にそろえた
+    text:
+      ja: |
+        三劫の一つ。穹桑の造翼者と視肉が仙舟「羅浮」に迫った戦い。
+related: [three-sufferings, muldrasil, wingweaver, viscorpus]
+match:
+  mode: strict   # 名前が2文字以下

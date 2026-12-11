@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sky-Defenders（HoYoWiki の書物「大敵名簿」entry 1123・「十王司・造翼者ディエリの尋問記録」entry 1690 の英語版）
+id: sky-defenders
+category: concept
+name:
+  ja: 衛天種
+stages:
+  - from: luofu-3
+    # 段階: 書物「大敵名簿」「十王司重罪人名簿」「十王司・造翼者ディエリの尋問記録」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。「大敵名簿」は長楽天の神策府で手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「造翼者」（wingweaver）の段階にそろえた
+    text:
+      ja: |
+        造翼者の身分の一つ。戦士の階級で、軍の権力を握る貴族とされる。
+related: [wingweaver, hymn-singers]

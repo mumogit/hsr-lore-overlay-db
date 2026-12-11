@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Steinway Falcon（HoYoWiki の書物「『夢境旅行ガイド-交通編』」 entry 2287 の英語版。アイテム「「スタインウェイ・ファルコン」高級浮遊車（金）」entry 2089 は Steinway Falcon Luxury Speedster）
+# 要確認: 区分。車のブランドなので item にした（会社として faction にする考えもある）
+id: steinway-falcon
+category: item
+name:
+  ja: スタインウェイ・ファルコン
+stages:
+  - from: penacony-1
+    # 段階: 書物「『夢境観光ガイド-交通編』」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物はホテル・レバリー-現実で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーで買える高級な浮遊車のブランド。
+related: [utopon, dreamscape-tourist-compendium, penacony]

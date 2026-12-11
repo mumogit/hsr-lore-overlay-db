@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Baryon（HoYoWiki の敵の項目 entry 123 の英語版）
+id: baryon
+category: species
+name:
+  ja: バリオン
+stages:
+  - from: herta-space-station
+    # 段階: 敵として宇宙ステーション「ヘルタ」に出る（HoYoWiki の敵の項目 entry 123 の日本語版の出現場所）。中身は wikiwiki「アーカイブ/敵対種」のローカルの写しから。書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        反物質レギオンが、反粒子の対消滅を防ぐために作った、持ち運べる小さなイオントラップ。ヴォイドレンジャーの呼びかけに応じて動く。対になる「反バリオン」もいる。
+related: [antimatter-legion, voidranger, herta-space-station]

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Draught of Draconic Surge（HoYoWiki の書物「薬王秘伝・証拠物集」entry 1578 の英語版）
+id: draught-of-draconic-surge
+category: item
+name:
+  ja: 龍蟠蛟躍
+stages:
+  - from: luofu-1
+    # 段階: 本編の luofu-1「蝮に鴆鳥、万寿迢迢」（wikiwiki「第二章」のローカルの写し。Ver.1.2 で冒険クエストに変わった）に出る
+    text:
+      ja: |
+        飲むと龍の力が身につくとされる薬。薬王秘伝のまわりで出回った。
+  - from: luofu-2
+    # 段階: 書物「薬王秘伝・証拠物集冊」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）から。用語「持明族」（vidyadhara）と、用語「薬王秘伝」（disciples-of-sanctus-medicus）が魔陰の身に触れる段階にそろえた
+    text:
+      ja: |
+        持明族の持明髄を人の体に入れて働かせる薬で、わざと魔陰の身を起こさせる。解毒の薬はない。
+related: [disciples-of-sanctus-medicus, dan-shu, mara]

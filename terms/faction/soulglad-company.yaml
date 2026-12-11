@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: SoulGlad（HoYoWiki の書物「いくつかのニュースリリース」 entry 2282 の英語版。会社も飲み物も同じ名で出る）
+# 要確認: 英語名。英語版は会社も飲み物も SoulGlad で、id は飲み物の用語（soulglad）とぶつからないよう soulglad-company にした
+id: soulglad-company
+category: faction
+name:
+  ja: スラーダ社
+stages:
+  - from: penacony-1
+    # 段階: 書物「いくつかのニュースリリース」「『銀幕の衝撃波』第280期」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物は黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。
+    #   本社のことは、HoYoWiki の用語「ピノコニー（地名）」entry 1804 が引く penacony-1「黄金時代の物語」のホタルの台詞から
+    text:
+      ja: |
+        ピノコニーのソーダ「スラーダ」を作る会社。黄金の刻のエディオンパークに、巨大なソーダの瓶の形の本社がある。
+  - from: penacony-5
+    # 段階: 用語「エディオン」（aideen）の段階にそろえた。出どころは書物「いくつかのニュースリリース」
+    text:
+      ja: |
+        創業者は夢追い人エディオン。
+related: [soulglad, aideen-park, golden-hour, syrupism]

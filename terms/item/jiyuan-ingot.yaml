@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Jiyuan Ingot（HoYoWiki の書物「『帝弓足跡歌』注釈」entry 800 の英語版）
+id: jiyuan-ingot
+category: item
+name:
+  ja: 静寂古錠
+stages:
+  - from: luofu-1
+    # 段階: 書物「『帝弓足跡歌』注釈」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の三余書肆で買える（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の民が英雄「帝弓」の遺品を収めて、宇宙へ打ち上げたとされる器。打ち上げの儀式もある。
+  - from: luofu-3
+    # 段階: 用語「穹桑」（muldrasil）の段階にそろえた
+    text:
+      ja: |
+        穹桑の外周の軌道へ打ち上げたとされる。
+related: [ode-to-reignbow-path, xianzhou-alliance]

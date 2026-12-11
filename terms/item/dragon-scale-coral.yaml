@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dragon Scale Coral（HoYoWiki のアイテム「龍鱗珊瑚」entry 1422 の英語版）
+# 要確認: 段階。アイテムの説明は本編・クエストの文ではないが、手に入る場所で段階を決めた
+id: dragon-scale-coral
+category: item
+name:
+  ja: 龍鱗珊瑚
+stages:
+  - from: luofu-2
+    # 段階: 合成素材のアイテム「龍鱗珊瑚」が丹鼎司で買える（wikiwiki「その他(アイテム)」のローカルの写し）。丹鼎司が開く luofu-2 に置いた。
+    #   書物「要薬分剤」（冒険クエスト「トッド・ライオットの学術研究：青嚢観察」で手に入る）・「薬王秘伝・証拠物集」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し・wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        波月古海の底に生える珊瑚の一種。骨格に薬効の強い化合物を多く含み、仙舟の薬の材料になる。
+related: [boyue-guhai, alchemy-commission, vidyadhara]

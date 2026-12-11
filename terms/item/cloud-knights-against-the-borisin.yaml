@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cloud Knights Against the Borisin（HoYoWiki の書物「雲騎と歩離の戦い」entry 815 の英語版）
+id: cloud-knights-against-the-borisin
+category: item
+name:
+  ja: 雲騎と歩離の戦い
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「雲騎と歩離の戦い」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）、「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。書物は星槎海中枢で手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「歩離人」（borisin）の段階にそろえた
+    text:
+      ja: |
+        仙舟でよく知られる狐太鼓の演目。雲騎軍の将軍と歩離人の戦いを語る。
+related: [cloud-knights, borisin, foxian]

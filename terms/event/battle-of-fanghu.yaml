@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Battle of the Fanghu（HoYoWiki の書物「仙舟「羅浮」演武典礼案内」entry 3127 の英語版）
+id: battle-of-fanghu
+category: event
+name:
+  ja: 方壺の戦い
+stages:
+  - from: interlude-luofu-3
+    # 段階: 書物「仙舟「羅浮」演舞典礼案内」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は競鋒艦で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。競鋒艦が開く interlude-luofu-3 に置いた。
+    #   ほかには第五章 planarcadia-1「ライバー女子の慎ましやかな魅力」（wikiwiki「開拓行路/二相楽園」のローカルの写し）と爻光のキャラクターストーリーに出る
+    text:
+      ja: |
+        第三次豊穣戦争の戦いの一つ。
+related: [third-denizens-of-abundance-war, xianzhou-fanghu, denizens-of-abundance-war]

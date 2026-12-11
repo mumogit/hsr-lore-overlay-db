@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: incarnosphere（英語版では小文字。HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版）
+id: incarnosphere
+category: item
+name:
+  ja: 生体星宿
+stages:
+  - from: luofu-3
+    # 段階: 書物「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。冒険クエスト「トッド・ライオットの学術研究」の中で手に入る。luofu-2）にだけ出る。
+    #   本文が前提にしている用語「豊穣の民」（denizens-of-abundance）・「雲上の五騎士」（high-cloud-quintet）の段階にそろえた
+    text:
+      ja: |
+        豊穣の民が戦いで呼び覚ましたもの。雲上の五騎士に打ち砕かれたとされる。
+  - from: interlude-luofu-3
+    # 段階: 用語「仙舟「玉殿」」（xianzhou-yuque）の段階にそろえた。出どころは同じ書物
+    text:
+      ja: |
+        豊穣の民が仙舟「玉殿」に攻めこんだ戦いで使われた。
+related: [denizens-of-abundance, high-cloud-quintet]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Professor Owl（HoYoWiki の NPC「フクロウ先生」entry 3214 と書物『ちびっ子ハヌの大作戦』entry 2276 の英語版）
+id: professor-owl
+category: character
+name:
+  ja: フクロウ先生
+stages:
+  - from: penacony-2
+    # 段階: 書物『ちびっ子ハヌの大作戦』『往日の美しき夢外伝』（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。クラークフィルムランドで売られる消耗品の文（wikiwiki「消耗品(アイテム)」のローカルの写し）にも出るので、
+    #   クラークフィルムランドが開く penacony-2 に置いた
+    text:
+      ja: |
+        クロックボーイの物語に出てくる博学なフクロウ。建築に通じ、折り紙の小鳥たちの師で、ドリームタウンを建てた。
+related: [clockie, clock-studios-theme-park, clock-studios, boss-stone]

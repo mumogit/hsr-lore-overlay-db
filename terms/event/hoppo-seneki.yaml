@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「ジェパードの履歴書」entry 5420 の英語版では小文字の「the military campaign in the north」
+# 要確認: 英語名。英語版ではふつうの言葉で、決まった名前か分からない。id はローマ字にした
+id: hoppo-seneki
+category: event
+name:
+  ja: 北方戦役
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「ボランティアガイド履歴書」（wikiwiki「本棚/収録なし」のローカルの写し）にだけ出る。書物はイベント「冬城博物珍奇簿」（Ver.1.1）のあと、ベロブルグ歴史文化博物館で読める（同じ写しの説明）。
+    #   用語「ベロブルグ歴史文化博物館」（belobog-history-and-culture-museum）と同じく、第一章の最後の段階に置いた
+    text:
+      ja: |
+        ベロブルグの北方での戦役。ジェパードはここで大きな功を挙げ、シルバーメインの戍衛官になった。
+related: [gepard, silvermane-guards, belobog]

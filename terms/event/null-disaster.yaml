@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Null disaster（HoYoWiki の書物「仙舟同盟信仰危機小史」entry 1579 の英語版。書物「魔陰の身の考証」entry 1576 の英語版では時代の名「Age of the Null」）
+# 要確認: 英語名。HoYoWiki の英語版では「the Null disaster」で、disaster が小文字。決まった名前か分からない
+id: null-disaster
+category: event
+name:
+  ja: 空劫の乱
+stages:
+  - from: luofu-3
+    # 段階: 書物「仙舟同盟信仰危機小史」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。金人巷が開く luofu-3 に置いた。書物「魔陰の身の考証」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にも「空劫時代」の形で出る
+    text:
+      ja: |
+        仙舟の「三劫」の時代に起きた乱。魔陰の身が広がり、仙舟人に残っていた薬師への信仰を大きく揺るがした。
+related: [three-sufferings, mara, yaoshi, xianzhou-natives]

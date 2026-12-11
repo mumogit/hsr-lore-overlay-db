@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Petrichor Inn（HoYoWiki の書物「殊俗の民でも学べる生粋な仙舟の諺100句」entry 796 の英語版）
+id: petrichor-inn
+category: place
+name:
+  ja: 浥塵客舎
+stages:
+  - from: luofu-1
+    # 段階: 第二章の「紫府へ謁見、将軍の策定」（luofu-1）で一行の宿として出る（wikiwiki「第二章」のローカルの写し）。書物「軽雨、塵埃を浥す」「殊俗の民でも学べる生粋な仙舟の諺100句」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        星槎海中枢にある老舗の旅館。500年ほど続き、星の外から来た旅人を泊める。
+related: [central-starskiff-haven, starwatcher-avenue, spices-supreme, garden-of-gourmet]

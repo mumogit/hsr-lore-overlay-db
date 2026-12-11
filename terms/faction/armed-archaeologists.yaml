@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Armed Archaeologists（HoYoWiki の模擬宇宙「宇宙の蝗害」entry 1835 などの英語版）
+id: armed-archaeologists
+category: faction
+name:
+  ja: 武装考古学派
+stages:
+  - from: interlude-herta
+    # 段階: ステーションの書物「ヘルタの手稿」（wikiwiki「本棚/宇宙ステーション「ヘルタ」/ヘルタの手稿」のローカルの写し）、模擬宇宙「宇宙の蝗害」「黄金と機械」「不可知域」、スターピースラジオのテキスト、ピノコニーの書物などに出る。
+    #   本文が前提にしている用語「博識学会」（intelligentsia-guild）の段階にそろえた
+    text:
+      ja: |
+        博識学会の学派の一つ。重く武装して、危険な星や遺跡を探って調べる。
+related: [intelligentsia-guild, shokutan-gakuha, herta-space-station]

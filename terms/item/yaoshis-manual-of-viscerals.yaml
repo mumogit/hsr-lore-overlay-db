@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yaoshi's Manual of Viscerals（HoYoWiki の書物「仙舟医典略述」entry 1577 と「観頤台公文書取り寄せ記録」entry 5415 の英語版）
+id: yaoshis-manual-of-viscerals
+category: item
+name:
+  ja: 薬師五臓経
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「観頤台公文書取り寄せ記録」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。「仙舟医典略述」は丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        神降時代のあと、寿瘟禍祖をひそかにあがめる者が書いた医学書。薬師の信仰にもとづく医学を初めて体系立てたもので、薬王秘伝の始まりとされる。原本の多くは失われ、残った部分を集めた版が出ている。
+related: [yaoshi, disciples-of-sanctus-medicus, alchemy-commission, scripture-of-yellow-pneuma-yang-essence]

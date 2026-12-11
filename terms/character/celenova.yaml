@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Celenova（HoYoWiki の書物「大敵名簿」entry 1123 と、絶滅大君（人物）entry 983 の英語版）
+id: celenova
+category: character
+name:
+  ja: 星嘯
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」(2)/大敵名簿」のローカルの写し）に出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        絶滅大君の一人。ナヌークの先鋒の将軍で、ナヌークに最もよく用いられる。その部隊は銀河中に散らばる。
+related: [lord-ravager, nanook, antimatter-legion]
+match:
+  mode: strict   # 名前が2文字以下

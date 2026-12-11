@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Old Mettle（HoYoWiki の書物「猟剣日記：赤棘」entry 2991 と、雲璃 entry 2642 の英語版）
+id: old-mettle
+category: item
+name:
+  ja: 剣ちゃん
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「猟剣日記：赤棘」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。Ver.2.4 からの書物（星槎海中枢で手に入る。wikiwiki「本棚/書物の入手方法」のローカルの写し）。用語「雲璃」（yunli）と同じ段階。雲璃のキャラクターストーリー（HoYoWiki entry 2642）にも出る
+    text:
+      ja: |
+        雲璃が自分の大剣を呼ぶ名。刃先を鍛えていない熔鉄の剣の胚（熔鉄剣骸）。
+related: [yunli, xianzhou-zhuming]

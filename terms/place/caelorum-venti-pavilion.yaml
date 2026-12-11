@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Caelorum Venti Pavilion（HoYoWiki の書物「仙舟同盟快遊冊子」entry 1580 の英語版）
+id: caelorum-venti-pavilion
+category: place
+name:
+  ja: 天風閣
+stages:
+  - from: interlude-luofu-3
+    # 段階: 書物「仙舟同盟快遊冊子」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「天風君」（caelorum-venti）の段階にそろえた
+    text:
+      ja: |
+        仙舟「曜青」の広寒洞天にある宮閣。先代の天風君が忌み物の砦獣「百腕」を倒したことを記念して建てられた。
+related: [xianzhou-yaoqing, caelorum-venti, delves]

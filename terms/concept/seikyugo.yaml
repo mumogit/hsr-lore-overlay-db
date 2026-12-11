@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986 の英語版では「the Verdantia tongue」、遺物「奔狼の都藍王朝」entry 2650 の英語版では「the vernacular of The Old Verdant Home」
+# 要確認: 英語名。英語版では言い方がそろわず、決まった名前か分からない。id はローマ字にした
+id: seikyugo
+category: concept
+name:
+  ja: 青丘語
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。Ver.2.4 以降の書物とみられる）と、遺物「奔狼の都藍王朝」の物語（wikiwiki「遺物/次元界オーナメント/奔狼の都藍王朝」のローカルの写し）に出る。
+    #   本文が前提にしている用語「青丘」（old-verdant-home）・「歩離人」（borisin）の段階にそろえた
+    text:
+      ja: |
+        青丘の狐族の言葉。「歩離」はこの言葉で「狼」を意味するとされる。
+related: [old-verdant-home, foxian, borisin]

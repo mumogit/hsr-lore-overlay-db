@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: revitalization pellet（HoYoWiki の書物「仙舟医典略述」entry 1577 の英語版。霊砂のキャラクターストーリー entry 2948 の英語版も同じ。小文字で書かれる）
+# 要確認: 英語名。HoYoWiki の英語版では小文字の「revitalization pellet」で、決まった名前か分からない
+id: revitalization-pellet
+category: item
+name:
+  ja: 回生丹
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は丹鼎司の医者市場で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた。霊砂のキャラクターストーリー（wikiwiki「アーカイブ/キャラクター/霊砂」のローカルの写し）にも出る
+    text:
+      ja: |
+        長命種の傷が自然に治る力を強める丹薬。今も使われる軍用の丹方の一つ。
+related: [alchemy-commission, long-life-species, achievements-in-alchemy, cloud-knights]

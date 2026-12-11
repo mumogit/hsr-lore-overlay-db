@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Protecting Starskiff Haven（HoYoWiki の書物「星槎海を守ろう」entry 814 と「仙舟風物誌」entry 819 の英語版）
+# 要確認: 名前。wikiwiki のローカルの写しでは作品名が「星槎海を守る」、HoYoWiki の日本語版（entry 814・819）では「星槎海を守ろう」。一覧の名前のままにし、もう一方を別名にした
+id: protecting-starskiff-haven
+category: item
+name:
+  ja: 星槎海を守る
+aliases:
+  ja:
+    - 星槎海を守ろう
+stages:
+  - from: luofu-1
+    # 段階: 書物「星槎海を守ろう」（動画の台本）と「仙舟風物誌」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。「星槎海を守ろう」は長楽天の地衡司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        地衡司の宣伝局が作ったドキュメンタリー動画。地衡司の仕事を紹介する。
+related: [realm-keeping-commission, central-starskiff-haven, aigaians]

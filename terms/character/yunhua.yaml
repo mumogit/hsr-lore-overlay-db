@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yunhua（HoYoWiki の書物「羅浮若木災異の始末に関する考察・摘要」entry 1695 と、霊砂 entry 2948 の英語版）
+id: yunhua
+category: character
+name:
+  ja: 雲華
+stages:
+  - from: luofu-2
+    # 段階: 書物「丹鼎司官報の一部」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の前の長。
+  - from: interlude-luofu-2
+    # 段階: 用語「霊砂」（lingsha）の段階にそろえた。出どころは霊砂のキャラクターストーリー（HoYoWiki entry 2948）
+    text:
+      ja: |
+        霊砂の師にあたる。
+related: [alchemy-commission, xianzhou-luofu]
+match:
+  mode: strict   # 名前が2文字以下

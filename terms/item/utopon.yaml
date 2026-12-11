@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Utopon（HoYoWiki の書物「『夢境旅行ガイド-交通編』」 entry 2287 の英語版。アイテム「「ウートペン」一輪浮遊車」entry 2091 は Utopon Unicycler）
+id: utopon
+category: item
+name:
+  ja: ウートペン
+stages:
+  - from: penacony-1
+    # 段階: 書物「『夢境観光ガイド-交通編』」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物はホテル・レバリー-現実で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの夢境を走る一輪の乗り物。管楽器をかたどった形で、自動で動く。街角に止まっている車を借りられる「ウートシェア」というサービスもある。
+  - from: penacony-4
+    # 段階: 用語「ルーサン家」（alfalfa-family）の段階にそろえた。出どころは同じ書物
+    text:
+      ja: |
+        ルーサン家が売り出した。
+related: [dreamscape, steinway-falcon, dreamscape-tourist-compendium]

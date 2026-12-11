@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rhinohound（HoYoWiki の書物「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986 の英語版「an indomitable divine beast in borisin lore」）
+# 要確認: 分類。神話の中の獣なので item にした
+id: rhinohound
+category: item
+name:
+  ja: 犀犬
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。Ver.2.4 以降に足された書物とみられる）に出る。
+    #   本編では interlude-luofu-2「折獄を論じる是非」#14 に「犀犬猟群」の形で出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）ので、同じ段階
+    text:
+      ja: |
+        歩離人の神話で、無敵の守りを誇るとされる神獣。犀犬猟群の名はこれから取られた。
+related: [rhinohound-pack, borisin, pack]
+match:
+  mode: strict   # 名前が2文字以下

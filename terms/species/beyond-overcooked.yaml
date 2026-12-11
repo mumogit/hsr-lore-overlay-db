@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Beyond Overcooked（HoYoWiki の敵「ナイトメア劇団・エクセスウェルダン」entry 2268 の英語版「Dreamjolt Troupe's Beyond Overcooked」）
+# 要確認: 区分。何体もいる機械の一種なので、用語「ナイトメア劇団」（dreamjolt-troupe）にならい species にした
+id: beyond-overcooked
+category: species
+name:
+  ja: エクセスウェルダン
+stages:
+  - from: penacony-1
+    # 段階: イベント「ナイトメアテレビ局」（Ver.2.0。参加の条件は「誰が殺した…」〈penacony-1 の最後の節〉のクリア）の敵「ナイトメア劇団・エクセスウェルダン（投影）」（wikiwiki のローカルの写し、HoYoWiki entry 2268）。
+    #   何かは wikiwiki「アーカイブ/敵対種」のローカルの写しから。本編では penacony-3「奔走する時代」に出る（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの料理用のサービスロボット。夢境で感情に干渉されて暴走し、炎を吐いて客を襲うことがある。
+related: [penacony, dreamscape]

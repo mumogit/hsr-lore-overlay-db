@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fallow Earth（HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329 と「上国夢華録（残編）」entry 1368 の英語版）
+# 要確認: 英語名の id。英語名は Fallow Earth だが、id fallow-earth はもう「息壌の胎石」（item/fallow-earth.yaml）が使っている。胎石の英語は、HoYoWiki の符玄 entry 804 のボイスでは「the lithogenic ore of the Fallow Earth」。この語の id はローマ字にした
+id: sokujo
+category: item
+name:
+  ja: 息壌
+stages:
+  - from: luofu-2
+    # 段階: 書物「上国夢華録（残編）」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた。
+    #   書物「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。冒険クエスト「トッド・ライオットの学術研究」の中で手に入る）にも出る
+    text:
+      ja: |
+        仙舟の神降時代に、建木の力をもとに作られた生体工学の産物の一つ。同じ時代に作られた仙丹・木無患などと並べて語られる。
+related: [ambrosial-arbor, miracle-pill, ligneous-freeroamer, jade-abacus]
+match:
+  mode: strict   # 名前が2文字以下

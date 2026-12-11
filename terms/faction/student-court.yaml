@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Student Court（HoYoWiki の書物「学生法廷に宛てた58通目の請願書」entry 3242 と、書物「学生法廷・調査結果のお知らせ」entry 3243 の英語版）
+# 要確認: 段階。書物「学生法廷に宛てた58通目の請願書」が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: student-court
+category: faction
+name:
+  ja: 学生法廷
+stages:
+  - from: penacony-5
+    # 段階: 書物「学生法廷に宛てた58通目の請願書」、「学生法廷・調査結果のお知らせ」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にだけ出る。書物は入手方法の写しに載っていない
+    text:
+      ja: |
+        ピノコニー折り紙大学で、学生の請願を受けて調べ、判決を出す機関。
+related: [paperfold-university, spheroid-race, innasemboat]
+match:
+  ocr: false   # ふつうの言葉（学生法廷）と重なる

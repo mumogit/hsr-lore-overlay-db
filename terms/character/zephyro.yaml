@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Zephyro（HoYoWiki の書物「大敵名簿」entry 1123 と、絶滅大君（人物）entry 983 の英語版）
+id: zephyro
+category: character
+name:
+  ja: 風焔
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」(2)/大敵名簿」のローカルの写し）に出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        絶滅大君の一人。「一人万軍」の通り名を持ち、暴力による破壊に最も熱心とされる。
+related: [lord-ravager, new-bethlehem, aedirn, moonshield]
+match:
+  mode: strict   # 名前が2文字以下

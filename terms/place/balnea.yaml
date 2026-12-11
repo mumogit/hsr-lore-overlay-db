@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「バルネア管理備忘録・抜粋」entry 3513 の英語版では「Baths」、光円錐「休日のバルネア大冒険」entry 3895 の英語版では「Thermae」
+# 要確認: 英語名。英語版では「Baths」「Thermae」と書き方がそろわず、決まった名前か分からない。id は元の綴りらしい形（balnea）にした
+id: balnea
+category: place
+name:
+  ja: バルネア
+stages:
+  - from: amphoreus-1
+    # 段階: 本編の amphoreus-1「銀の列車よ、黒き大地へ走れ」「異邦の客よ、この世の祈りを聞け」に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）。
+    #   書物「サフェルの怪盗メッセージ」（wikiwiki「本棚/収録なし」のローカルの写し）にも出る
+    text:
+      ja: |
+        オクヘイマにある浴場の建物。中にピュエロスがある。
+related: [okhema, pyuerosu, aglaea]

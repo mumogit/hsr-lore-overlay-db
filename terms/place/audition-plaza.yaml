@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Audition Plaza（HoYoWiki の書物「謎の人物からもらった手掛かり」 entry 2607 の英語版）
+id: audition-plaza
+category: place
+name:
+  ja: オーディション広場
+stages:
+  - from: penacony-3
+    # 段階: penacony-3「奔走する時代」の目標に出る（wikiwiki「第三章」のローカルの写し）。会場の中にあることは wikiwiki「BGM」のローカルの写し（「スラーダ™︎熱砂オーディション会場[オーディション広場、スターロード]」）から
+    text:
+      ja: |
+        熱砂の刻のスラーダのオーディション会場にある広場。
+related: [moment-of-scorchsand, audition-shuttle, soulglad]

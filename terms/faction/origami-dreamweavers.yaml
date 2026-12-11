@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Origami Dreamweavers（HoYoWiki の書物『ドリームメーカーアーカイブ』entry 2603 の英語版）
+# 要確認: 段階。コレクションカードのどのページにこの語があるか、冒険クエスト「ドリームポエム」の発生条件、VIPスケジュールが手に入る場所を確かめられないので、章の最後の段階に置いた
+id: origami-dreamweavers
+category: faction
+name:
+  ja: 折り紙のドリームメーカー
+stages:
+  - from: penacony-5
+    # 段階: 書物「宴の星コレクションカード」（wikiwiki「本棚/ピノコニー」のローカルの写し）、『ドリームメーカーアーカイブ』（冒険クエスト「ドリームポエム」で手に入る）、「VIPスケジュールプラン参考用」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）に出る（wikiwiki「年表」のローカルの写しにも名前がある）。
+    #   この語が出る部分が手に入る段階を確かめられないので、章の最後の段階に置いた。本文が前提にしている用語「グラークス」（glaux）の段階（interlude-penacony）より後になる
+    text:
+      ja: |
+        カタルス家の当主グラークスに率いられ、ピノコニーの12の夢境の雛形を作ったドリームメーカーたちの呼び名。
+related: [dreamweaver, glaux, nightingale-family, dreamscape]

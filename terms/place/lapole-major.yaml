@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lapole Major（HoYoWiki の模擬宇宙「宇宙の蝗害」entry 1835 の英語版）
+id: lapole-major
+category: place
+name:
+  ja: 大ラポール星
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「宇宙の蝗害」の開拓秘話（wikiwiki「模擬宇宙/宇宙の蝗害/開拓秘話」のローカルの写し、HoYoWiki entry 1835）に出る。「宇宙の蝗害」は「模擬宇宙・第五世界」（luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた。
+    #   書物『蝗害中の世界：秩序の再構築』シリーズパンフレット（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        蟲の王タイズルスの虫の大群「虫の潮」が湧き出し、滅んだ星。姉妹星の小ラポール星と長く対立していた。
+related: [tayzzyronth, flamborghan, simulated-universe]

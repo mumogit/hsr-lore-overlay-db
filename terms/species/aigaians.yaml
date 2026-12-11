@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aigaians（HoYoWiki の書物「星槎海を守ろう」entry 814 の英語版）
+id: aigaians
+category: species
+name:
+  ja: アイーガ族
+aliases:
+  ja:
+    - アイーガ人
+stages:
+  - from: luofu-1
+    # 段階: 書物「星槎海を守ろう」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の地衡司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        殊俗の民の一つで、寿命の短い種族。決闘であらゆる争いを解くという風習がある。
+related: [outworlders, protecting-starskiff-haven, realm-keeping-commission]

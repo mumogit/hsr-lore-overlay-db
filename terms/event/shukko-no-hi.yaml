@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）。HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版では小文字の「the day of departure」
+# 要確認: 段階。冒険クエスト「トッド・ライオットの学術研究」が遊べる段階を確かめられないので、章の最後の段階に置いた。英語名。ふつうの言葉で、決まった名前か分からない。id はローマ字にした
+id: shukko-no-hi
+category: event
+name:
+  ja: 出航の日
+stages:
+  - from: luofu-3
+    # 段階: 書物「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は冒険クエスト「トッド・ライオットの学術研究」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        仙舟が古国を離れて航海を始めた日。仙舟ではこの日を星暦の始まりとする。
+related: [star-calendar, primeval-imperium, xianzhou-natives]

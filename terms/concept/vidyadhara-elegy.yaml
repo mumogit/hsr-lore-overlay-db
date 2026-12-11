@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Vidyadhara elegy（英語版では小文字。HoYoWiki の書物「太古からの響き・仙舟伝統芸能大全」entry 5380 と「持明時調『六御、飲月を審く』残編に関する探究」entry 1359 の英語版）
+id: vidyadhara-elegy
+category: concept
+name:
+  ja: 持明時調
+stages:
+  - from: luofu-2
+    # 段階: 書物「持明時調『六御、飲月を審く』残編に関する研究」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は丹鼎司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた。
+    #   書物「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）にもくわしく出る
+    text:
+      ja: |
+        持明族の伝統芸能。カスタネット一つを打ち鳴らしながら、古風な詞を多彩な節で歌う。悲劇の演目がほとんどで、持明族が湯海で苦しんだ時代に始まったとされる。
+related: [vidyadhara, roiling-deep, xianzhou-luofu]

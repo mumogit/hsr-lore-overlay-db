@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Aideen Tokens（HoYoWiki のアイテム「エディオンコイン」 entry 2333 の英語版）
+id: aideen-tokens
+category: item
+name:
+  ja: エディオンコイン
+stages:
+  - from: penacony-1
+    # 段階: penacony-1「黄金時代の物語」で公園の管理人からもらう（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。書物「■号ガチャマシンに関する研究」（wikiwiki「本棚/ピノコニー」のローカルの写し）にも出る
+    text:
+      ja: |
+        エディオンパークの遊具で使うコイン。黄金ガチャマシンなどに入れて遊ぶ。
+related: [aideen-park, golden-hour, dreamscape-pass]

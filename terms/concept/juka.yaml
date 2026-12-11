@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「帝弓垂迹録」entry 810 と「『蝶の影』雑誌特集号」entry 798 の英語版では小文字の「plague」などで出て、決まった名前か分からない（「寿禍の王」は書物「漁公事件簿」entry 1573 で Plagues Author）。id はローマ字にした
+id: juka
+category: concept
+name:
+  ja: 寿禍
+stages:
+  - from: luofu-1
+    # 段階: 書物「雲騎と歩離の戦い」「漁公事件簿」「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）と「帝弓垂迹録」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。
+    #   「雲騎と歩離の戦い」は星槎海中枢で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。星槎海中枢が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟で、長命をもたらす「豊穣」の災いを指す言葉。病のように人をむしばみ、魔陰の身に堕ちる原因とも語られる。
+related: [plaguemark, yaoshi, mara, abundance]
+match:
+  mode: strict   # 名前が2文字以下

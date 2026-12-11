@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hyai'i（HoYoWiki の書物「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」entry 1121 と「椒丘の食事療法に関する処方せん」entry 2990 の英語版）
+id: hyai-i
+category: place
+name:
+  ja: ハイアイー
+aliases:
+  ja:
+    - ハイアイー星
+    - ハイアイー連邦
+stages:
+  - from: luofu-1
+    # 段階: 書物「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と「椒丘の食事療法に関する処方せん」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。
+    #   前者は長楽天の地衡司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        鼻行獣という生き物の原産の星。ハイアイー連邦という国があり、生物医薬管理局を置く。
+related: [realm-keeping-commission, xianzhou-alliance]

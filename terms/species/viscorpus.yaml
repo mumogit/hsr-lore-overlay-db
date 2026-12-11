@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Viscorpus（HoYoWiki の書物「『帝弓足跡歌』注釈」entry 800 の英語版。書物「大敵名簿」entry 1123 の目次では複数形「Viscorpi」）
+id: viscorpus
+category: species
+name:
+  ja: 視肉
+stages:
+  - from: luofu-3
+    # 段階: 書物「『帝弓足跡歌』注釈」「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）などに出る。書物は長楽天で手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「豊穣の民」（denizens-of-abundance）の段階にそろえた。用語「仙舟「岱輿」」（xianzhou-daiyu）の本文もこの段階でこの名前に触れる
+    text:
+      ja: |
+        豊穣の民の一つ。昔から仙舟同盟と戦ってきた。
+related: [denizens-of-abundance, xianzhou-daiyu, wingweaver, flaming-catastrophe]
+match:
+  mode: strict   # 名前が2文字以下

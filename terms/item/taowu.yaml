@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Taowu（HoYoWiki の書物「歩離人民謡集」entry 1692 の英語版。開拓クエスト「金鼎に霊樹、窮地に梼杌」entry 2869 の英語の題 Desolate Depths of Despair には出ない）
+# 要確認: 分類。民謡の中の獣で、種族でも物でもないので item にした
+id: taowu
+category: item
+name:
+  ja: 梼杌
+stages:
+  - from: luofu-2
+    # 段階: luofu-2「金鼎に霊樹、窮地に梼杌」の題に出る（wikiwiki「第二章」のローカルの写し）
+    text:
+      ja: |
+        伝説の獣の名。
+  - from: interlude-luofu-2
+    # 段階: 書物「歩離人民謡集」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。綏園で手に入る）の歌と注に出る。本文が前提にしている用語「都藍」（duran）・「歩離人」（borisin）の段階にそろえた
+    text:
+      ja: |
+        歩離人の民謡では、長生の主が都藍に残した獣とされ、都藍はこの獣を使って霊樹の甘露を摘ませたと歌われる。
+related: [yaoshi, foxian]
+match:
+  mode: strict   # 名前が2文字以下

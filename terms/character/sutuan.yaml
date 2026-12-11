@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sutuan（HoYoWiki の書物「龍師溯湍、龍尊像造像記」entry 1360 の英語版「Preceptor Sutuan」）
+id: sutuan
+category: character
+name:
+  ja: 溯湍
+stages:
+  - from: luofu-2
+    # 段階: 書物「龍師溯湍、龍尊像造像記」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の持明族の龍師。鱗淵境の龍尊の像の台座に刻まれた『龍師溯湍、龍尊像造像記』に名が残る。顕龍大雩殿と龍尊の像を造らせ、その費用を最も多く出したとされる。
+related: [vidyadhara-preceptors, dragonvista-rain-hall, high-elder, congyan]
+match:
+  mode: strict   # 名前が2文字以下

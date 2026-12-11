@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interrogation Division（HoYoWiki の書物「歳陽祓い指導手帳」entry 1696 の英語版）
+id: interrogation-division
+category: faction
+name:
+  ja: 問字部
+stages:
+  - from: interlude-luofu-1
+    # 段階: 書物「歳陽祓い指導手帳」「羅浮若木災異の始末に関する考察・摘要」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。書物は綏園で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。綏園が開く interlude-luofu-1 に置いた。本編のあとの幕間（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）と、雪衣のキャラクターストーリーにも出る
+    text:
+      ja: |
+        十王司の部署の一つ。判官が属し、書簡の調べや古い書物の検索も行う。
+related: [ten-lords-commission, judge, hanya, xueyi]

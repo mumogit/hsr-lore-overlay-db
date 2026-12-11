@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lesley Dean's Rebirth Project（HoYoWiki の書物「銀河のスターの物語」entry 2289 の英語版と、クエストアイテム entry 2263 の英語版）
+# 要確認: 段階。冒険クエスト「銀河のスター」（Ver.2.0）の発生条件を確かめられないので、章の最後の段階に置いた
+id: lesley-deans-rebirth-project
+category: concept
+name:
+  ja: レスリー・ディーン復活計画
+stages:
+  - from: penacony-5
+    # 段階: 冒険クエスト「銀河のスター」の書物「銀河のスターの物語」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。冒険クエストの発生条件を確かめられないので、第三章の最後の段階に置いた（用語「カルデロン・チャドウィック」と同じ考え）。冒険クエストのクエストアイテム「レスリー・ディーン復活計画」（HoYoWiki entry 2263）にもなっている
+    text:
+      ja: |
+        若くして亡くなった役者レスリー・ディーンのファンが、ピノコニーで共感覚夢境を作り、夢境の中で彼をよみがえらせようとする計画。
+related: [synesthesia-dreamscape, dreamscape, epsilon-merchant-guild, nebulas-end]

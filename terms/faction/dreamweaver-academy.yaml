@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamweaver Academy（HoYoWiki の書物「ドリームメイク学部シラバス」entry 3233 の英語版）
+id: dreamweaver-academy
+category: faction
+name:
+  ja: ドリームメイク学部
+stages:
+  - from: interlude-penacony
+    # 段階: interlude-penacony「バナナはわかってくれない」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。4年制は書物「ドリームメイク学部シラバス」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）
+    text:
+      ja: |
+        ピノコニー折り紙大学の三大学部の一つで、ドリームメーカーを育てる。4年制。
+related: [paperfold-university, dreamweaver, charmony-academy, fortune-academy, dreamweaving]

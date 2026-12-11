@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Toste-VIII（HoYoWiki の書物「黄鐘システム共鳴記録」entry 817 の英語版。日本語の「テセウス」と形が違う）
+id: toste-viii
+category: place
+name:
+  ja: テセウス-VIII
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「黄鐘システム共鳴記録」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は司辰宮の御空の机で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「仙舟「曜青」」（xianzhou-yaoqing）の段階にそろえた。飛霄のキャラクターストーリー（wikiwiki「アーカイブ/キャラクター/飛霄」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟「曜青」が忌み物を討った星。
+related: [xianzhou-yaoqing, sakin-chadu]

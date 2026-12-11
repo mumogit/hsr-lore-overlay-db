@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cold Springs Sect（HoYoWiki の書物「仙舟医典略述」entry 1577 の英語版）
+id: cold-springs-sect
+category: faction
+name:
+  ja: 寒泉派
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は丹鼎司の医者市場で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の若い者たちが寒泉洞天に集まって始めた、医学を改める一派。のちに仙舟の医療を大きく変えた。
+  - from: luofu-3
+    # 段階: 書物「仙舟同盟信仰危機小史」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）から。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。金人巷が開く luofu-3 に置いた
+    text:
+      ja: |
+        前身は、昔から続いた「薬王秘伝」とされる。寿瘟禍祖への信仰はもう捨てたと、公に述べている。
+related: [alchemy-commission, xianzhou-luofu, disciples-of-sanctus-medicus, yaoshi]

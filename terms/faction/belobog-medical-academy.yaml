@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Belobog Medical Academy（HoYoWiki の書物「ナターシャの履歴書」entry 5418 の英語版）
+id: belobog-medical-academy
+category: faction
+name:
+  ja: ベロブルグ医学院
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「ボランティアガイド履歴書」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。書物はイベント「冬城博物珍奇簿」（Ver.1.1）のあと、ベロブルグ歴史文化博物館で読める（同じ写しの説明）。
+    #   用語「ベロブルグ歴史文化博物館」（belobog-history-and-culture-museum）と同じく、第一章の最後の段階に置いた。
+    #   ナターシャのキャラクターストーリーと書物「雪国冒険奇譚」（wikiwiki「本棚/ヤリーロ-Ⅵ(2)」のローカルの写し）にも「医学院」として出る
+    text:
+      ja: |
+        ベロブルグの医学の学校。ナターシャが卒業した。
+related: [belobog, natasha]

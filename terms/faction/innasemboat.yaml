@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Innasemboat（HoYoWiki の書物「学生法廷に宛てた58通目の請願書」entry 3242 の英語版）
+# 要確認: 段階。書物「学生法廷に宛てた58通目の請願書」が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: innasemboat
+category: faction
+name:
+  ja: 同舟会
+stages:
+  - from: penacony-5
+    # 段階: 書物「学生法廷に宛てた58通目の請願書」、「学生法廷・調査結果のお知らせ」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にだけ出る。書物は入手方法の写しに載っていない
+    text:
+      ja: |
+        ピピシ人がひそかにピノコニーを操っているとする陰謀論に出る組織。学生法廷は、あるという証拠はないとした。
+related: [pepeshi, student-court, paperfold-university]

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Spices Supreme（HoYoWiki の書物「「尚滋味」の満点好評コメント」entry 1583 の英語版）
+id: spices-supreme
+category: place
+name:
+  ja: 尚滋味
+stages:
+  - from: luofu-1
+    # 段階: 書物「軽雨、塵埃を浥す」「殊俗の民でも学べる生粋な仙舟の諺100句」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は司辰宮前と星槎海中枢で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。luofu-1 に置いた
+    text:
+      ja: |
+        羅浮の料理店。仙舟料理で名高く、浥塵客舎の料理も指導している。
+  - from: luofu-3
+    # 段階: 第二章の「慰霊の挽章、天清らかに道は遠く」（luofu-3）で、金人巷の店として出る（wikiwiki「第二章」のローカルの写し）。用語「金人巷」（aurum-alley）の段階にそろえた
+    text:
+      ja: |
+        金人巷にある。
+related: [petrichor-inn, garden-of-gourmet, xianzhou-luofu]

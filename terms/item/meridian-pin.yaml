@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Meridian Pin（HoYoWiki の書物「占いの報告」entry 811、アチーブメント「衆秘探奇」entry 872 の英語版）
+# 要確認: 段階。書物「占いの報告」が手に入る場所を確かめられないので、章の最後の段階に置いた（入手方法の表では太卜司の書物の並びにあるが、場所が空欄）。分類。施設なので item にした
+id: meridian-pin
+category: item
+name:
+  ja: 穹儀
+stages:
+  - from: luofu-3
+    # 段階: 書物「占いの報告」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。ほかに Ver.1.2 のアチーブメント「某ここに飛ぶ：穹儀」（wikiwiki「アチーブメント/衆秘探奇」のローカルの写し）がある
+    text:
+      ja: |
+        仙舟の中枢をなす施設の一つ。工造司が点検と修理を受け持つ。
+related: [artisanship-commission, divination-commission, xianzhou-luofu]
+match:
+  mode: strict   # 名前が2文字以下

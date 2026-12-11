@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Echidna Skywall（HoYoWiki の書物「『覗密集』」entry 823 の英語版。「仙舟「玉殿」からの監察報告」entry 809 では「Echidna skywall」）
+id: echidna-skywall
+category: place
+name:
+  ja: エキドナ天垣
+stages:
+  - from: luofu-1
+    # 段階: 書物「『覗密集』」「仙舟「玉殿」からの監察報告」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。「仙舟「玉殿」からの監察報告」は長楽天の神策府で、「『覗密集』」は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。luofu-1 に置いた
+    text:
+      ja: |
+        世界と果てしない虚空を隔てる壁。最初の九隻の仙舟が旅の途中で目にしたとされる。
+related: [xianzhou-alliance]

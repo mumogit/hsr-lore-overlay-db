@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「大敵名簿」entry 1123 の英語版では「the sovereign」、「仙舟同盟信仰危機小史」entry 1579 では「Primeval Imperium Emperor」で、決まった名前か分からない。id はローマ字にした
+id: teison
+category: title
+name:
+  ja: 帝尊
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と「仙舟同盟信仰危機小史」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）に出る。「大敵名簿」は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        古国の皇帝を指す呼び名。
+related: [primeval-imperium, xianzhou-natives]
+match:
+  mode: strict   # 名前が2文字以下

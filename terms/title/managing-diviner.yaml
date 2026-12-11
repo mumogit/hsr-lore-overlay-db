@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Managing Diviner（HoYoWiki の書物「占いの報告」entry 811・「明閲の占い記録」entry 5406 の英語版）
+# 要確認: 段階。書物「占い記録」は太卜司の授事庁のスクリーンで読めると写しにあるが入手方法の表になく、「占いの報告」も場所が空欄で、手に入る段階を確かめられないので、章の最後の段階に置いた
+id: managing-diviner
+category: title
+name:
+  ja: 卜官
+stages:
+  - from: luofu-3
+    # 段階: 書物「占い記録」（wikiwiki「本棚/収録なし」のローカルの写し）と「占いの報告」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。符玄のキャラクターストーリーにも出る
+    text:
+      ja: |
+        太卜司の役職の名。卜者の占いの結果を確かめ、返事をする。
+related: [divination-commission, matrix-of-prescience, fu-xuan]
+match:
+  mode: strict   # 名前が2文字以下

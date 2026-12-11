@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Comprehensive Handbook of Exotic Knowledge（HoYoWiki の書物「仙舟医典略述」entry 1577 の英語版）
+id: comprehensive-handbook-of-exotic-knowledge
+category: item
+name:
+  ja: 夷学集成
+stages:
+  - from: luofu-2
+    # 段階: 書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）と書物「要薬分剤」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は丹鼎司の医者市場で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟同盟で初めて、外の文明の医薬学をまとめて紹介した書。3つの巻からなり、三つ目の巻は豊穣の忌み物の医術を扱う。
+related: [alchemy-commission, xianzhou-alliance]

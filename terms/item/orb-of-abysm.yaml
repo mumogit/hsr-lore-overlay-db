@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Orb of Abysm（HoYoWiki の書物「龍師会議記録残碑」entry 1271 の英語版）
+id: orb-of-abysm
+category: item
+name:
+  ja: 重淵の珠
+stages:
+  - from: luofu-2
+    # 段階: 書物「龍師会議記録残碑」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた。白露のキャラクターストーリー（wikiwiki「アーカイブ/キャラクター/白露」のローカルの写し）にも出る
+    text:
+      ja: |
+        持明族の龍尊が受け継ぐ珠。
+related: [high-elder, vidyadhara, vidyadhara-preceptors, dan-feng, bailu]

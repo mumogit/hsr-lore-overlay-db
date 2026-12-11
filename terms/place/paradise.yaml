@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Paradise（HoYoWiki の書物「海辺の漂流瓶」entry 5422 の英語版）
+# 要確認: 段階。デイリークエスト「砂浜の守護者」の発生場所は写しに「?」つきで書かれていて、確かめられない
+id: paradise
+category: place
+name:
+  ja: 桃源島
+stages:
+  - from: luofu-2
+    # 段階: 書物「海辺の漂流瓶」（wikiwiki「本棚/収録なし」のローカルの写し）にだけ出る。書物はデイリークエスト「砂浜の守護者」で手に入る。発生場所は「仙舟「羅浮」?　丹鼎司」（wikiwiki「デイリークエスト」のローカルの写し）なので、丹鼎司が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟の海に流れ着いた者が、住みついた浮島につけた名。
+related: [xianzhou-luofu]

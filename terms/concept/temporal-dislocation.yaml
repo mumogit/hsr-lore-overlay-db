@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Temporal Dislocation（HoYoWiki の書物「爻光のカルテ」entry 5499 の英語版）
+id: temporal-dislocation
+category: concept
+name:
+  ja: 時相乖離
+stages:
+  - from: planarcadia-5
+    # 段階: planarcadia-5「汽笛は轟く、帰寂のさなかに」（wikiwiki「開拓行路/二相楽園」のローカルの写し）に出る。書物「爻光のカルテ」（wikiwiki「本棚/収録なし」のローカルの写し。開拓クエスト「月満ちる時に神はなし」）にも出る
+    text:
+      ja: |
+        爻光に起きている、気づかないうちに今の時空から外れ、違う時刻に現れる症状の仮の名。ほかに同じ例は見つかっていない。
+related: [yaoguang, xianzhou-yuque]

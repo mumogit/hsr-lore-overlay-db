@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rahu（HoYoWiki の書物「仙舟医典略述」entry 1577 の英語版）
+# 要確認: 書物「仙舟医典略述」の本文には「羅睺」と「羅喉」の2つの表記がある（後者は誤記とみて、2文字の別名は入れない決まりにより別名にしていない）。「呑界羅睺」（年表・鏡流の物語）と同じ星として扱った
+id: rahu
+category: place
+name:
+  ja: 羅睺
+aliases:
+  ja:
+    - 呑界羅睺
+stages:
+  - from: luofu-3
+    # 段階: 用語「仙舟「蒼城」」（xianzhou-cangcheng）の本文が「呑界羅睺」に触れる段階にそろえた。書物「仙舟医典略述」（丹鼎司。luofu-2）にも出る
+    text:
+      ja: |
+        活性化した惑星。星暦6300年ごろ、仙舟「蒼城」を呑み込んだ。「呑界羅睺」とも呼ばれる。
+  - from: interlude-luofu-3
+    # 段階: 用語「倏忽」（shuhu）の段階にそろえた。出どころは書物「仙舟医典略述」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）
+    text:
+      ja: |
+        もとは死んだ古い惑星で、「豊穣」の使令・倏忽が生を吹き込み、胎動を始めたとされる。
+related: [xianzhou-cangcheng, yaoshi, abundance]
+match:
+  mode: strict   # 名前が2文字以下

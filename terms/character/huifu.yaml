@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Huifu（HoYoWiki の書物「地衡司司衡からの手紙」entry 1683 の英語版）
+# 要確認: 段階。書物「地衡司司衡からの手紙」の中身は第二章の災いが終わったあとの手紙なので、読めるのは luofu-3 のあとかもしれない。本文には身元だけを書いた
+id: huifu
+category: character
+name:
+  ja: 恵父
+stages:
+  - from: luofu-1
+    # 段階: 書物「地衡司司衡からの手紙」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。神策府が開く luofu-1 に置いた。書物「丹輪寺問題に関する意見書」にも出る
+    text:
+      ja: |
+        仙舟「羅浮」の地衡司の長。
+related: [realm-keeping-commission, xianzhou-luofu, jing-yuan]
+match:
+  mode: strict   # 名前が2文字以下

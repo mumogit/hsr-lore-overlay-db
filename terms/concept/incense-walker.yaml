@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: incense walker（HoYoWiki の書物「羅浮司鼎上六御書」entry 3128・「椒丘の再診報告書」entry 3131 の英語版。小文字で書かれる）
+# 要確認: 英語名。英語版では小文字の「incense walker（technique）」で、決まった名前か分からない。id はその英語にした
+id: incense-walker
+category: concept
+name:
+  ja: 行香術
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「羅浮司鼎上六御書」「椒丘の再診報告書」（wikiwiki「本棚/仙舟「羅浮」(3)」のローカルの写し）にだけ出る。「羅浮司鼎上六御書」は長楽天の神策府で手に入るが（wikiwiki「本棚/書物の入手方法」のローカルの写し）、Ver.2.4 以降に足された書物とみられるので interlude-luofu-2 に置いた
+    text:
+      ja: |
+        仙舟「朱明」に伝わる治療法。揮発する薬で患者の心を落ち着かせ、経絡の巡りを助ける。
+related: [xianzhou-zhuming, alchemy-commission, jiaoqiu]

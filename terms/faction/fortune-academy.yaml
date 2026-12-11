@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fortune Academy（HoYoWiki の書物「折り紙大学七不思議」entry 3232・「折り紙大学の部活動のビラ」entry 3228 の英語版）
+id: fortune-academy
+category: faction
+name:
+  ja: ウェルス学部
+stages:
+  - from: interlude-penacony
+    # 段階: interlude-penacony「バナナはわかってくれない」ほか（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。金融を学ぶことは書物「折り紙大学七不思議」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）
+    text:
+      ja: |
+        ピノコニー折り紙大学の三大学部の一つで、金融やマーケティングを学ぶ。
+related: [paperfold-university, charmony-academy, dreamweaver-academy, alfalfa-family]

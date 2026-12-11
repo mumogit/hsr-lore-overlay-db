@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: omniscia（英語版では小文字。HoYoWiki の書物「『覗密集』」entry 823 と符玄 entry 804 の英語版）
+id: omniscia
+category: concept
+name:
+  ja: 法眼
+stages:
+  - from: luofu-1
+    # 段階: luofu-1「数を極め、玄を問い、歴事を窮観す」から、符玄が額の法眼を使う場面に出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。書物「『覗密集』」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        卜者の額にある目。未来を見通すのに使う。
+related: [fu-xuan, divination-commission, matrix-of-prescience]
+match:
+  mode: strict   # 名前が2文字以下

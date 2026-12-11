@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Department of Aviation（HoYoWiki の書物「星槎安全検査指南」entry 1122 の英語版。「Sky-Faring Commission's Department of Aviation」）
+id: department-of-aviation
+category: faction
+name:
+  ja: 航事部
+aliases:
+  ja:
+    - 天舶司航事部
+stages:
+  - from: luofu-1
+    # 段階: 書物「星槎安全検査指南」「星槎入出港報告管理報告」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し、wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。「星槎安全検査指南」は流雲渡しで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。流雲渡しが開く luofu-1 に置いた
+    text:
+      ja: |
+        天舶司の部署。羅浮に出入りする星槎の検査と登記、入出港の報告の受け付けを受け持つ。
+related: [sky-faring-commission, starskiff, cloudford]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: deadworld（英語版では小文字。HoYoWiki の書物「帝弓垂迹録」entry 810 の英語版）
+id: deadworld
+category: concept
+name:
+  ja: 死滅世界
+stages:
+  - from: luofu-1
+    # 段階: 書物「帝弓垂迹録」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）にだけ出る。書物は太卜司で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。太卜司が開く luofu-1 に置いた
+    text:
+      ja: |
+        生き残りのいない星を、仙舟が分けるときの呼び名。そう分けられた星は、星図の航路から消される。
+related: [xianzhou-alliance, cloud-knights]

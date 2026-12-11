@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Morillons（HoYoWiki の書物「ロビンからの手紙」entry 5440 の英語版「Giantmoa pudding tarts from Morillons」）
+# 要確認: 段階。書物「ロビンからの手紙」「「夢の主」からの返信」が手に入る場所を確かめられないので、章の最後の段階に置いた。何の名か（星か土地か）は書物からははっきりしない
+id: morillons
+category: place
+name:
+  ja: モーリレンス
+stages:
+  - from: penacony-5
+    # 段階: 書物「ロビンからの手紙」「「夢の主」からの返信」（wikiwiki「本棚/ピノコニー」のローカルの写し）にだけ出る。書物が手に入る場所を確かめられないので、第三章の最後の段階に置いた
+    text:
+      ja: |
+        ピノコニーの外にある土地。大きな恐竜鳥のプリンタルトが名産で、先住民と密猟者が長く対立している。
+related: [robin, penacony]

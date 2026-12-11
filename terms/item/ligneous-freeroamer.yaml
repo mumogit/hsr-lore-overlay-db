@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ligneous Freeroamer（HoYoWiki の書物「羅浮古代紋様の拓本に対する考察」entry 1329 の英語版）
+id: ligneous-freeroamer
+category: item
+name:
+  ja: 木無患
+stages:
+  - from: luofu-2
+    # 段階: 書物「羅浮古代紋様の拓本に対する考察」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は冒険クエスト「トッド・ライオットの学術研究」の中で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。冒険クエスト「トッド・ライオットの学術研究」は、wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写しで luofu-2（重楼を遮りし百丈の雲樹）の欄に載るので luofu-2 に置いた
+    text:
+      ja: |
+        仙舟の神降時代に、建木の力をもとに作られた生体工学の産物の一つ。
+related: [ambrosial-arbor, sokujo, miracle-pill]

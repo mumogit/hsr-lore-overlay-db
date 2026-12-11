@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Roiling Deep（HoYoWiki の書物「とある持明族少年の筆記」entry 1264 と「椒丘の食事療法に関する処方せん」entry 2990 の英語版）
+# 要確認: 書物「椒丘の食事療法に関する処方せん」には「方壺の湯海の水」（英語版も Fanghu Roiling Deep water）と出る。仙舟「方壺」にある同じ名の海か、ふるさとの海の水かは本文から分からないので、本文には書かなかった
+id: roiling-deep
+category: place
+name:
+  ja: 湯海
+stages:
+  - from: luofu-2
+    # 段階: 書物「とある持明族少年の筆記」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた。
+    #   書物「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）と「椒丘の食事療法に関する処方せん」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        持明族の祖先が暮らしていたとされる、星の表面を覆う広い海。持明族の芸能「持明時調」は、持明族がここで苦しんだ時代に始まったとされる。
+related: [vidyadhara, boyue-guhai, vidyadhara-elegy]
+match:
+  mode: strict   # 名前が2文字以下

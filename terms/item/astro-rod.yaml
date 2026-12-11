@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Astro Rod（HoYoWiki の書物「奇物管理日誌」entry 749 の英語版）
+# 要確認: 一覧のメモでは羅浮の書物「信号変換記録」の語とされるが、宇宙ステーション「ヘルタ」の書物に先に出るので、その段階に置いた
+id: astro-rod
+category: item
+name:
+  ja: 勘星用たがね
+stages:
+  - from: herta-space-station
+    # 段階: 書物「奇物管理日誌」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は収容部分で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。収容部分がある herta-space-station に置いた。
+    #   書物「コメットハンターからのお便り」「コメットハンター秘蔵の宝物」と「信号変換記録」（wikiwiki「本棚/収録なし」のローカルの写し）にも出る
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」のスタッフが発明した、惑星の地質を調べる道具。地表に挿すだけで大量のボーリングコアを引き出せる。奇物として管理されている。
+related: [herta-space-station, curio, storage-zone]

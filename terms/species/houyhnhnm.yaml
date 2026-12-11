@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Houyhnhnm（HoYoWiki の書物「大敵名簿」entry 1123 の目次（Houyhnhnms）と「十王司重罪人名簿」entry 1689 の英語版）
+id: houyhnhnm
+category: species
+name:
+  ja: 慧駿
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）の目次に出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        「豊穣」の忌み物とされる種族の一つ。仙舟の大敵の名簿に名がある。
+  - from: luofu-3
+    # 段階: 書物「十王司重罪人名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）から。用語「豊穣の民」（denizens-of-abundance）の段階にそろえた
+    text:
+      ja: |
+        豊穣の民の一つ。
+related: [abomination, abundance]
+match:
+  mode: strict   # 名前が2文字以下

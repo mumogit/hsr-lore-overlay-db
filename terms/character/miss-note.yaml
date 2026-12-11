@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Miss Note（HoYoWiki の書物『ちびっ子ハヌの大作戦』entry 2276 と消耗品「スウィートドリーム・ホログラムチケット」entry 2429 の英語版）
+# 要確認: 段階。書物の段階の目安は冒険クエスト「アウトソーサー」で段階を確かめられないので、クラークフィルムランドで売られる消耗品の文に出ることから penacony-2 に置いた
+id: miss-note
+category: character
+name:
+  ja: ノーツガール
+stages:
+  - from: penacony-2
+    # 段階: 書物『ちびっ子ハヌの大作戦』『往日の美しき夢外伝』（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。クラークフィルムランドで売られる消耗品「スウィートドリーム・ホログラムチケット」の文（wikiwiki「消耗品(アイテム)」のローカルの写し）にも出るので、
+    #   クラークフィルムランドが開く penacony-2 に置いた
+    text:
+      ja: |
+        クロックボーイの物語に出てくる、ドリームタウンの舞台で歌う華やかな人気者。
+related: [clockie, clock-studios-theme-park, boss-stone]

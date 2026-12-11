@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: God-Devouring Hunter（HoYoWiki の書物「曜青新兵一般教養マニュアル：歩離猟群概説」entry 2986 の英語版）
+id: god-devouring-hunter
+category: character
+name:
+  ja: 食神狩人
+stages:
+  - from: interlude-luofu-3
+    # 段階: 書物「曜青新兵一般教養マニュアル：歩離猟群概説」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。長楽天で手に入る。Ver.2.4 からの書物）にだけ出る。用語「蝕月猟群」（eclipse-pack）の段階にそろえた
+    text:
+      ja: |
+        歩離人の蝕月猟群を興した者の呼び名。神の肉を食べたと名乗ったことから、こう呼ばれる。
+related: [eclipse-pack, borisin, pack]

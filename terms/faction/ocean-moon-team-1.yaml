@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ocean Moon Team 1（HoYoWiki の書物「建木の玄根の観測記録碑」entry 1338 の英語版）
+# 要確認: 碑の本文では、玄根を見張るのは珠守り人とされる。用語「珠守り人」（pearlkeeper）は interlude-luofu-3 なので、本文では珠守り人と書かず、related にも入れなかった
+id: ocean-moon-team-1
+category: faction
+name:
+  ja: 海月一番隊
+stages:
+  - from: luofu-2
+    # 段階: 書物「建木の玄根の観測記録碑」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた
+    text:
+      ja: |
+        仙舟「羅浮」の持明族の隊。波月古海の底で、建木の玄根の伸び方を見張り記録する。同じ務めの隊に海月二番隊がある。
+related: [vidyadhara, boyue-guhai, ambrosial-arbor]

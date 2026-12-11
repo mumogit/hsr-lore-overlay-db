@@ -7,6 +7,8 @@ aliases:
   ja:
     - text: 開拓者・愉悦
       from: planarcadia-3   # 運命の姿の名前は別名にしない決まりの例外。Ver.4.2
+    - text: グレっち
+      from: amphoreus-3   # サフェルの呼び方。サフェルのボイスと書物「サフェルの怪盗メッセージ」（wikiwiki のローカルの写し）。英語版は Gray Mystery（HoYoWiki entry 5469・5470）
 stages:
   - from: herta-space-station
     text:

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sir Whittaker（HoYoWiki の書物「容疑者リスト」entry 5442 の英語版）
+# 要確認: 段階。書物「容疑者リスト」が手に入る場所と、クエストアイテムの出る冒険クエスト「ドリームポエム」の段階を確かめられないので、章の最後の段階に置いた。グラークスやフィッシャーも当主とされるので、別の代の当主とみた
+id: sir-whittaker
+category: character
+name:
+  ja: サー・ウィテカー
+stages:
+  - from: penacony-5
+    # 段階: 書物「容疑者リスト」（wikiwiki「本棚/ピノコニー」のローカルの写し）と、冒険クエスト「ドリームポエム」のクエストアイテム「ドリームメーカーアーカイブ」の文（wikiwiki「クエスト(アイテム)」のローカルの写し）に出る。
+    #   出る段階を確かめられないので、第三章の最後の段階に置いた
+    text:
+      ja: |
+        ファミリーのカタルス家の当主。ドリームメーカーの記録『ドリームメーカーアーカイブ』を預かっている。
+related: [nightingale-family, the-family, glaux, dreamweaver]

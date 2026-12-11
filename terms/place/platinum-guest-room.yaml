@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Platinum Guest Room（HoYoWiki の「ピノコニー（地名）」entry 1804 と開拓クエスト「アンバナシアのサル」entry 3171 の英語版。書物「密航者調査レポート」entry 2604 の英語版では Platinum Suite）
+# 要確認: 段階。夢境のホテル・レバリーの界域アンカーの名前として出るので、この地図が開く penacony-1 に置いた。開拓クエストの本文に出るのは interlude-penacony
+id: platinum-guest-room
+category: place
+name:
+  ja: プラチナルーム
+stages:
+  - from: penacony-1
+    # 段階: 夢境のホテル・レバリーの界域アンカーの名前（HoYoWiki の「ピノコニー（地名）」entry 1804 の日英）。隠しクエスト「愛と夢、重要なのはどちら？」（Ver.2.0。wikiwiki「隠しクエスト/ピノコニー」のローカルの写し）にも場所の名前として出る。
+    #   夢境のホテル・レバリーは penacony-1「誰が殺した…」で入れるので penacony-1 に置いた。開拓クエスト「アンバナシアのサル」（interlude-penacony。wikiwiki「開拓行路/ピノコニー」のローカルの写し）と書物 entry 2604 にも出る
+    text:
+      ja: |
+        ホテル・レバリーの上等な客室で、VIP向けに用意される。夢境にも同じ客室があり、現実やほかの刻へ行くときはここを通る。
+related: [the-reverie, dreampool, dreamscape]

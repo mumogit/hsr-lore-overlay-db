@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Artisan（HoYoWiki の書物「工正流衍刻石」entry 1263 の題「Artisan Congyan's Stone Engraving」と「ニューロンテネオン号貨物検査報告書」entry 2995 の「Artisan — Geng」）
+id: artisan
+category: title
+name:
+  ja: 工正
+stages:
+  - from: luofu-2
+    # 段階: 書物「工正流衍刻石」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に「工正流衍」として出る。書物は鱗淵境で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。鱗淵境が開く luofu-2 に置いた。
+    #   書物「ニューロンテネオン号貨物検査報告書」（Ver.2.4 からの書物）にも出る
+    text:
+      ja: |
+        仙舟の工造司の匠の役職名。
+  - from: luofu-3
+    # 段階: 用語「大工正」（master-artisan）の段階にそろえた。出どころは書物「工正流衍刻石」（大工正だった流衍が工正になったとある）と、wikiwiki「アイコン」のローカルの写し（「公輸、工造司工正」）
+    text:
+      ja: |
+        上の役に「大工正」がある。公輸先生も「工造司工正」と名乗る。
+related: [artisanship-commission, congyan, master-gongshu]
+match:
+  mode: strict   # 名前が2文字以下

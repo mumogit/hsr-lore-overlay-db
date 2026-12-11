@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Pika White Grape Soda（HoYoWiki の書物「クラウディアの素材帳」entry 2448 の英語版）
+id: pika-white-grape-soda
+category: item
+name:
+  ja: ピカ白ぶどうソーダ
+stages:
+  - from: penacony-1
+    # 段階: 消耗品「ピカ白ぶどうソーダ」（HoYoWiki entry 2339、wikiwiki「消耗品(アイテム)」のローカルの写し）と、ドリームボーダーで手に入る書物「クラウディアの素材帳」（wikiwiki「本棚/ピノコニー」のローカルの写し）（wikiwiki「本棚/書物の入手方法」のローカルの写し）に出る
+    text:
+      ja: |
+        発酵させた白ぶどうのソーダ。酸っぱくて苦い。黄金の刻のクロックレストランなどで売られる。
+related: [golden-hour, sour-dreams-soft-candy, soulglad]

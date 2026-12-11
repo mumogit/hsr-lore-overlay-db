@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Xuanyuan（HoYoWiki の書物「『帝弓足跡歌』注釈」entry 800 の英語版）
+id: xuanyuan
+category: item
+name:
+  ja: 軒轅
+stages:
+  - from: luofu-1
+    # 段階: 書物「『帝弓足跡歌』注釈」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の三余書肆で買える（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        古の国の神話に出てくる名高い弓。『帝弓足跡歌』では英雄「帝弓」の弓を指す。
+related: [primeval-imperium, ode-to-reignbow-path]
+match:
+  mode: strict   # 名前が2文字以下

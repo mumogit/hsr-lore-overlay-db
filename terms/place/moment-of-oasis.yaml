@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moment of Oasis（HoYoWiki の書物「『ドリームメーカーアーカイブ』」 entry 2603 の英語版。書物「カリプソを探して」entry 2747 も同じ）
+id: moment-of-oasis
+category: place
+name:
+  ja: オアシスの刻
+stages:
+  - from: penacony-4
+    # 段階: 書物「カリプソを探して」「出所不明の食事リスト」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。書物は暉長石号で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの夢境の一つ。きれいな浜辺があり、日光浴をする人などでにぎわう。
+  - from: penacony-5
+    # 段階: 用語「十二の刻」（twelve-moments）の段階にそろえた。設計者は書物「『ドリームメーカーアーカイブ』」（wikiwiki「本棚/ピノコニー」のローカルの写し）から（冒険クエスト「ドリームポエム」で手に入るが、遊べる段階を確かめられない）
+    text:
+      ja: |
+        十二の刻の一つで、ドリームメーカーのジョーイがホテル・レバリーとともに設計した。
+related: [dreamscape, penacony, the-reverie]

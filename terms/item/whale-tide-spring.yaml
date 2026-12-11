@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Whale-Tide Spring（HoYoWiki のクエストアイテム「新茶「遏雲歌」」entry 1415 の英語版）
+id: whale-tide-spring
+category: item
+name:
+  ja: 鱗淵春
+stages:
+  - from: luofu-3
+    # 段階: 第二章「慰霊の挽章、天清らかに道は遠く」で手に入るクエストアイテム「新茶「遏雲歌」」の説明に、この茶を改良して作ったと出る（wikiwiki「クエスト(アイテム)」のローカルの写しと、wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。
+    #   書物「長楽天夜遊記」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し。書物は星槎海中枢で手に入る、wikiwiki「本棚/書物の入手方法」のローカルの写し）にも出るが、本編の段階にした
+    text:
+      ja: |
+        仙舟「羅浮」の茶の銘柄。茶館「不夜侯」などで飲まれる。
+related: [xianzhou-luofu, dawndew]

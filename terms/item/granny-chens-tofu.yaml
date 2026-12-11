@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Granny Chen's Tofu（HoYoWiki の書物「「尚滋味」の満点好評コメント」entry 1583 と「桂乃芬の美食探索台本」entry 1581 の英語版）
+id: granny-chens-tofu
+category: item
+name:
+  ja: 陳婆豆腐
+stages:
+  - from: luofu-3
+    # 段階: 書物「「尚滋味」の満点好評コメント」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は金人巷で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。金人巷が出る luofu-3 に置いた。白露のキャラクターストーリーなどにも出る
+    text:
+      ja: |
+        仙舟「羅浮」金人巷の料理店「尚滋味」の看板の豆腐料理。
+related: [aurum-alley, xianzhou-luofu]

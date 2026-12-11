@@ -13,14 +13,14 @@ stages:
     text:
       ja: |
         ピノコニーの歴史をもとに作られたキャラクターである。
+  - from: penacony-3
+    # 段階: イベント『クロックボーイ：往日の美しき夢』（Ver.2.2。HoYoWiki entry 2510、wikiwiki「イベント/クロックボーイ：往日の美しき夢」のローカルの写し）と書物『往日の美しき夢外伝』（HoYoWiki entry 2594）から。
+    #   イベントの参加の条件は開拓クエスト「そして、8日目…」（penacony-3 の最後の節）のクリア
+    text:
+      ja: |
+        クラークフィルムが作るアニメのシリーズの名は『クロックボーイ：ドリームタウン』。
   - from: interlude-penacony
     text:
       ja: |
         時計屋が生み出した漫画のキャラクターである。
-  - from: penacony-5
-    # 段階: イベント『クロックボーイ：往日の美しき夢』（Ver.2.2）と書物『往日の美しき夢外伝』（HoYoWiki entry 2594）から。
-    #   イベントの発生条件は開拓クエスト「そして、8日目…」のクリアで、どの段階の節かを確かめていないので、第三章の最後の段階に置いた
-    text:
-      ja: |
-        クラークフィルムが作るアニメのシリーズの名は『クロックボーイ：ドリームタウン』。
 related: [watchmaker, clock-studios-theme-park, golden-hour, misha, clockie-plaza, clock-studios, clockie-dreamville]
