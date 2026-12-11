@@ -4,12 +4,16 @@ id: mourning-actors
 category: faction
 name:
   ja: 弔伶人
+aliases:
+  ja:
+    - 伶人   # 本文の「伶人たち」。同じ集まりの別の呼び名
 stages:
   - from: planarcadia-7
     # 名前は planarcadia-7「劇場とその分身」で出る（wikiwiki の開拓行路）。劇団のことは上の書物から
-    # 要確認: 「弔伶人」と「伶人」が同じ集まりの別の呼び名か
     text:
       ja: |
         「愉悦」の派閥の一つ。伶人たちが仮面をかぶって芝居をする劇団で、劇団長は虚照で
         ある。
 related: [elation, nihilux, masked-fools, aha, starfroster]
+match:
+  mode: strict   # 別名の「伶人」が2文字
