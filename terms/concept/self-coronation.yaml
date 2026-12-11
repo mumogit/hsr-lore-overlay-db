@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Self-Coronation（HoYoWiki の「セプター」システムの項目 entry 3185 の英語版）
+id: self-coronation
+category: concept
+name:
+  ja: 自己戴冠
+stages:
+  - from: luofu-3
+    # 段階: 模擬宇宙「黄金と機械」の秘話（wikiwiki のローカルの写し）に出る。「黄金と機械」は「模擬宇宙・第五世界」
+    #   （luofu-1 のあとに遊べる）のクリアで開くので、第二章の最後の段階に置いた。何かはアーカイブ（entry 3185）から
+    text:
+      ja: |
+        機械帝国の2代目の皇帝ルパート2世が、「セプター」システムを使って行おうとした実験。
+related: [rubert-ii, scepter-system, rubert-empire]

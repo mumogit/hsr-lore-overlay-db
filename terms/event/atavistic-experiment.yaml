@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: atavistic experiment（HoYoWiki の派閥「源究の森」entry 3184 と書物 entry 5453 の英語版）
+# 要確認: 英語版では小文字の「atavistic experiment(s)」で、決まった名前か分からない
+id: atavistic-experiment
+category: event
+name:
+  ja: 人類退化実験
+stages:
+  - from: interlude-penacony
+    # 段階: 用語「原始博士」（dr-primitive）の本文がこの名前に触れる段階にそろえた。出どころはピノコニーの幕間（アーカイブ）
+    text:
+      ja: |
+        天才クラブの#64 原始博士が進めている実験。源究の森の学者たちが、いちばん熱心に支えている。
+related: [dr-primitive, atavisearch-forest]
