@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: end-of-time-sceptrum
+category: place
+name:
+  ja: 時の果て（セプター）
+aliases:
+  ja:
+    - text: 時の果て
+      ocr: false   # ふつうの言葉（時の終わり）と重なる。検索だけで見つかる
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「δ-me13」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        セプターの中心の層。捨てられたデータが残る。
+related: [sceptrum-delta-me13]

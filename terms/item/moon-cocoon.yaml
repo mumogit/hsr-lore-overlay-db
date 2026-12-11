@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: moon-cocoon
+category: item
+name:
+  ja: 月の繭
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「オンパロス英雄記」「メール」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、用語「冥界（オンパロス）」（amphoreus-underworld）の段階にそろえた
+    text:
+      ja: |
+        冥界の花畑を照らす光のもととされるもの。
+related: [amphoreus-underworld, castorice]

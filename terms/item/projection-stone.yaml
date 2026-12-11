@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: projection-stone
+category: item
+name:
+  ja: 映写ストーン
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「賊の手の紹介と実践・初級編」「メール」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスの街で使われる石。写真を撮ったり、映像を映したりできる。
+related: [okhema]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: kill-the-king
+category: concept
+name:
+  ja: 王を殺め王となる
+stages:
+  - from: amphoreus-2
+    # 段階: 書物「モーディスの母、ゴルゴ―の遺書」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-2「記憶よ、熱き霧に包まれて」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        クレムノスに伝わる、王を殺した者が次の王になるという伝統。
+related: [castrum-kremnos]

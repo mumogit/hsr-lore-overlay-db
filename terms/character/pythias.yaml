@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かていない。id はローマ字にした
+id: pythias
+category: character
+name:
+  ja: ピュティアス
+stages:
+  - from: amphoreus-5
+    # 段階: 書物「バラバラになったノート」「ペソの日記」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-5「英雄よ、血塗られた願いを果たせ」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        エリュシオンの村の学校の先生。
+related: [aedes-elysiae]

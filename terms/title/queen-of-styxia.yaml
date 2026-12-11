@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: queen-of-styxia
+category: title
+name:
+  ja: スティコシアの女王
+aliases:
+  ja:
+    - text: 「スティコシアの女王」   # 書物での書き方
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「長い名簿」（wikiwiki「本棚/オンパロス」のローカルの写し）と、遺物「酩酊の海域」の物語（wikiwiki のローカルの写し）に出る。用語「スティコシア」（styxia）の段階にそろえた
+    text:
+      ja: |
+        称号の一つ。名前は書かれず、この称号だけで呼ばれる。
+related: [styxia]

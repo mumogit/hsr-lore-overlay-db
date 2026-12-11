@@ -4,6 +4,10 @@ id: nous
 category: character
 name:
   ja: ヌース
+aliases:
+  ja:
+    - text: 万機の王
+      from: amphoreus-8   # 要確認: 書物「δ-me13」に出る呼び名。ヌースを指すとみられるが、名指しはない
 stages:
   - from: herta-space-station
     # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ

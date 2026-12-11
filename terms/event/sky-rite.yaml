@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: sky-rite
+category: event
+name:
+  ja: 天空の祭礼
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「セルヴァの手紙」「眷属系譜の断片」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        昏光の庭の子が8歳で聖物と共鳴する儀式。
+related: [twilight-courtyard, skyfolk]

@@ -8,6 +8,12 @@ aliases:
   ja:
     - text: ステュクスの娘
       from: amphoreus-3   # 本文でこの呼び名に触れる段階
+    - text: EpieiKeia216
+      from: amphoreus-8   # 書物「δ-me13」に出る因子の名。「ルート：死」。章の最後の段階に置いた
+    - text: キャス
+      ocr: false   # 書物「ミュリオン.exe」での呼び方。名前が短く、ほかの言葉の一部と重なる
+    - text: 死影の侍女
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
 stages:
   - from: amphoreus-1
     # 触れた者を死なせることは、開拓日誌（amphoreus-1 の範囲の書物）から

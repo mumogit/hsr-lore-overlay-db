@@ -7,6 +7,10 @@ name:
 aliases:
   ja:
     - ヒアシンシア   # HoYoWiki の「フルネーム」の欄（英語 Hyacinthia）
+    - text: EleOs252
+      from: amphoreus-8   # 書物「δ-me13」に出る因子の名。「ルート：天空」。章の最後の段階に置いた
+    - text: 微光の医師
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
 stages:
   - from: amphoreus-2
     # 先祖が天空の司祭だったことは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-2 で確かめた

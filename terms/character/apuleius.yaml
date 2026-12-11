@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かていない。id はローマ字にした
+id: apuleius
+category: character
+name:
+  ja: アプレイウス
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「七賢人の議定書」「結縄学派の募集要項」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物は神悟の樹庭（囁きの密林）で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。神悟の樹庭（囁きの密林）が出る amphoreus-3 に置いた
+    text:
+      ja: |
+        神悟の樹庭の結縄学派の賢人で、七賢人の一人。
+related: [nodist-school, seven-sages]

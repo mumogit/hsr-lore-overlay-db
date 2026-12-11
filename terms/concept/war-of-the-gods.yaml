@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: war-of-the-gods
+category: concept
+name:
+  ja: 神々の戦い
+stages:
+  - from: luofu-1
+    # 段階: 書物「δ-me13」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では luofu-1「長楽の友よ、青鳥の如く風を待て」の節から出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        星神どうしの戦いを指す言い方。
+related: [aeon]

@@ -9,6 +9,8 @@ aliases:
       from: interlude-luofu-1   # 「巡狩」の姿。羅浮の幕間の1つ目で出る（ゲームで確認）
     - text: 霞空のメイデン
       from: amphoreus-1   # オクヘイマの人々の呼び名。amphoreus-1「異邦の客よ、この世の祈りを聞け」
+    - text: 陰に隠れた異客
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
 stages:
   - from: herta-space-station
     text:

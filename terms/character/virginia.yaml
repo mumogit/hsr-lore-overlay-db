@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かていない。id はローマ字にした
+id: virginia
+category: character
+name:
+  ja: ヴァージニア
+aliases:
+  ja:
+    - text: 吟風卿   # 称号
+stages:
+  - from: amphoreus-6
+    # 段階: 書物「カイザー軍記――偉大なる10の勝利」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-6「曙光よ、星々と残月を払え」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        カイザーの将の一人。「吟風卿」と呼ばれる。
+related: [cerydra]

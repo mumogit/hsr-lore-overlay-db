@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id はローマ字にした
+id: epus-mountains
+category: place
+name:
+  ja: エプス山脈
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「カイザー軍記――偉大なる10の勝利」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        オンパロスの山脈。ヒュペルボレイオスとルキアの間にある。
+related: [hyperborea, lucia]

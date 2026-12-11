@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: garden-of-compassion
+category: place
+name:
+  ja: 慈愛の庭
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「七賢人の議定書」「落涙集」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物は神悟の樹庭（囁きの密林）で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。神悟の樹庭（囁きの密林）が出る amphoreus-3 に置いた
+    text:
+      ja: |
+        神悟の樹庭の一角。蓮食学派がもといた所。
+related: [grove-of-epiphany, lotophagism]

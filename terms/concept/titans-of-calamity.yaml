@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: titans-of-calamity
+category: concept
+name:
+  ja: 災厄のタイタン
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「メルテスの密書」「ドロス義賊列伝」などに出る（wikiwiki「本棚/オンパロス」のローカルの写し）。開拓クエスト「論争よ、長槍に代わり」（amphoreus-3）で手に入る書物にも出る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        人々に災いをもたらす側のタイタンを、まとめて指す呼び方。
+related: [titan]

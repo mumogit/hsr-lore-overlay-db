@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: red-clay
+category: item
+name:
+  ja: 赤土（オンパロス）
+aliases:
+  ja:
+    - text: 赤土
+      ocr: false   # ふつうの言葉（赤い色の土）と重なる。検索だけで見つかる
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「テミス――世界の脈絡」「サバニー人の絶筆」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスの赤い土。建物の材料になる。テミスが広まる前は、お金の代わりにも使われていた。
+  - from: amphoreus-8
+    # 段階: 用語「大地獣」（dromas）の段階にそろえた
+    text:
+      ja: |
+        大地獣が食べる土でもある。
+related: [themis]

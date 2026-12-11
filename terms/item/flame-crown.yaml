@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: flame-crown
+category: item
+name:
+  ja: 炎冠
+stages:
+  - from: amphoreus-5
+    # 段階: 書物「カイザー軍記――偉大なる10の勝利」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。用語「ケリュドラ」（cerydra）の段階にそろえた
+    text:
+      ja: |
+        カイザーが戴く炎の冠。
+related: [cerydra]
+match:
+  mode: strict   # 名前が2文字以下

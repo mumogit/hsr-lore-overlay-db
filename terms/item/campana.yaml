@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かていない。id はローマ字にした
+id: campana
+category: item
+name:
+  ja: カンパナ
+stages:
+  - from: amphoreus-2
+    # 段階: 書物「オンパロス英雄記」「メール」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、ヒアンシーの段階にそろえた
+    text:
+      ja: |
+        エリュシオンなどで使われる、澄んだ音の鳴る鈴。
+related: [aedes-elysiae, hyacine]

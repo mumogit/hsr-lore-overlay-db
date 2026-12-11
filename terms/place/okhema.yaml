@@ -9,6 +9,7 @@ aliases:
     - 「永遠の聖都」
     - text: 「黄昏に沈む城」
       from: amphoreus-4   # 第四章の写し（wikiwiki「第四章」のローカルの写し、2026-07 取得） の amphoreus-4「黎明よ、万象の終焉に輝きを」の場所の欄
+    - 永遠の都   # 書物「ヤヌサポリス占星術入門」などでの書き方
 stages:
   - from: amphoreus-1
     # ケファレの名は 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で出る
