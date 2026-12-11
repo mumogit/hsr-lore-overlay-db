@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: five major periods（HoYoWiki の書物「オンパロスの暦法」 entry 3488 の英語版）
+id: five-major-periods
+category: concept
+name:
+  ja: 五大刻
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「オンパロスの暦法」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスで1日を5つに分けた時の区切り。ケファレが定めたとされる。それぞれの刻は、さらに5つの「針」に分かれる。
+related: [kephale, entry-hour, curtain-fall-hour]

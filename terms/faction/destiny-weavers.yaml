@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Destiny Weaver（HoYoWiki の書物「運命の織り手の密書」 entry 3516 の英語版）
+id: destiny-weavers
+category: faction
+name:
+  ja: 運命の織り手
+stages:
+  - from: amphoreus-2
+    # 段階: 書物「運命の織り手の密書」「予言の真相に関する考察」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。開拓クエスト「辿りし道よ、今一度道しるべとなれ」（amphoreus-2）で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        空や運命の糸を読み、預言を守るヤヌサポリスの女性たち。
+related: [janusopolis, holy-maiden]

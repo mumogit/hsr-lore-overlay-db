@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Last Veranda（HoYoWiki の書物「リポ全詩集」 entry 3501 の英語版）
+id: the-last-veranda
+category: item
+name:
+  ja: 最後の庭園
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「リポ全詩集」「古びた日記」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        詩人リポが初めて書いた詩。
+related: [castrum-kremnos]
