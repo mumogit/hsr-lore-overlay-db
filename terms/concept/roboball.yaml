@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Roboball（HoYoWiki の遺物「星々の競技場」entry 1238 の英語版。「タイキヤンモーターボール」は Taikiyan Roboball）
+id: roboball
+category: concept
+name:
+  ja: モーターボール
+aliases:
+  ja:
+    - タイキヤンモーターボール
+stages:
+  - from: interlude-luofu-2
+    # 段階: 本編の interlude-luofu-2「再訪、天舟演武」の会話に「タイキヤンモーターボール」として出る（HoYoWiki entry 2984）ので、その段階に置いた。
+    #   次元界オーナメント「星々の競技場」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 1238 の日英）から
+    text:
+      ja: |
+        推進防具を着けた選手たちが、7人ずつの2チームに分かれて鉄球を争う競技。タイキヤンで生まれた。
+related: [taikiyan, taikiyan-stadium, taikiyan-roboball-association, interastral-peace-media]

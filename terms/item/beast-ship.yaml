@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: beast ship（HoYoWiki の遺物「奔狼の都藍王朝」entry 2650 の英語版「beast ships」。遺物「深い牢獄の囚人」entry 1600、書物『大敵名簿』entry 1123 の英語版でも beast ships）
+# 要確認: 英語名。英語版ではどれも小文字の「beast ships」。決まった名前とみて id にした
+id: beast-ship
+category: item
+name:
+  ja: 獣艦
+stages:
+  - from: interlude-luofu-3
+    # 段階: 本編の interlude-luofu-3「俎板の鯉、掌中の魂」に出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）ので、その段階に置いた。用語「猟群」（pack）が書物『大敵名簿』に触れる段階でもある。
+    #   遺物「奔狼の都藍王朝」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 2650 の日英）、遺物「深い牢獄の囚人」の物語、書物『大敵名簿』（HoYoWiki entry 1123）の日英から
+    text:
+      ja: |
+        歩離人が星々の間を跳ぶのに使う、獣の艦。捕食・攻撃・繁殖の力を持つ生き物の宇宙船とされ、「器獣」とも呼ばれる。
+related: [borisin, mechabeast, pack, xianzhou-alliance]
+match:
+  mode: strict   # 名前が2文字以下

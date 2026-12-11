@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: mechabeast（HoYoWiki の遺物「奔狼の都藍王朝」entry 2650 の英語版。書物『大敵名簿』entry 1123 の英語版でも mechabeasts）
+id: mechabeast
+category: item
+name:
+  ja: 器獣
+stages:
+  - from: interlude-luofu-3
+    # 段階: 書物『大敵名簿』（HoYoWiki entry 1123）に出る。用語「猟群」（pack）がこの書物に触れる段階にそろえた。
+    #   遺物「奔狼の都藍王朝」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 2650 の日英）、書物『曜青新兵一般教養マニュアル：歩離猟群概説』（entry 2986）にも出る
+    text:
+      ja: |
+        歩離人が遺伝子巫術で選び育て、乗りこなす戦いの獣。歩離人の艦も「器獣」と呼ばれることがある。
+related: [borisin, beast-ship, idenshi-fujutsu, sorya, buki-bokujo]
+match:
+  mode: strict   # 名前が2文字以下

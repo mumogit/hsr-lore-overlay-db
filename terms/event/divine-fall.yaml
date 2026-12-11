@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Divine Fall（HoYoWiki の遺物「折れた竜骨」entry 1235 の英語版）
+id: divine-fall
+category: event
+name:
+  ja: 神隕
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        仙舟「岱輿」の残骸が、タラサの伊須磨州の海に落ちてきた出来事を、伊須磨州で呼ぶ名。
+related: [xianzhou-daiyu, insumousu, divine-fall-day]
+match:
+  mode: strict   # 名前が2文字以下

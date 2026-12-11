@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。英語版では小文字の「a treasured divine fragment」で、決まった名前か分からない。id はローマ字にした
+id: seinaru-kirinuki
+category: item
+name:
+  ja: 聖なる切り抜き
+stages:
+  - from: planarcadia-8
+    # 段階: 遺物「星巡るナビゲーター「シケン」」の物語（wikiwiki「遺物/星巡るナビゲーター「シケン」」のローカルの写しと、HoYoWiki entry 5345 の日英）にだけ出る。侵蝕トンネル・観火の路（二相楽園／雲の島駅）。トンネルがある第五章の最後の段階
+    text:
+      ja: |
+        エコヤに伝わる貴重な遺物。エコヤ人を導いた神の記録が残るとされる。
+related: [ekhoya, akasha-system, elation]

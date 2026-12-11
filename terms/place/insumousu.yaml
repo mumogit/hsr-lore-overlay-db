@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Insumousu（HoYoWiki の遺物「折れた竜骨」entry 1235 の英語版）
+id: insumousu
+category: place
+name:
+  ja: 伊須磨州
+aliases:
+  ja:
+    - 伊須磨州自治区
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）に出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   遺物「神業を探求する名匠」（planarcadia-8）の物語、書物『要薬分剤』（HoYoWiki entry 1386）、消耗品「乾燥型非常灯」（entry 1676）などにも出るが、手に入る段階を確かめていないので遺物の段階にした
+    text:
+      ja: |
+        タラサにある自治区。海に落ちた仙舟「岱輿」の残骸を住まいにしている。住民は若いうちは陸で、年を取ると海の底で暮らす。
+related: [xianzhou-daiyu, divine-fall, divine-fall-day, xianzhou-alliance]

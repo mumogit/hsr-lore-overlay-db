@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Incomplete One（HoYoWiki の遺物「宝命長存の蒔者」entry 1236 と書物『丹枢の日記』entry 818 の英語版）
+id: incomplete-one
+category: concept
+name:
+  ja: 天欠者
+stages:
+  - from: luofu-1
+    # 段階: 書物『丹枢の日記』（HoYoWiki entry 818）に出る。この書物は luofu-1「盲を以て明と為す、天の戮民」で出てくる。遺物「宝命長存の蒔者」（luofu-3）の物語にも出る
+    text:
+      ja: |
+        仙舟で、目や腕など体の一部が生まれつき欠けていたり、育たなかったりした者を指す呼び方。
+related: [dan-shu, xianzhou-luofu, alchemy-commission]

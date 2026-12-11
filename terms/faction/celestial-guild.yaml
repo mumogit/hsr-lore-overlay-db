@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Celestial Guild（HoYoWiki の遺物「折れた竜骨」entry 1235 と書物『羅浮天舶司商会名簿』entry 812 の英語版）
+id: celestial-guild
+category: faction
+name:
+  ja: 天駆商会
+stages:
+  - from: luofu-3
+    # 段階: 書物『羅浮天舶司商会名簿』（HoYoWiki entry 812 の日英）に出る。書物が出る段階を確かめられないので、羅浮の章の最後の段階に置いた。
+    #   次元界オーナメント「折れた竜骨」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 1235 の日英）にも出る
+    text:
+      ja: |
+        仙舟「羅浮」の天舶司に属する商会で、芸術品や出版物などの文化製品の貿易を受け持つ。
+related: [sky-faring-commission, whistling-flames, xianzhou-luofu, divine-fall-day]

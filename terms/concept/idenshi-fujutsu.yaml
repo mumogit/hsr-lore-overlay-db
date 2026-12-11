@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版では小文字の「gene witchcraft」。書物『歩離猟群概説』（entry 2986）の「遺伝子祈祷術」は英語で「genetic witchcraft」で、決まった名前か分からない。id はローマ字にした
+id: idenshi-fujutsu
+category: concept
+name:
+  ja: 遺伝子巫術
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「奔狼の都藍王朝」の物語（wikiwiki「遺物/次元界オーナメント/奔狼の都藍王朝」のローカルの写しと、HoYoWiki entry 2650 の日英）にだけ出る。次元界オーナメント（階差宇宙・永遠の喜劇）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        歩離人が器獣を選び育てるのに使う、生き物の遺伝子を操る術。
+related: [borisin, mechabeast, buki-bokujo]

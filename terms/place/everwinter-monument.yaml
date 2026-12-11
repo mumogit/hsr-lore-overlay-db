@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Everwinter Monument（HoYoWiki の遺物「建創者のベロブルグ」entry 151 の英語版）
+id: everwinter-monument
+category: place
+name:
+  ja: 常冬の碑
+stages:
+  - from: jarilo-vi-1
+    # 段階: jarilo-vi-1「常冬の城の夜」で行政区の名所として出る（wikiwiki「第一章」）。遺物「建創者のベロブルグ」（jarilo-vi-2）の物語にも出る
+    text:
+      ja: |
+        ベロブルグの行政区にある記念碑。碑文に、ベロブルグを築いた建創者たちのことが書かれている。
+related: [administrative-district, belobog, architects]

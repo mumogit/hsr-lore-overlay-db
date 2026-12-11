@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Taikiyan Stadium（HoYoWiki の遺物「星々の競技場」entry 1238 の英語版）
+id: taikiyan-stadium
+category: place
+name:
+  ja: タイキヤン競技場
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「星々の競技場」の物語（wikiwiki「遺物/次元界オーナメント/星々の競技場」のローカルの写しと、HoYoWiki entry 1238 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        タイキヤンで最も大きな競技場。モーターボールの試合が行われ、昼のように明るい夜が続く。
+related: [taikiyan, roboball]

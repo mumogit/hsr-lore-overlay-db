@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Thought Fragment（HoYoWiki の遺物「星の光を隠した隠者」entry 4013 の英語版）
+id: thought-fragment
+category: concept
+name:
+  ja: 思考の切片
+aliases:
+  ja:
+    - 「思考の切片」計画
+stages:
+  - from: amphoreus-8
+    # 段階: 遺物「星の光を隠した隠者」の物語（wikiwiki「遺物/星の光を隠した隠者」のローカルの写しと、HoYoWiki entry 4013 の日英）にだけ出る。侵蝕トンネル・隠救の路（オンパロス／無名のタイタンの大墓）。トンネルがある第四章の最後の段階
+    #   ライコスがもとはザンダーであることは、用語「ライコス」（lygus）の amphoreus-8 の本文と同じ段階。物語では「リュクルゴス」と書く
+    text:
+      ja: |
+        ザンダー・ワン・クワバラが自分を消すときに、銀河のさまざまな時空に散らした分身たち。ザンダーの一面ずつを持ち、互いに連絡を取らない。ライコスはその一つとされる。
+related: [zandar-one-kuwabara, lygus, polka-kakamond, nous]

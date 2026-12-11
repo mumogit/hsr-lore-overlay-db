@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Silverscale Lake（HoYoWiki の遺物「星の光を隠した隠者」entry 4013 の英語版）
+id: silverscale-lake
+category: place
+name:
+  ja: 銀鱗湖
+stages:
+  - from: amphoreus-8
+    # 段階: 遺物「星の光を隠した隠者」の物語（wikiwiki「遺物/星の光を隠した隠者」のローカルの写しと、HoYoWiki entry 4013 の日英）にだけ出る。侵蝕トンネル・隠救の路（オンパロス／無名のタイタンの大墓）。トンネルがある第四章の最後の段階
+    text:
+      ja: |
+        ザンダー・ワン・クワバラの師が隠居していた湖。
+related: [zandar-one-kuwabara, astral-computer]

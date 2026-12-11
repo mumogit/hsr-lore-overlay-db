@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The Old Verdant Home（HoYoWiki の遺物「奔狼の都藍王朝」entry 2650 の英語版。「青丘の星」は Planet of Verdant）
+id: old-verdant-home
+category: place
+name:
+  ja: 青丘
+aliases:
+  ja:
+    - 青丘の星
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「奔狼の都藍王朝」の物語（wikiwiki「遺物/次元界オーナメント/奔狼の都藍王朝」のローカルの写しと、HoYoWiki entry 2650 の日英）にだけ出る。次元界オーナメント（階差宇宙・永遠の喜劇）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   遺物「風雲を薙ぎ払う勇烈」（penacony-5）の物語にも出る。曜青の「青丘軍」「青丘衛」「青丘洞天」などの名にも使われるが、星としての「青丘」は遺物の物語にだけ出る
+    text:
+      ja: |
+        狐族と歩離人の祖先が暮らしていたとされる星。「歩離」はこの星の言葉で狼を意味する。
+related: [foxian, borisin, duran, verdant-knights, vulpesummer]
+match:
+  mode: strict   # 名前が2文字以下

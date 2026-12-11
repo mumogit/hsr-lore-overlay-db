@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Taikiyan（HoYoWiki の遺物「星々の競技場」entry 1238 の英語版「Planet Taikiyan」）
+id: taikiyan
+category: place
+name:
+  ja: タイキヤン
+aliases:
+  ja:
+    - タイキヤン星
+stages:
+  - from: interlude-luofu-2
+    # 段階: 本編の interlude-luofu-2「再訪、天舟演武」の会話に出る（HoYoWiki entry 2984）ので、その段階に置いた。
+    #   次元界オーナメント「星々の競技場」の物語（wikiwiki のローカルの写しと、HoYoWiki entry 1238 の日英）から
+    text:
+      ja: |
+        一年中夜が続く小さな惑星。スターピースカンパニーが古い宇宙船を処分する港だったが、今はモーターボールの聖地。
+related: [roboball, taikiyan-stadium, interastral-peace-corporation, traditional-project-department]
