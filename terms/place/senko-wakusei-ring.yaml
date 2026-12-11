@@ -6,8 +6,9 @@ category: place
 name:
   ja: 穿孔惑星リング
 stages:
-  - from: jarilo-vi-2
+  - from: interlude-herta
     # 段階: 次元界オーナメント「天体階差機関」の物語（wikiwiki「遺物/次元界オーナメント/天体階差機関」のローカルの写しと、HoYoWiki entry 149 の日英）にだけ出る。模擬宇宙・第五世界。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「スクリュー星」（planet-screwllum）が出る段階（interlude-herta）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
     text:
       ja: |
         スクリュー星を巡る惑星の環。長方形の穴が並んだ巨大なテープで、星の仕組みのすべてが記されている。

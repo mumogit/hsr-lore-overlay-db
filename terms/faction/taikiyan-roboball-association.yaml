@@ -5,8 +5,9 @@ category: faction
 name:
   ja: タイキヤンモーターボール協会
 stages:
-  - from: jarilo-vi-2
+  - from: interlude-luofu-2
     # 段階: 遺物「星々の競技場」の物語（wikiwiki「遺物/次元界オーナメント/星々の競技場」のローカルの写しと、HoYoWiki entry 1238 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「モーターボール」（roboball）が出る段階（interlude-luofu-2）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
     text:
       ja: |
         モーターボールの競技団体。最初の試合ルールを定めた。

@@ -5,8 +5,9 @@ category: concept
 name:
   ja: 狼の冬
 stages:
-  - from: jarilo-vi-2
+  - from: interlude-luofu-2
     # 段階: 遺物「奔狼の都藍王朝」の物語（wikiwiki「遺物/次元界オーナメント/奔狼の都藍王朝」のローカルの写しと、HoYoWiki entry 2650 の日英）にだけ出る。次元界オーナメント（階差宇宙・永遠の喜劇）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「青丘」（old-verdant-home）が出る段階（interlude-luofu-2）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
     text:
       ja: |
         青丘で、狼の神が霜を降らせ、飢えをもたらすとされる季節。

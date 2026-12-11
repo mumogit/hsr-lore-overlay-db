@@ -5,8 +5,9 @@ category: concept
 name:
   ja: 潮騒の月
 stages:
-  - from: jarilo-vi-2
+  - from: luofu-3
     # 段階: 遺物「折れた竜骨」の物語（wikiwiki「遺物/次元界オーナメント/折れた竜骨」のローカルの写しと、HoYoWiki entry 1235 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第七世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「伊須磨州」（insumousu）が出る段階（luofu-3）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
     text:
       ja: |
         伊須磨州の暦の月の一つ。この月の第二の休息日が神隕祭。

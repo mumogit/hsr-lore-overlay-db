@@ -14,3 +14,4 @@ stages:
 related: [izumo, takamagahara, yaoyorozu-no-kami, edict-edge]
 match:
   mode: strict   # 名前が2文字以下
+  ocr: false   # 本編の「神狩り」の中に当たる

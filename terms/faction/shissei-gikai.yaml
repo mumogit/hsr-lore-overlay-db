@@ -6,8 +6,9 @@ category: faction
 name:
   ja: 執政議会
 stages:
-  - from: jarilo-vi-2
+  - from: penacony-1
     # 段階: 次元界オーナメント「蒼穹戦線グラモス」の物語（wikiwiki「遺物/次元界オーナメント/蒼穹戦線グラモス」のローカルの写しと、HoYoWiki entry 1599 の日英）から。HoYoWiki の星神「タイズルス」の項目（entry 892）にも同じ文があるが、段階に結びつかない。次元界オーナメント（模擬宇宙・第八世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    #   本文が前提にしている用語「グラモス」（glamoth）が出る段階（penacony-1）より早くしないよう、そろえた。遺物は jarilo-vi-2 から手に入る
     text:
       ja: |
         グラモス共和国の政治を担った議会。
