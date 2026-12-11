@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cosmic Big Lotto（HoYoWiki の奇物「銀河ビッグロッタリー」entry 936 の英語版）
+id: cosmic-big-lotto
+category: concept
+name:
+  ja: 銀河ビッグロッタリー
+stages:
+  - from: herta-space-station
+    # 段階: 模擬宇宙の奇物の名前として出る（HoYoWiki entry 936）。用語「模擬宇宙」（simulated-universe）の最初の段階にそろえた
+    # 宝くじであることは、チャットの吹き出し「銀河ロッタリー」entry 10721 の文から
+    text:
+      ja: |
+        宇宙の宝くじ。
+related: [simulated-universe, beatrice-mellanine]

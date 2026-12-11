@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。イベントの英語名「Pixel Plane Rumble」（entry 5341）からの仮の id。ゲームの名前そのものの英語は確かめていない
+id: pixel-plane
+category: item
+name:
+  ja: ドット絵飛行機
+stages:
+  - from: planarcadia-2
+    # 段階: イベント「ドット絵飛行機ウォーズ」（HoYoWiki entry 5341）は、開拓クエスト「荒れ狂う暁の空」（planarcadia-2）のあとに遊ぶよう勧められている。その段階に置いた
+    # ゲームのことは、entry 5341 と「ドットコアのカセット」entry 5506 から
+    text:
+      ja: |
+        二相楽園で昔に親しまれた、名作のゲーム。
+related: [planarcadia]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Star Rail FEST（HoYoWiki の「「星穹列車FES」応援ペンライト」entry 5156 と「星穹列車FES会場パトロール日誌」entry 5320 の英語版）
+id: star-rail-fest
+category: event
+name:
+  ja: 星穹列車FES
+stages:
+  - from: planarcadia-2
+    # 段階: イベント「初ランド」（HoYoWiki entry 5342）は、開拓クエスト「荒れ狂う暁の空」（planarcadia-2）のあとに遊ぶよう勧められている。その段階に置いた
+    # 催しのことは、HoYoWiki の entry 5156・5320・5342 から
+    text:
+      ja: |
+        二相楽園で開かれる、星穹列車をテーマにした催し。
+related: [astral-express, planarcadia, wispae-amusement-park]

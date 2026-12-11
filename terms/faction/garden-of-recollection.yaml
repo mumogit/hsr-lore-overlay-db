@@ -5,10 +5,17 @@ name:
   ja: ガーデン・オブ・リコレクション
 # 別名「ガーデン」は、ふつうの言葉と同じ形なので入れない（報告に書いた）
 stages:
+  - from: jarilo-vi-2
+    # ヤリーロ-VI の章の冒険クエスト「儚い光陰」（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）で、ガーデンの使者が列車に来る。
+    #   発生の段階を確かめられないので、章の最後の段階に置いた。メモキーパーであることと居場所（列車のラウンジ）は、HoYoWiki の NPC「メッセンジャー」entry 861
+    text:
+      ja: |
+        記憶を集める者たちの集まり。そのメモキーパーの「メッセンジャー」が星穹列車の
+        ラウンジにいて、物資と引き換えに記憶を求める。
   - from: penacony-1
     text:
       ja: |
         「記憶」の運命を歩む派閥で、星神は浮黎。属する者はメモキーパーと呼ばれ、
         取引や写し取り、盗みなどで貴重な記憶を集める。真実も虚構も神話にすぎず、
         人の存在を証明する記憶こそが宝だと考える。
-related: [memokeeper, black-swan, memory-bubble, fuli, remembrance, the-dahlia, cremators]
+related: [memokeeper, black-swan, memory-bubble, fuli, remembrance, the-dahlia, cremators, astral-express]

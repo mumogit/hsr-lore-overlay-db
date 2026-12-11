@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wispae Amusement Park（HoYoWiki のイベント「初ランド」entry 5342 の英語版）
+id: wispae-amusement-park
+category: place
+name:
+  ja: 初ランド
+stages:
+  - from: planarcadia-2
+    # 段階: イベント「初ランド」（HoYoWiki entry 5342）は、開拓クエスト「荒れ狂う暁の空」（planarcadia-2）のあとに遊ぶよう勧められている。その段階に置いた
+    text:
+      ja: |
+        二相楽園の絵の世界に作られる、初たちのための遊園地。星穹列車FES の一つとして作られる。
+related: [star-rail-fest, planarcadia]

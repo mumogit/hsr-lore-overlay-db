@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Letter to Roan（HoYoWiki の書物『栄への手紙』entry 10695 の英語版）
+id: letter-to-roan
+category: item
+name:
+  ja: 栄への手紙
+stages:
+  - from: planarcadia-8
+    # 段階: 書物が出る段階を確かめられないので、二相楽園の章の最後の段階に置いた。中身は HoYoWiki の entry 10695
+    text:
+      ja: |
+        隆介が、妻の栄にあてて書いた手紙。出されることはなかった。
+related: [ryusuke, roan, himeko, anacocchi-system, great-resplendence, rumbas-system]

@@ -12,7 +12,7 @@ stages:
       ja: |
         グラフィエ一族で、百年に一人と言われた絵の天才。隆介の妻で、姫子の母。
         29歳のとき、風化の呪いのために亡くなった。
-related: [graphia-family, ryusuke, himeko, weathering-curse]
+related: [graphia-family, ryusuke, himeko, weathering-curse, letter-to-roan]
 match:
   mode: strict   # 1文字の名前。画面の「栄光」「繁栄」などに広く一致するおそれがある
   ocr: false     # 画面の照合から外して検索だけにする
