@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fluffy Across the Blue（HoYoWiki の書物 entry 5309 と entry 4765 の英語版）
+id: fluffy-across-the-blue
+category: item
+name:
+  ja: 青天航路もふもふ号
+stages:
+  - from: planarcadia-2
+    # 段階: 用語「虚照」（nihilux）の本文がこの名前に触れる段階にそろえた。出どころは第五章
+    text:
+      ja: |
+        二相楽園の漫画。作者は二次元ホース（虚照）である。
+related: [nihilux]

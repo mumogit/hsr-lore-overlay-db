@@ -8,6 +8,6 @@ stages:
     text:
       ja: |
         仙舟「羅浮」の丹鼎司の長「司鼎」に新しく就いた医士。薫香を使う。
-related: [alchemy-commission, vidyadhara-preceptors, taoran]
+related: [alchemy-commission, vidyadhara-preceptors, taoran, cauldron-master]
 match:
   mode: strict   # 2文字の固有の名前

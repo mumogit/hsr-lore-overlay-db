@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cosmic Combat Ability Calculation System（HoYoWiki の書物 entry 4910 の英語版）
+id: cosmic-combat-ability-calculation-system
+category: concept
+name:
+  ja: 銀河戦力演算システム
+stages:
+  - from: planarcadia-8
+    # 段階: 用語「コズミック・フォース」（cosmicon）の本文がこの名前に触れる段階にそろえた。出どころは書物
+    text:
+      ja: |
+        天才クラブの#84 スティーブン・ロイドが考えたもの。二相楽園のゲーム「コズミック・フォース」のもとになった。
+related: [stephen-lloyd, cosmicon]

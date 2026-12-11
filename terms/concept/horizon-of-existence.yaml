@@ -4,6 +4,9 @@ id: horizon-of-existence
 category: concept
 name:
   ja: 存在の地平線
+aliases:
+  ja:
+    - 虚無の視界
 stages:
   - from: penacony-3
     text:

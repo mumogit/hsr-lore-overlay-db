@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki で見つからない。id はローマ字にした
+id: razalina-no-sokuryoho
+category: concept
+name:
+  ja: ラザリナの測量法
+stages:
+  - from: penacony-3
+    # 段階: 用語「ラザリナ」（razalina）の本文がこの名前に触れる段階にそろえた。出どころは第三章
+    text:
+      ja: |
+        ラザリナが残した、記憶域の流れを測る方法。
+related: [razalina, memory-zone]

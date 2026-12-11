@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Whistling Flames（HoYoWiki の書物 entry 5411 の英語版「the Whistling Flames guild」）
+id: whistling-flames
+category: faction
+name:
+  ja: 鳴火
+aliases:
+  ja:
+    - 鳴火商団
+stages:
+  - from: luofu-1
+    # 段階: 用語「停雲」（tingyun）の本文がこの名前に触れる段階にそろえた。出どころは第二章（アーカイブ）
+    text:
+      ja: |
+        仙舟「羅浮」の天舶司に属する商団の一つ。停雲が属している。
+related: [sky-faring-commission, tingyun]
+match:
+  mode: strict   # 2文字の名前

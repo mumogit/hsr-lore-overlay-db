@@ -5,6 +5,9 @@ id: evernight
 category: character
 name:
   ja: 長夜月
+aliases:
+  ja:
+    - オンパロスの三月
 stages:
   - from: amphoreus-6
     # 名前と「オンパロスの三月」、三月なのかとの関わりは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-6 で確かめた。

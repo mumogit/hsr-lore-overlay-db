@@ -11,6 +11,6 @@ stages:
     text:
       ja: |
         歩離人の犀犬猟群の「策問官」。呼雷の子孫。
-related: [pack, borisin, hoolay, jiaoqiu]
+related: [pack, borisin, hoolay, jiaoqiu, rhinohound-pack, sakumonkan]
 match:
   mode: strict   # 2文字の固有の名前

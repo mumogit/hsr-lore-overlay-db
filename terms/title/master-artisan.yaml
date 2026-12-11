@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Master Artisan（HoYoWiki の書物「地衡司司衡からの手紙」entry 1683 の英語版「Master Artisan Gongshu」）
+id: master-artisan
+category: title
+name:
+  ja: 大工正
+stages:
+  - from: luofu-3
+    # 段階: 用語「公輸先生」（master-gongshu）の本文がこの名前に触れる段階にそろえた。出どころは第二章
+    text:
+      ja: |
+        仙舟「羅浮」の工造司の役。公輸先生がこの役にある。
+related: [artisanship-commission, master-gongshu]

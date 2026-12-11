@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Goethe Hotel（HoYoWiki の書物「ゲーテホテル・アフタヌーンティーメニュー」entry 569 の英語版「Goethe Hotel Tea Time Menu」）
+id: goethe-hotel
+category: place
+name:
+  ja: ゲーテホテル
+stages:
+  - from: jarilo-vi-1
+    # jarilo-vi-1「常冬の城の夜」（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
+    text:
+      ja: |
+        ベロブルグの上層部にあるホテル。
+related: [belobog, goethe-restaurant]

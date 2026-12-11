@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Realm-Keeping Commissioner（HoYoWiki の書物「地衡司司衡からの手紙」entry 1683 の英語版「Correspondence From Realm-Keeping Commissioner」）
+id: realm-keeping-commissioner
+category: title
+name:
+  ja: 司衡
+stages:
+  - from: luofu-3
+    # 段階: 用語「地衡司」（realm-keeping-commission）の本文がこの名前に触れる段階にそろえた。出どころは書物
+    text:
+      ja: |
+        仙舟「羅浮」の地衡司の長の呼び名。
+related: [realm-keeping-commission]
+match:
+  mode: strict   # 2文字の名前

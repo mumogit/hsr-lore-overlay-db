@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Chief Counselor（HoYoWiki の書物「仙舟「玉殿」からの監察報告」entry 809 の英語版「Chief Counselor Qingzu」）
+id: chief-counselor
+category: title
+name:
+  ja: 策士長
+stages:
+  - from: luofu-1
+    # 段階: 用語「青鏃」（qingzu）の本文がこの名前に触れる段階にそろえた。出どころは第二章
+    text:
+      ja: |
+        仙舟「羅浮」の神策府の役職。青鏃がこの役にある。
+related: [seat-of-divine-foresight, qingzu]

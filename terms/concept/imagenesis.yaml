@@ -10,6 +10,6 @@ stages:
       ja: |
         二相楽園で、人々の願いの力を形にして、命あるものや物を生み出す技。この技を
         使う者は「幻造師」と呼ばれる。
-related: [imagenae, graphia-family, wishpower, phantasmoon, motoko]
+related: [imagenae, graphia-family, wishpower, phantasmoon, motoko, imagenist]
 match:
   mode: strict   # 2文字の固有の言葉

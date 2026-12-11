@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の不死途 entry 4781 の英語版では「detective agency」とだけ出る。そこからの仮の id にした
+id: ashveil-detective-agency
+category: place
+name:
+  ja: 不死途探偵事務所
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「不死途」（ashveil）の本文がこの名前に触れる段階にそろえた。出どころは第五章
+    text:
+      ja: |
+        二相楽園の鳩川区にある、不死途が営む探偵事務所。
+related: [ashveil, planarcadia]

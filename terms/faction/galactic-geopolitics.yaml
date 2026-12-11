@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Galactic Geopolitics（HoYoWiki の地名「ヘルタ」entry 951 の英語版の「Research Departments」の欄。日本語版の「部署」の欄と並びを照らして当てた）
+# 要確認: 英語名。英語版の欄は日本語版と並びが違い、どれが銀河法政課かを名前の意味から当てた
+id: galactic-geopolitics
+category: faction
+name:
+  ja: 銀河法政課
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「ステーション特派」（Ver.1.3）の依頼の一覧（wikiwiki のローカルの写し）。参加の条件は開拓レベル21だけなので、
+    #   用語「宇宙ステーション「ヘルタ」」と同じく、第一章の最後の段階に置いた
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の課の一つ。
+related: [herta-space-station]

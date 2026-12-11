@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Alchemist（HoYoWiki の書物「丹枢の日記」entry 818 の英語版「Chief Alchemist of the Alchemy Commission」〈丹士長〉から）
+# 要確認: 英語名。英語版で確かめられたのは「丹士長」の Chief Alchemist だけ
+id: alchemist
+category: title
+name:
+  ja: 丹士
+stages:
+  - from: luofu-1
+    # 段階: 用語「丹枢」（dan-shu）の本文がこの名前に触れる段階にそろえた。出どころは第二章
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の医者の役職。丹枢がこの役にある。
+related: [alchemy-commission, dan-shu]
+match:
+  mode: strict   # 2文字の名前

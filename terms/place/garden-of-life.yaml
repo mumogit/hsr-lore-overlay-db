@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Garden of Life（要確認）
+# 要確認: 英語名。HoYoWiki の、日本語版でこの名前が出る項目（キメラの部屋の飾り entry 10442 など）は、英語版の本文が空
+id: garden-of-life
+category: place
+name:
+  ja: 生命の花園
+stages:
+  - from: amphoreus-8
+    # 段階: 用語「キメラ」（chimera）の本文がこの名前に触れる段階にそろえた。出どころは第四章とイベント
+    text:
+      ja: |
+        オクヘイマにある、キメラを育てる所。
+related: [chimera, okhema]

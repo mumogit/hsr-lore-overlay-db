@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clockie Plaza（HoYoWiki の地名「ピノコニー」entry 1804 の英語版）
+id: clockie-plaza
+category: place
+name:
+  ja: クロックボーイ広場
+stages:
+  - from: penacony-1
+    # 段階: 用語「黄金の刻」（golden-hour）の本文がこの名前に触れる段階にそろえた。出どころは第三章
+    text:
+      ja: |
+        黄金の刻の中央にある広場。クロックボーイの像がある。
+related: [golden-hour, clockie]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Amicassador（HoYoWiki の「接渡使の印鑑」entry 1412 の英語版「The Amicassador’s Seal」）
+id: amicassador
+category: title
+name:
+  ja: 接渡使
+stages:
+  - from: luofu-1
+    # 段階: 用語「停雲」（tingyun）の本文がこの名前に触れる段階にそろえた。出どころは第二章
+    text:
+      ja: |
+        仙舟「羅浮」の天舶司の役職。停雲がこの役にある。
+related: [sky-faring-commission, tingyun]

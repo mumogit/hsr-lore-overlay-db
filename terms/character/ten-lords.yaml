@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ten-Lords（HoYoWiki の書物「十王司重罪人名簿」entry 1689 の英語版「Ten-Lords Commission」、寒鴉 entry 1537 の「Ordained by the Ten-Lords」）
+id: ten-lords
+category: character
+name:
+  ja: 十王
+stages:
+  - from: luofu-1
+    # 段階: 用語「十王司」（ten-lords-commission）の本文がこの名前に触れる段階にそろえた。出どころは第二章と羅浮の幕間（アーカイブ）
+    text:
+      ja: |
+        十王司の判官に、力や体（傀儡）を授ける存在。
+related: [ten-lords-commission, judge, xueyi, hanya]
+match:
+  mode: strict   # 2文字の名前

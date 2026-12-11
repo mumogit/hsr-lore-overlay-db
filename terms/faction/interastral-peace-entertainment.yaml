@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interastral Peace Entertainment（HoYoWiki の entry 8782・3728 の英語版）
+id: interastral-peace-entertainment
+category: faction
+name:
+  ja: スターピースエンターテインメント
+stages:
+  - from: planarcadia-6
+    # 段階: 用語「千星シティ」（astropolis）の本文がこの名前に触れる段階にそろえた。出どころは第五章の後半とイベント
+    text:
+      ja: |
+        スターピースカンパニーの娯楽の部門とみられる。本部は千星シティにある。
+related: [interastral-peace-corporation, astropolis]

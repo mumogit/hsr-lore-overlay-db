@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Criminal Directory（HoYoWiki の書物「十王司重罪人名簿」entry 1689 の英語版「Ten-Lords Commission Criminal Directory」）
+id: criminal-directory
+category: item
+name:
+  ja: 重罪人名簿
+aliases:
+  ja:
+    - 十王司重罪人名簿
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「呼雷」（hoolay）の本文がこの名前に触れる段階にそろえた。出どころは書物（幕間後編）
+    text:
+      ja: |
+        十王司の重罪人を記した名簿。呼雷などが載っている。
+related: [ten-lords-commission, hoolay]

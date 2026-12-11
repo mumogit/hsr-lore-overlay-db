@@ -17,6 +17,6 @@ stages:
       ja: |
         歳陽の祖とされる「火皇」を封じており、焔輪鋳煉宮でその力を取り出して使って
         いる。持明族の龍尊・炎庭君もこの船にいる。
-related: [xianzhou-alliance, huaiyan, yunli, heliobus, ardens-regia]
+related: [xianzhou-alliance, huaiyan, yunli, heliobus, ardens-regia, flamewheel-forge]
 match:
   mode: strict   # 別名「朱明」は2文字の固有の名前

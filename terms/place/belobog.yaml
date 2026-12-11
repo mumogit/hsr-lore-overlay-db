@@ -3,6 +3,9 @@ id: belobog
 category: place
 name:
   ja: ベロブルグ
+aliases:
+  ja:
+    - 存護の都
 stages:
   - from: jarilo-vi-1
     text:

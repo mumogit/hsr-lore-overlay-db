@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki のアベンチュリン entry 1920 の日本語版のロード画面の文に出るが、英語版にロード画面の文がない。id はローマ字にした
+id: pluchen
+category: place
+name:
+  ja: プルーチェン
+stages:
+  - from: penacony-1
+    # 段階: 用語「ツガンニヤ」（sigonia）の本文がこの名前に触れる段階にそろえた。出どころはロード画面
+    text:
+      ja: |
+        ツガンニヤ星域に接する3つの星系の一つ。
+related: [sigonia]

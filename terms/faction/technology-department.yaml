@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Technology Department（HoYoWiki の「技術開発部」entry 1813 の英語版）
+id: technology-department
+category: faction
+name:
+  ja: 技術開発部
+stages:
+  - from: planarcadia-6
+    # 段階: 用語「アポリ」（yabuli）の本文がこの名前に触れる段階にそろえた。出どころは第五章の後半
+    text:
+      ja: |
+        スターピースカンパニーの7つの部門の一つ。長はアポリである。
+related: [interastral-peace-corporation, yabuli, life-sciences-institute]
+match:
+  ocr: false   # ふつうの言葉（技術開発部）と重なる

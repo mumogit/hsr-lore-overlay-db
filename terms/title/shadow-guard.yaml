@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Shadow Guard（HoYoWiki のモゼ entry 2949 の英語版「A Shadow Guard of the Yaoqing」）
+id: shadow-guard
+category: title
+name:
+  ja: 影護衛
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「モゼ」（moze）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        仙舟「曜青」の役職。モゼがこの役にある。
+related: [moze, xianzhou-yaoqing]

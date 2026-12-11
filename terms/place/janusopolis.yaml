@@ -10,6 +10,8 @@ aliases:
     - 「運命の深遠」   # amphoreus-1 で出るが、ヤヌサポリスの名が出る amphoreus-2 にそろえた
     - text: 「カイザー領」
       from: amphoreus-6   # amphoreus-6 の場所の欄の二つ名
+    - text: カイザー領
+      from: amphoreus-6   # 本文でこの呼び名に触れる段階
 stages:
   - from: amphoreus-2
     text:

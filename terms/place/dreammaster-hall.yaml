@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreammaster Hall（HoYoWiki の地名「ピノコニー」entry 1804 の英語版）
+id: dreammaster-hall
+category: place
+name:
+  ja: 夢の主ホール
+stages:
+  - from: penacony-2
+    # 段階: 用語「朝露の館」（dewlight-pavilion）の本文がこの名前に触れる段階にそろえた。出どころは第三章
+    text:
+      ja: |
+        朝露の館の大広間。五大クランの家長たちが、ここに集まって夢境のことを話し合う。
+related: [dewlight-pavilion, dreammaster, city-sandpit]

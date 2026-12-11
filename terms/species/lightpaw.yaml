@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lightpaw（HoYoWiki の書物 entry 4942 の英語版「Race: Lightpaw」。日本語版の同じ所は「種族：ミャオン」）
+id: lightpaw
+category: species
+name:
+  ja: ミャオン
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「幻造種」（imagenae）の本文がこの名前に触れる段階にそろえた。出どころは書物
+    text:
+      ja: |
+        幻造種の種族の一つ。
+related: [imagenae, ploo, moonlull]

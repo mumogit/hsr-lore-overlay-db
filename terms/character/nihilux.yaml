@@ -23,6 +23,6 @@ stages:
     text:
       ja: |
         正体は、行方の知れなかった愉悦の星神アッハ――少なくともその一部である。
-related: [planarcadia, ashveil, aha, starfroster]
+related: [planarcadia, ashveil, aha, starfroster, fluffy-across-the-blue]
 match:
   mode: strict   # 2文字の固有の名前

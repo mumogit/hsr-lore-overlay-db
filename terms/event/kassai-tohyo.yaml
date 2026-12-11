@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: kassai-tohyo
+category: event
+name:
+  ja: 喝采投票
+stages:
+  - from: amphoreus-3
+    # amphoreus-3「市民よ、激浪に耳を傾けよ」#16（wikiwiki「開拓行路/オンパロス」のローカルの写し）
+    text:
+      ja: |
+        オクヘイマの民会で、神を冒涜した者の刑を決める投票。
+related: [okhema]

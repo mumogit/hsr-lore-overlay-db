@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Arcadian Calendar（HoYoWiki の書物 entry 4884 の英語版）
+id: arcadian-calendar
+category: concept
+name:
+  ja: 楽園暦
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「二相楽園」（planarcadia）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブと書物
+    text:
+      ja: |
+        二相楽園の暦。
+related: [planarcadia]

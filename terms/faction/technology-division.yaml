@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Technology Division（HoYoWiki の雪灯の項目 entry 1085 の英語版「the Silvermane Guard Technology Division」）
+id: technology-division
+category: faction
+name:
+  ja: 技術部
+stages:
+  - from: jarilo-vi-2
+    # 段階: 用語「セーバル」（serval）の本文がこの名前に触れる段階にそろえた。出どころは第一章の後半と冒険クエスト。装置のことは HoYoWiki entry 1085
+    text:
+      ja: |
+        シルバーメインの技術部門で、戦いを助ける装置などを作る。セーバルはここで研究グループを率いたことがある。
+related: [silvermane-guards, serval]
+match:
+  ocr: false   # ふつうの言葉（技術部）と重なる

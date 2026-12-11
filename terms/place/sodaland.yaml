@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sodaland（要確認）
+# 要確認: 英語名。HoYoWiki で見つからない。カタカナの形からの仮の id にした
+id: sodaland
+category: place
+name:
+  ja: ソーダランド
+stages:
+  - from: penacony-3
+    # 段階: 用語「熱砂の刻」（moment-of-scorchsand）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブと wikiwiki「年表」のローカルの写し
+    text:
+      ja: |
+        熱砂の刻の、作り直される前の姿。
+related: [moment-of-scorchsand, soda-racetrack]

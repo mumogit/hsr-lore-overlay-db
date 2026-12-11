@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ambrosial Arbor crisis（HoYoWiki の冒険クエスト entry 2980 の英語版）
+# 要確認: 英語版では小文字の「crisis」で、決まった名前か分からない
+id: ambrosial-arbor-crisis
+category: event
+name:
+  ja: 建木の災い
+stages:
+  - from: interlude-luofu-2
+    # 段階: 用語「建木」（ambrosial-arbor）の本文がこの名前に触れる段階にそろえた。出どころは羅浮の幕間前編
+    text:
+      ja: |
+        仙舟「羅浮」で、建木の復活をめぐって起こった騒ぎの呼び名。
+related: [ambrosial-arbor, xianzhou-luofu]

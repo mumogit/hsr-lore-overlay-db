@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Entropy Loss Syndrome（要確認）
+# 要確認: 英語名。HoYoWiki のホタル entry 2494 の英語版では「entropy loss」とだけ出る。そこからの仮の id にした
+id: entropy-loss-syndrome
+category: concept
+name:
+  ja: ロストエントロピー症候群
+stages:
+  - from: penacony-1
+    # 段階: 用語「ホタル」（firefly）の本文がこの名前に触れる段階にそろえた。出どころは第三章
+    text:
+      ja: |
+        ホタルが患っている病。
+related: [firefly]

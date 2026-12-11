@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Demiurge Matrix（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。カタカナの形からの仮の id にした
+id: demiurge-matrix
+category: place
+name:
+  ja: デミウルゴス・マトリクス
+stages:
+  - from: amphoreus-7
+    # 段階: 用語「大墓」（great-tomb）の本文がこの名前に触れる段階にそろえた。出どころは第四章の後半
+    text:
+      ja: |
+        大墓の奥にあるもの。
+related: [great-tomb, demiurge]

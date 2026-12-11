@@ -4,6 +4,10 @@ id: evanescia
 category: character
 name:
   ja: 緋英
+aliases:
+  ja:
+    - text: 鎮世の神木
+      from: planarcadia-5   # 本文でこの呼び名に触れる段階
 stages:
   - from: planarcadia-1
     text:
@@ -32,6 +36,6 @@ stages:
     text:
       ja: |
         神木の精が、人々の願いを受けて少女の姿で人の世に現れたものとされる。
-related: [planarcadia, phantasmoon-games]
+related: [planarcadia, phantasmoon-games, ruler-blade]
 match:
   mode: strict   # 2文字の固有の名前

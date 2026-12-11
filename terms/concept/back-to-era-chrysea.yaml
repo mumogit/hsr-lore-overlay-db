@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Back to Era Chrysea（HoYoWiki の「「黄金紀復興」の宣伝冊子」entry 3742 の英語版）
+id: back-to-era-chrysea
+category: concept
+name:
+  ja: 黄金紀復興
+stages:
+  - from: amphoreus-3
+    # 段階: 用語「黄金紀」（era-chrysea）の本文がこの名前に触れる段階にそろえた。出どころは第四章
+    text:
+      ja: |
+        黄金紀を取り戻そうという人々が唱えること。
+related: [era-chrysea]

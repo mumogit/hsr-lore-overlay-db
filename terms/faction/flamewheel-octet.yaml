@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flamewheel Octet（HoYoWiki の光円錐 entry 2651 の英語版）
+id: flamewheel-octet
+category: faction
+name:
+  ja: 焔輪八葉
+stages:
+  - from: interlude-luofu-2
+    # 段階: 用語「雲璃」（yunli）の本文がこの名前に触れる段階にそろえた。出どころは羅浮の幕間前編（アーカイブ）
+    text:
+      ja: |
+        仙舟「朱明」の、名の知られた8人の剣士。雲璃がその一人である。
+related: [yunli, xianzhou-zhuming, cloud-knights]

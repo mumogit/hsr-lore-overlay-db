@@ -12,6 +12,6 @@ stages:
     text:
       ja: |
         仮面の愚者の一人。パブ「ワールドエンド」の奥の「危篤冗棟」で患者を診る。
-related: [masked-fools, worlds-end-tavern, sparkle]
+related: [masked-fools, worlds-end-tavern, sparkle, kitoku-jotou]
 match:
   mode: strict   # 2文字の固有の名前

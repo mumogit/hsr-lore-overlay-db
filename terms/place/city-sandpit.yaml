@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: City Sandpit（HoYoWiki の地名「ピノコニー」entry 1804 の英語版）
+id: city-sandpit
+category: place
+name:
+  ja: 箱庭都市
+stages:
+  - from: penacony-2
+    # 段階: 用語「朝露の館」（dewlight-pavilion）の本文がこの名前に触れる段階にそろえた。出どころはHoYoWiki の地名「ピノコニー」entry 1804（ロード画面）
+    text:
+      ja: |
+        朝露の館の夢の主ホールの中央にある、ピノコニーを小さく作った模型の街。体を小さくして中に入ることもできる。
+related: [dewlight-pavilion, dreammaster-hall]

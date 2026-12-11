@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: shusei-biru
+category: place
+name:
+  ja: 珠星ビル
+stages:
+  - from: planarcadia-2
+    # 段階: 用語「珠星グループ」（pearluxe-corp）の本文がこの名前に触れる段階にそろえた。出どころは第五章と冒険クエスト
+    text:
+      ja: |
+        珠星グループの拠点のビル。
+related: [pearluxe-corp]

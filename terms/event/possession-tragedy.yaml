@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Possession Tragedy（HoYoWiki の書物 entry 1696 の英語版）
+id: possession-tragedy
+category: event
+name:
+  ja: 奪舎の禍
+stages:
+  - from: interlude-luofu-1
+    # 段階: 用語「歳陽」（heliobus）の本文がこの名前に触れる段階にそろえた。出どころは同行クエスト「狐斎志異」（アーカイブ）
+    text:
+      ja: |
+        歳陽が昔、仙舟「羅浮」に起こした災いの呼び名。
+related: [heliobus, xianzhou-luofu]

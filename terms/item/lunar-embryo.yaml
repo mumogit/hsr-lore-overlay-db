@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lunar Embryo（HoYoWiki の天風君 entry 1440 の英語版「Bound to Watch over the Lunar Embryo」）
+id: lunar-embryo
+category: item
+name:
+  ja: 胎動する月
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「天風君」（caelorum-venti）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編
+    text:
+      ja: |
+        仙舟「曜青」に残る寿禍の跡で、天風君が見守る。
+related: [plaguemark, caelorum-venti, xianzhou-yaoqing]

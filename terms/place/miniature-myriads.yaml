@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Miniature Myriads（HoYoWiki の冱淵君 entry 1439 の英語版「Bound to Watch over the Miniature Myriads」）
+id: miniature-myriads
+category: place
+name:
+  ja: 方寸煙海
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「冱淵君」（glaciator-marum）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）
+    text:
+      ja: |
+        仙舟「方壺」に残る寿禍の跡で、冱淵君が見守る。
+related: [plaguemark, glaciator-marum, xianzhou-fanghu]

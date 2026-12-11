@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rainfolk（HoYoWiki の書物 entry 3862・3863 の英語版）
+id: rainfolk
+category: species
+name:
+  ja: 雨の民
+stages:
+  - from: amphoreus-4
+    # 段階: 用語「天空の民」（skyfolk）の本文がこの名前に触れる段階にそろえた。出どころは第四章。雷と雨のことは HoYoWiki の書物 entry 3862
+    text:
+      ja: |
+        「天空」のタイタンを信じた天空の民の一族の一つ。雷と雨を操る。
+related: [skyfolk, sunfolk, aquila]

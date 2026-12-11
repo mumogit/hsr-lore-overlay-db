@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: dreamleaf（HoYoWiki の書物「スラーダ大百科」entry 2279 の英語版）
+# 要確認: 英語版では小文字の「dreamleaf」
+id: dreamleaf
+category: item
+name:
+  ja: 夢見草
+stages:
+  - from: penacony-5
+    # 段階: 用語「スラーダ」（soulglad）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        スラーダの原料になった草。今は絶えている。
+related: [soulglad, penacony]

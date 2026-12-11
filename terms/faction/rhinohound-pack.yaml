@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rhinohound Pack（HoYoWiki の書物 entry 2986・2988 の英語版）
+id: rhinohound-pack
+category: faction
+name:
+  ja: 犀犬猟群
+stages:
+  - from: interlude-luofu-2
+    # 段階: 用語「末度」（mok-tok）の本文がこの名前に触れる段階にそろえた。出どころは羅浮の幕間前編
+    text:
+      ja: |
+        歩離人の猟群の一つ。末度が属している。
+related: [pack, borisin, mok-tok]

@@ -15,6 +15,6 @@ stages:
       ja: |
         十王司の重罪人名簿に載り、侵略と戦争の罪、狐族を長く奴隷にした罪に問われて
         いる。
-related: [borisin, shackling-prison, feixiao, crimson-moon, warmuhtar, duran, teng-xiao, mok-tok]
+related: [borisin, shackling-prison, feixiao, crimson-moon, warmuhtar, duran, teng-xiao, mok-tok, criminal-directory]
 match:
   mode: strict   # 2文字の固有の名前

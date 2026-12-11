@@ -19,6 +19,6 @@ stages:
       ja: |
         宇宙ステーション「ヘルタ」には、逃げ出した奇物を連れ戻す「奇物再収容チーム」が
         あり、応物課の課長・温明徳が率いている。
-related: [herta-space-station, herta, simulated-universe, storage-zone]
+related: [herta-space-station, herta, simulated-universe, storage-zone, curio-collection-squad]
 match:
   mode: strict   # 2文字の固有の言葉

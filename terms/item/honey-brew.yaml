@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Honey Brew（HoYoWiki の書物 entry 3998 の英語版「A Study of Honey Brew and Personality」）
+id: honey-brew
+category: item
+name:
+  ja: メーレ
+stages:
+  - from: amphoreus-4
+    # 段階: 用語「ファジェイナ」（phagousa）の本文がこの名前に触れる段階にそろえた。出どころは第四章と冒険クエスト
+    text:
+      ja: |
+        オンパロスの蜜の酒。「海洋」のタイタン、ファジェイナが司る。
+related: [phagousa]

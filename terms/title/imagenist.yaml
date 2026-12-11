@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Imagenist（HoYoWiki の書物「幻造師管理法」entry 4895 の英語版「Imagenist Management Regulations」）
+id: imagenist
+category: title
+name:
+  ja: 幻造師
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「幻造」（imagenesis）の本文がこの名前に触れる段階にそろえた。出どころは第五章と書物「幻造師管理法」
+    text:
+      ja: |
+        幻造の技を使う者の呼び名。
+related: [imagenesis, graphia-family, department-of-aberration-defense]

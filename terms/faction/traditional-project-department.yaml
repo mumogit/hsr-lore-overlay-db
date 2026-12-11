@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Traditional Project Department（HoYoWiki の「伝統事業部」entry 1809 の英語版）
+id: traditional-project-department
+category: faction
+name:
+  ja: 伝統事業部
+stages:
+  - from: planarcadia-6
+    # 段階: 用語「在田」（arita）の本文がこの名前に触れる段階にそろえた。出どころは第五章の後半
+    text:
+      ja: |
+        スターピースカンパニーの部門の一つ。責任者は在田である。
+related: [interastral-peace-corporation, arita]

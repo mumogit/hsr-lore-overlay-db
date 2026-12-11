@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sigonia-IV（HoYoWiki の「ツガンニヤ、主なき荒地」entry 2373 の英語版）
+id: sigonia-iv
+category: place
+name:
+  ja: ツガンニヤ-IV
+stages:
+  - from: penacony-5
+    # 段階: 用語「エヴィキン」（avgin）の本文がこの名前に触れる段階にそろえた。出どころは第三章のロード画面と、アベンチュリンのキャラクターストーリー
+    text:
+      ja: |
+        ツガンニヤ星域にある惑星で、先住民のエヴィキン人が暮らしていた。
+related: [sigonia, avgin, aventurine]

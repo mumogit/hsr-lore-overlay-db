@@ -4,6 +4,10 @@ id: hysilens
 category: character
 name:
   ja: セイレンス
+aliases:
+  ja:
+    - text: 剣旗卿
+      from: amphoreus-6   # 本文でこの呼び名に触れる段階
 real_name:
   ja:
     text: ヘレクトラ   # 英語 Helektra
@@ -19,4 +23,4 @@ stages:
       ja: |
         本名はヘレクトラ。タイタン・ファジェイナの眷属で、「海洋」の火種を持つ黄金裔。
         ケリュドラに仕える剣として、「剣旗卿」と呼ばれた。
-related: [phagousa, styxia, cerydra, titan-ocean]
+related: [phagousa, styxia, cerydra, titan-ocean, siren]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki で見つからない。id はローマ字にした
+id: okushitsu-no-koro
+category: concept
+name:
+  ja: 憶質の航路
+stages:
+  - from: penacony-finale
+    # 段階: 用語「ラザリナ」（razalina）の本文がこの名前に触れる段階にそろえた。出どころはpenacony-finale「自分の死に際」（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        ラザリナが遺したもの。記憶域に迷い込んだ人を、願いのかなう場所へ流れ着かせる。
+related: [razalina, memory-zone]

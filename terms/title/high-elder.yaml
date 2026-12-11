@@ -15,6 +15,6 @@ stages:
       ja: |
         龍尊はほかの仙舟にもおり、それぞれが仙舟に残る「寿禍の跡」を見守っている。
         曜青の天風君、朱明の炎庭君、方壺の冱淵君、玉殿の崑岡君を合わせて、龍尊は5人いる。
-related: [vidyadhara, imbibitor-lunae, caelorum-venti, ardens-regia, glaciator-marum, mons-grandis, long]
+related: [vidyadhara, imbibitor-lunae, caelorum-venti, ardens-regia, glaciator-marum, mons-grandis, long, plaguemark]
 match:
   mode: strict   # 2文字の固有の名前

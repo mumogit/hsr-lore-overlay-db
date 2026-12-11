@@ -7,6 +7,7 @@ aliases:
   ja:
     - レイシオ
     - ベリタス・レイシオ   # フルネーム（キャラクターストーリー）
+    - 真理の医者
 stages:
   - from: interlude-herta
     text:

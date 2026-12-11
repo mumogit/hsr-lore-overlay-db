@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: hanginga-boeki-samitto
+category: event
+name:
+  ja: 汎銀河貿易サミット
+stages:
+  - from: planarcadia-6
+    # 段階: 用語「ミスターフク郎」（owlbert）の本文がこの名前に触れる段階にそろえた。出どころは第五章の後半
+    text:
+      ja: |
+        スターピースカンパニーが千星シティで開く催し。
+related: [interastral-peace-corporation, astropolis, owlbert]

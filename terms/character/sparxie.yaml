@@ -4,6 +4,10 @@ id: sparxie
 category: character
 name:
   ja: 火花
+aliases:
+  ja:
+    - text: 火花大爆笑
+      from: planarcadia-3   # 本文でこの呼び名に触れる段階
 stages:
   - from: planarcadia-1
     # 仮面の愚者の一員であることは、HoYoWiki の英語版の所属（Masked Fools）から。人物の所属なので最初の段階に置いた。

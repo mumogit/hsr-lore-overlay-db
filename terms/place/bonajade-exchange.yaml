@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Bonajade Exchange（HoYoWiki の「Lady Bonajade マニュアル」entry 2943 の英語版）
+id: bonajade-exchange
+category: place
+name:
+  ja: ポーンショップヒスイ
+stages:
+  - from: penacony-2
+    # 段階: 用語「ジェイド」（jade）の本文がこの名前に触れる段階にそろえた。出どころは第三章とアーカイブ
+    text:
+      ja: |
+        ジェイドが営む質屋。
+related: [jade]

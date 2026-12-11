@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Maiden of War（HoYoWiki のキャストリス entry 3560 の英語版の称号の欄「The Maiden of War from Aidonia」）
+id: maiden-of-war
+category: title
+name:
+  ja: 督戦の聖女
+stages:
+  - from: amphoreus-3
+    # 段階: 用語「キャストリス」（castorice）の本文がこの名前に触れる段階にそろえた。出どころは第四章
+    text:
+      ja: |
+        エイジリアの称号。キャストリスが務めた。
+related: [aidonia, castorice, amunet]

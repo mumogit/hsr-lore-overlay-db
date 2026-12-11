@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の検索で当たらない。id はローマ字にした
+id: sakumonkan
+category: title
+name:
+  ja: 策問官
+stages:
+  - from: interlude-luofu-2
+    # 段階: 用語「末度」（mok-tok）の本文がこの名前に触れる段階にそろえた。出どころは羅浮の幕間前編
+    text:
+      ja: |
+        歩離人の猟群の役職。末度がこの役にある。
+related: [pack, mok-tok, rhinohound-pack]

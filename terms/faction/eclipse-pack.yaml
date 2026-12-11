@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eclipse Pack（HoYoWiki の「狼兵・蝕月」entry 2982 の英語版「a borisin soldier from the Eclipse Pack」）
+id: eclipse-pack
+category: faction
+name:
+  ja: 蝕月猟群
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「猟群」（pack）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編
+    text:
+      ja: |
+        歩離人の猟群の一つで、略奪に最も長けている。
+related: [pack, borisin]

@@ -12,6 +12,6 @@ stages:
       ja: |
         スターピースカンパニーの伝統事業部の責任者で、千星シティの空音の院にいる。
         ケネスを養子にしている。
-related: [interastral-peace-corporation, astropolis]
+related: [interastral-peace-corporation, astropolis, traditional-project-department]
 match:
   mode: strict   # 2文字の固有の名前

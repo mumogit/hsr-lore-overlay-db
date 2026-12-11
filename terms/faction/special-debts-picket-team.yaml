@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Special Debts Picket Team（HoYoWiki のトパーズ＆カブ entry 1389 の英語版）
+id: special-debts-picket-team
+category: faction
+name:
+  ja: 特殊債務ピケ部隊
+stages:
+  - from: interlude-jarilo-vi
+    # 段階: 用語「トパーズ」（topaz）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        スターピースカンパニーの部隊で、トパーズが率いる。
+related: [topaz, interastral-peace-corporation]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Spheroid（HoYoWiki の「スフェロイドの看板」entry 2049 の英語版「Spheroid Billboard」）
+id: spheroid
+category: item
+name:
+  ja: スフェロイド
+stages:
+  - from: penacony-5
+    # 段階: 用語「十二の刻」（twelve-moments）の本文がこの名前に触れる段階にそろえた。出どころは第三章とイベント
+    text:
+      ja: |
+        ピノコニーの夢境の中を移動する乗り物。もとは囚人を入れる籠だった。
+related: [twelve-moments, spheroid-race, penacony]

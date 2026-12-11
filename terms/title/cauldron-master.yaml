@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cauldron Master（HoYoWiki の書物「羅浮司鼎上六御書」entry 3128 の英語版「The Luofu Cauldron Master's Report to the Six Charioteers」）
+id: cauldron-master
+category: title
+name:
+  ja: 司鼎
+stages:
+  - from: interlude-luofu-2
+    # 段階: 用語「霊砂」（lingsha）の本文がこの名前に触れる段階にそろえた。出どころは羅浮の幕間前編
+    text:
+      ja: |
+        仙舟「羅浮」の丹鼎司の長の呼び名。霊砂が新しくこの座に就いた。
+related: [alchemy-commission, lingsha]
+match:
+  mode: strict   # 2文字の名前

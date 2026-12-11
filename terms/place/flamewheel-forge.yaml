@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Flamewheel Forge（HoYoWiki の地名「仙舟「朱明」」entry 2996 の英語版）
+id: flamewheel-forge
+category: place
+name:
+  ja: 焔輪鋳煉宮
+stages:
+  - from: interlude-luofu-3
+    # 段階: 用語「仙舟「朱明」」（xianzhou-zhuming）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        仙舟「朱明」の工造司がある所。封じた「火皇」を囲む環の形をしており、そこから力を取り出す。
+related: [xianzhou-zhuming, heliobus]

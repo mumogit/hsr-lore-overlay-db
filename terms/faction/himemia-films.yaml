@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Himemia Films（HoYoWiki の書物 entry 5475・2742 の英語版）
+id: himemia-films
+category: faction
+name:
+  ja: シーミア・フィルム
+stages:
+  - from: penacony-1
+    # 段階: 用語「アイリス家」（iris-family）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        アイリス家が抱える映画会社。
+related: [iris-family]

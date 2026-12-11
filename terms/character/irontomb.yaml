@@ -7,6 +7,12 @@ id: irontomb
 category: character
 name:
   ja: 鉄墓
+aliases:
+  ja:
+    - text: アンチ・ヌース
+      from: amphoreus-8   # 本文でこの呼び名に触れる段階
+    - text: 霊知の葬儀
+      from: amphoreus-8   # 本文でこの呼び名に触れる段階
 stages:
   - from: amphoreus-5
     # 名前と、オンパロスが鉄墓の培養基であることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5 で確かめた
