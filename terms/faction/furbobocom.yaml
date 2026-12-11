@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Furbobocom（HoYoWiki の「楽園の記念コイン」entry 4808〈Furbobocom News〉、「ぽんぽこメガネ」entry 5256、
+#   スマホ壁紙 entry 5141 の英語版）。書物「とあるインタビューレポート」entry 4890 の英語版だけは「Lili News」と書く
+id: furbobocom
+category: faction
+name:
+  ja: ぽんぽこ通信
+aliases:
+  ja:
+    - ぽんぽこ通信雑誌社
+stages:
+  - from: planarcadia-1
+    # planarcadia-1 で名前が出る（wikiwiki「開拓行路/二相楽園」のローカルの写し。開発用の調査の「そのほかの名前」）。
+    #   たぬきの記者のことは、本棚「ぽんぽこ通信」の記事（wikiwiki のローカルの写し）と書物（entry 4890）から
+    text:
+      ja: |
+        二相楽園のニュースのメディア。たぬきの記者たちが働く「ぽんぽこ通信雑誌社」が
+        出している。
+related: [planarcadia, furbulitzer]
