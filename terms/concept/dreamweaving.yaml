@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamweaving（HoYoWiki の書物『ドリームメーカーアーカイブ』entry 2603・「ドリームメイク学部シラバス」entry 3233 の英語版）
+# 要確認: 段階。penacony-1 の本編では「ドリームメイクパズル」の形でしか確かめていない
+id: dreamweaving
+category: concept
+name:
+  ja: ドリームメイク
+stages:
+  - from: penacony-1
+    # 段階: penacony-1 の「ドリームメイクパズル」（wikiwiki「第三章」のローカルの写し）に出る。中身は書物「ドリームメイク学部シラバス」『ドリームメーカーアーカイブ』（wikiwiki「本棚/ピノコニー」のローカルの写し）（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）から
+    text:
+      ja: |
+        ピノコニーで夢境を設計し、作り上げる技術。これを仕事にする人がドリームメーカー。
+related: [dreamweaver, dreamscape, memoria]

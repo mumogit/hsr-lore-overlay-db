@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: "Sour Dreams" Soft Candy（HoYoWiki の書物「クラウディアの素材帳」entry 2448 の英語版）
+id: sour-dreams-soft-candy
+category: item
+name:
+  ja: サワードリームキャンディ
+stages:
+  - from: penacony-1
+    # 段階: イベント「ピノコニーグルメフェス」（Ver.2.0。参加の条件は「黄金時代の物語」〈penacony-1 #5〉のクリア。HoYoWiki entry 2129）と、ドリームボーダーで手に入る書物「クラウディアの素材帳」（wikiwiki「本棚/ピノコニー」のローカルの写し）（wikiwiki「本棚/書物の入手方法」のローカルの写し）に出る
+    text:
+      ja: |
+        ピノコニーの大衆的なソフトキャンディ。とても酸っぱい。
+related: [pika-white-grape-soda, penacony]

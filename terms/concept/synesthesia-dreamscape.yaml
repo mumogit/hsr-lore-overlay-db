@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Synesthesia Dreamscape（HoYoWiki の書物「銀河のスターの物語」entry 2289 と、密航者についてのレポートの書物 entry 2604 の英語版）
+# 要確認: 段階。冒険クエスト「銀河のスター」の発生条件、密航者についてのレポートの書物（HoYoWiki entry 2604）が手に入る場所、ホタルの文が開く節を確かめられないので、章の最後の段階に置いた
+id: synesthesia-dreamscape
+category: concept
+name:
+  ja: 共感覚夢境
+stages:
+  - from: penacony-5
+    # 段階: 書物「銀河のスターの物語」（冒険クエスト「銀河のスター」）と、密航者についてのレポートの書物（HoYoWiki entry 2604）（wikiwiki「本棚/ピノコニー」のローカルの写し）、ホタルのキャラクターの文（wikiwiki「アーカイブ/キャラクター/ホタル」のローカルの写し）に出る。
+    #   どれも段階を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        大勢の人がつながって入る、共通の夢境。
+related: [dreamscape, penacony, lesley-deans-rebirth-project, firefly]

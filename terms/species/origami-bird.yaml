@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Origami Bird（HoYoWiki の項目「折り紙の小鳥」entry 2323・5081 の英語版）
+# 要確認: 段階。本編の文で出るのは penacony-3 だが、夢境を歩いて見つける小鳥と黄金の刻の書物から penacony-1 に置いた
+id: origami-bird
+category: species
+name:
+  ja: 折り紙の小鳥
+stages:
+  - from: penacony-1
+    # 段階: 夢境で探して触れ合う「折り紙の小鳥」（HoYoWiki entry 2323。イベント『夢追い人タイムズ』〈entry 2132〉の課題にも「夢境で折り紙の小鳥を見つける」がある）と、
+    #   黄金の刻で手に入る書物『ちびっ子ハヌの大作戦』の2巻目（wikiwiki「本棚/ピノコニー」のローカルの写し）（wikiwiki「本棚/書物の入手方法」のローカルの写し）に出る。本編の開拓行路で名前が出るのは penacony-3「奔走する時代」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーの夢境のあちこちにいる、折り紙でできた小鳥。アニメ『クロックボーイ』では、宝石を集めて町の家を建てる鳥たちとして描かれる。
+related: [clockie, dreamscape, golden-hour]

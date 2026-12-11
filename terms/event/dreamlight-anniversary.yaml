@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamlight Anniversary（HoYoWiki の書物『彩の夢学園祭特集号』（抜粋）entry 3237 の英語版「Dreamlight Anniversary Special (Excerpt)」）
+id: dreamlight-anniversary
+category: event
+name:
+  ja: 彩の夢学園祭
+stages:
+  - from: interlude-penacony
+    # 段階: interlude-penacony「忍義なき戦い」（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。出店のことは書物『彩の夢学園祭特集号』（抜粋）（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）
+    text:
+      ja: |
+        ピノコニー折り紙大学の学園祭。学部や部活の出店が数多く並ぶ。
+related: [paperfold-university, moment-of-sol, slumbernana-monkey]

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Festivity Auditions（HoYoWiki の書物「オーディションにおける違反事例集」entry 2598 の英語版）
+id: festivity-audition
+category: event
+name:
+  ja: セレモニーオーディション
+aliases:
+  ja:
+    - スラーダ™セレモニーオーディション
+stages:
+  - from: penacony-3
+    # 段階: penacony-3「奔走する時代」で「スラーダ™セレモニーオーディション」として出る（wikiwiki「第三章」「開拓行路/ピノコニー」のローカルの写し）。違反の例は書物「オーディションにおける違反事例集」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）
+    text:
+      ja: |
+        ピノコニーで開かれる芸能のオーディション。スラーダ™の回は、熱砂の刻に会場がある。
+related: [soulglad, moment-of-scorchsand, penacony-grand-theater]

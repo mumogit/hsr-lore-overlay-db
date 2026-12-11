@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki でこの書物の項目が見つからず、確かめられない。id は英語らしい形にした。段階。書物「『ブラックフレイムライダー・ライジング』プレミアインタビュー」が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: black-flame-rider-rising
+category: item
+name:
+  ja: ブラックフレイムライダー・ライジング
+stages:
+  - from: penacony-5
+    # 段階: 書物『ブラックフレイムライダー・ライジング』プレミアインタビュー（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にだけ出る。書物は入手方法の写しに載っていない
+    text:
+      ja: |
+        グラモスの鉄騎がスウォームからピノコニーを守った歴史を描いた、スーパーヒーロー映画。Mr.レックが製作し、ロビンが主題歌を歌う。
+  - from: penacony-finale
+    # 段階: 用語「AR-214」（ar-214）が出る段階にそろえた。出どころは同じ書物
+    text:
+      ja: |
+        主人公は、グラモスの鉄騎のAR-214。
+related: [iron-cavalry, mr-reca, robin, penacony-tv-station]

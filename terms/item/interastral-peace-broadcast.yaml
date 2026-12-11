@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Interastral Peace Broadcast（HoYoWiki の開拓クエスト「この夜の果てへ」entry 2629 の英語版）
+id: interastral-peace-broadcast
+category: item
+name:
+  ja: スターピースラジオ
+stages:
+  - from: jarilo-vi-2
+    # 段階: jarilo-vi-2「リターンズ」のクリアのあと、列車のラウンジで聞けるようになる（wikiwiki「第一章」のローカルの写し）。番組の中身は wikiwiki「テキスト/スターピースラジオ」のローカルの写し
+    text:
+      ja: |
+        スターピースカンパニーの側から、銀河のニュースを伝えるラジオ番組。星穹列車のラウンジで聞ける。
+related: [interastral-peace-corporation, astral-express]

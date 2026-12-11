@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cosmic Ninjutsu Inscriptions（HoYoWiki の書物「折り紙大学の部活動のビラ」entry 3228・「丸められた紙」entry 3240 の英語版）
+id: cosmic-ninjutsu-inscriptions
+category: item
+name:
+  ja: 銀河忍法帖
+stages:
+  - from: interlude-penacony
+    # 段階: interlude-penacony の乱破の話（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。映画と漫画のことは書物「折り紙大学の部活動のビラ」「丸められた紙」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）
+    text:
+      ja: |
+        Mr.レックの忍者の映画。漫画にもなっている。
+related: [mr-reca, rappa, paperfold-university]

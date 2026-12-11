@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Epsilon Merchant Guild（HoYoWiki の書物「銀河のスターの物語」entry 2289 の英語版。日本語の2つの書き方は、英語ではどちらも同じ名前）
+# 要確認: 段階。冒険クエスト「銀河のスター」（Ver.2.0）の発生条件を確かめられないので、章の最後の段階に置いた
+id: epsilon-merchant-guild
+category: faction
+name:
+  ja: イプシロン連合商会
+aliases:
+  ja:
+    - イプシロン商会同盟
+stages:
+  - from: penacony-5
+    # 段階: 冒険クエスト「銀河のスター」の書物「銀河のスターの物語」（wikiwiki「本棚/ピノコニー」のローカルの写し）に出る。冒険クエストの発生条件を確かめられないので、第三章の最後の段階に置いた（用語「カルデロン・チャドウィック」と同じ考え）。同じ書物に「イプシロン商会同盟」とも書かれる
+    text:
+      ja: |
+        イプシロンの商人たちの連合。旅客船の事故に救援の艦隊を送ったことがある。
+related: [epsilon, nebulas-end, lesley-deans-rebirth-project]

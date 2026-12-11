@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dream's Eye（HoYoWiki の項目「ドリームレンズ・1」entry 2319 の英語版「Dream's Eye (I)」と、書物『ピノコニー芸術史』抜粋 entry 3238 の英語版）
+# 要確認: 段階（2つ目）。書物「『ピノコニー芸術史』抜粋」が手に入る場所を確かめられないので、章の最後の段階に置いた
+id: dreams-eye
+category: item
+name:
+  ja: ドリームレンズ
+stages:
+  - from: penacony-1
+    # 段階: 夢境の仕掛け「ドリームレンズ」（HoYoWiki entry 2319）と、Ver.2.0 のアチーブメント（wikiwiki「アチーブメント」のローカルの写し）に出る。ドリームボーダーが開く penacony-1 に置いた
+    text:
+      ja: |
+        ドリームボーダーなどにある装置。ドリームメーカーの視点に切り替え、切れた道や高さの違う道をつないで通れるようにする。
+  - from: penacony-5
+    # 段階: 書物『ピノコニー芸術史』抜粋（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）。書物が手に入る場所は入手方法の写しに載っていないので、章の最後の段階に置いた
+    text:
+      ja: |
+        もとはドリームメーカーが仕事で移動するための道具で、のちに「レンズアート」という芸術にも使われた。
+related: [dreamweaver, dreams-edge, memoria]

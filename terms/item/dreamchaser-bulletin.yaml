@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamchaser Bulletin（HoYoWiki のイベント『夢追い人タイムズ』entry 2132 と、書物「夢境ベストセラー本ランキング表」entry 2741 の英語版）
+id: dreamchaser-bulletin
+category: item
+name:
+  ja: 夢追い人タイムズ
+stages:
+  - from: penacony-1
+    # 段階: イベント『夢追い人タイムズ』（HoYoWiki entry 2132。開催は 2024/02/06〜03/25、参加の条件は luofu-3「慰霊の挽章、天清らかに道は遠く」のクリア。ピノコニーへ向かう途中に届くゴシップ紙という設定）に出る。
+    #   本文が前提にしている用語「ピノコニー」（penacony）が出る段階にそろえた
+    text:
+      ja: |
+        ピノコニーのゴシップ紙。
+  - from: penacony-4
+    # 段階: 書物「酒場の夜：天環族特集」（wikiwiki「本棚/ピノコニー」のローカルの写し）と「夢境ベストセラー本ランキング表」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）に出る。書物は暉長石号で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        都市伝説を扱う『夢追い人タイムズ：都市伝説版』もある。ベストセラー本の書評も載せる。
+related: [penacony, dreamscape]

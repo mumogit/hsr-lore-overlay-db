@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Slumbernana Monkey（HoYoWiki の書物「「バナーネモンキー」ミームウイルス事故報告書」entry 3227 の英語版）
+id: slumbernana-monkey
+category: concept
+name:
+  ja: バナーネモンキー
+stages:
+  - from: interlude-penacony
+    # 段階: interlude-penacony（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。ミームウイルスであることは書物「「バナーネモンキー」ミームウイルス事故報告書」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）
+    text:
+      ja: |
+        折り紙大学やドリームリーフではやった、猿のキャラクターのミーム。その正体は、夢境に広められたミームウイルス。
+related: [paperfold-university, memory-zone-meme, slumbernana-association, rappa]

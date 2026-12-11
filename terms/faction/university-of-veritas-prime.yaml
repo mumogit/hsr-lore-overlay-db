@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: University of Veritas Prime（HoYoWiki の書物「記憶域生物観測ノート」entry 2743 の英語版）
+id: university-of-veritas-prime
+category: faction
+name:
+  ja: 第一真理大学
+stages:
+  - from: interlude-herta
+    # 段階: Dr.レイシオのキャラクターストーリー（wikiwiki「Dr.レイシオ」のローカルの写し）に出る。用語「Dr.レイシオ」（dr-ratio）がキャラクターストーリーの事実を書く段階にそろえた
+    text:
+      ja: |
+        Dr.レイシオが学び、博士号を重ねたうえ、第一級名誉学位も得た大学。
+  - from: penacony-4
+    # 段階: 書物「記憶域生物観測ノート」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）。書物は暉長石号で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        記憶域生物学の学科がある。
+related: [dr-ratio, intelligentsia-guild]

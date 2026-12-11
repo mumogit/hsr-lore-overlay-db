@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Slumbernana Association（HoYoWiki の幕間「バナ悪非道・忍義なき戦い」の英語版の書き方。書物の英語版では確かめていない）
+# 要確認: 英語名。HoYoWiki の書物「折り紙大学学生手帳・第43版修正意見」entry 3234 の英語版の書き方を確かめていない
+id: slumbernana-association
+category: faction
+name:
+  ja: バナーネ部
+stages:
+  - from: interlude-penacony
+    # 段階: interlude-penacony「ゴミ溜めのサル」ほか（wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。書物「折り紙大学学生手帳・第43版修正意見」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        バナーネモンキーを広めるために作られた集団。部員は「バナシスタント」と名乗る。
+related: [slumbernana-monkey, paperfold-university, dreamflux-reef]

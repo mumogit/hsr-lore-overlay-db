@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamjoy Memoir（HoYoWiki のイベント『クロックボーイ：往日の美しき夢』entry 2510 の英語版「Clockie: Dreamjoy Memoir」）
+id: dreamjoy-memoir
+category: item
+name:
+  ja: 往日の美しき夢
+aliases:
+  ja:
+    - クロックボーイ：往日の美しき夢
+stages:
+  - from: penacony-3
+    # 段階: イベント『クロックボーイ：往日の美しき夢』（Ver.2.2。HoYoWiki entry 2510、wikiwiki「イベント/クロックボーイ：往日の美しき夢」のローカルの写し）。参加の条件は「そして、8日目…」（penacony-3 の最後の節）のクリア。
+    #   開拓行路のピノコニーの欄にも冒険クエストとして載る（wikiwiki「開拓行路/ピノコニー」のローカルの写し）。外伝は書物『往日の美しき夢外伝』（wikiwiki「本棚/ピノコニー」のローカルの写し）
+    text:
+      ja: |
+        クラークフィルムが作った『クロックボーイ』シリーズの映画。本筋と別の世界線を描く外伝『往日の美しき夢外伝』もある。
+related: [clockie, clock-studios, clock-studios-theme-park]

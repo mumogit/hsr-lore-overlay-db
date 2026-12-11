@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: War of Independence（HoYoWiki の書物「夢境ベストセラー本ランキング表」entry 2741 の英語版）
+# 要確認: 中身。囚人の戦争であることは wikiwiki「年表」のローカルの写しにだけ書かれていて、その注の出典は写しにない
+id: war-of-independence
+category: event
+name:
+  ja: 独立戦争
+stages:
+  - from: penacony-4
+    # 段階: 書物「夢境ベストセラー本ランキング表」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にだけ出る。書物は暉長石号で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。暉長石号が出る penacony-4 に置いた。
+    #   囚人がカンパニーの支配から自由を得た戦争であることは wikiwiki「年表」のローカルの写しから
+    text:
+      ja: |
+        ピノコニーの歴史の一時期の名。監獄だったころのアスデナで、囚人たちがスターピースカンパニーの支配から自由を得た戦争。
+related: [penacony, asdana, interastral-peace-corporation]
+match:
+  ocr: false   # ふつうの言葉（独立戦争）と重なる

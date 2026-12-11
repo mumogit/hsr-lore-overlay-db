@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dreamplay Fantasia（HoYoWiki の書物「謎の人物からもらった手掛かり」entry 2607 の英語版）
+# 要確認: 区分。オーディションのステージ（行き先）の名前なので event にした
+id: dreamplay-fantasia
+category: event
+name:
+  ja: ドリームバトル
+stages:
+  - from: penacony-3
+    # 段階: penacony-3「奔走する時代」（wikiwiki「第三章」「開拓行路/ピノコニー」のローカルの写し）に出る。熱砂のオーディション会場で手に入る書物「謎の人物からもらった手掛かり」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にも出る
+    text:
+      ja: |
+        スラーダ™セレモニーオーディションで挑むステージの一つ。演技やアクションの力を試される。
+related: [festivity-audition, gunfire-time, moment-of-scorchsand]
