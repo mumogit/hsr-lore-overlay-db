@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版では「the remains of the Aeon」などと出て、決まった呼び名か分からない。id はローマ字にした
+id: shingai
+category: concept
+name:
+  ja: 神骸
+stages:
+  - from: planarcadia-3
+    # 段階: 用語「ウロボロス」（oroboros）の本文がこの名前に触れる段階にそろえた。出どころは第五章
+    text:
+      ja: |
+        星神の亡骸。二相楽園には、「貪慾」の星神ウロボロスの神骸が封じられている。
+related: [oroboros, voracity, planarcadia]
+match:
+  mode: strict   # 2文字の名前

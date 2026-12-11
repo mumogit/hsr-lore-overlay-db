@@ -32,6 +32,6 @@ stages:
     text:
       ja: |
         神木の精が、人々の願いを受けて少女の姿で人の世に現れたものとされる。
-related: [planarcadia, phantasmoon-games]
+related: [planarcadia, phantasmoon-games, ruler-blade]
 match:
   mode: strict   # 2文字の固有の名前

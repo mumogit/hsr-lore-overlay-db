@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の「払暁戦隊・レッド」entry 5183 の英語版の同じ所は「The Daybreak Squadron arises!」で、呼び名が出ない。id はローマ字にした
+id: reimeija
+category: title
+name:
+  ja: レイメイジャー
+stages:
+  - from: planarcadia-2
+    # 段階: 用語「払暁戦隊」（daybreak-squadron）の本文がこの名前に触れる段階にそろえた。出どころは第五章
+    text:
+      ja: |
+        払暁戦隊の隊員の呼び名。
+related: [daybreak-squadron, blazeweaver]

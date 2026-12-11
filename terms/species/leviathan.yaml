@@ -13,6 +13,6 @@ stages:
         太古の巨大な獣の一族で、「貪慾」が古獣の群れを率いるとされる。古獣の末裔には
         人の姿をしたものもおり、「豊穣」の血肉となじみやすい。古獣の遺骸や末裔から
         取った「源質」は、生命科学研究院の実験に使われた。
-related: [voracity, oroboros, kuchiba, life-sciences-institute, yabuli]
+related: [voracity, oroboros, kuchiba, life-sciences-institute, yabuli, leviathan-essence]
 match:
   mode: strict   # 2文字の固有の言葉

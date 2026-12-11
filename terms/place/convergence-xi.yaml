@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Convergence-ξ（HoYoWiki の entry 10641 の英語版）
+id: convergence-xi
+category: place
+name:
+  ja: 天匯座-ξ
+stages:
+  - from: planarcadia-6
+    # 段階: 用語「生命科学研究院」（life-sciences-institute）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        生命科学研究院が、もとあった所。
+related: [life-sciences-institute]

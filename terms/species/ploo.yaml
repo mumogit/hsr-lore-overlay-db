@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ploo（HoYoWiki の書物 entry 4942 の英語版「Race: Ploo」と「グワラ興業会社概要」entry 5328「Ploo Industries Overview」）
+id: ploo
+category: species
+name:
+  ja: グワラ
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「幻造種」（imagenae）の本文がこの名前に触れる段階にそろえた。出どころは第五章と書物
+    text:
+      ja: |
+        幻造種の種族の一つで、黄色いアヒルの姿をしている。
+related: [imagenae, moonlull, lightpaw]

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Moonlull（HoYoWiki の書物 entry 4942 の英語版「Race: Moonlull」）
+id: moonlull
+category: species
+name:
+  ja: 月兎
+stages:
+  - from: planarcadia-1
+    # 段階: 用語「幻造種」（imagenae）の本文がこの名前に触れる段階にそろえた。出どころは書物
+    text:
+      ja: |
+        幻造種の種族の一つ。
+related: [imagenae, ploo, lightpaw]
+match:
+  mode: strict   # 2文字の名前
+  ocr: false   # ふつうの言葉（月の兎）と重なる
