@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Vonwacq（HoYoWiki の次元界オーナメント「生命のウェンワーク」entry 137 の英語版「Planet Vonwacq」。セットの英語名は Sprightly Vonwacq）
+id: vonwacq
+category: place
+name:
+  ja: ウェンワーク
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「生命のウェンワーク」の物語（wikiwiki「遺物/次元界オーナメント/生命のウェンワーク」のローカルの写しと、HoYoWiki entry 137 の日英）に出る。
+    #   用語「ワーク島」（wacq-island）と同じく、階差宇宙が遊べる第一章の最後の段階に置いた
+    text:
+      ja: |
+        雨林と島々に覆われた小さな星で、生き物の力がとても強い。いちばん名高い島はワーク島で、大樹サイスタンの実から多くの種類の生き物が生まれる。原住民族のワークワークが住む。
+related: [wacq-island, thestang, wacqwacq]
