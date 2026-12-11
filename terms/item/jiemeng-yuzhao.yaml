@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 要確認: 英語の公式名が見つからなかったので、id は「結盟玉兆」のローマ字にした
+# 英語の公式名: Jade Abacus of Allying Oath（HoYoWiki のアイテム「結盟玉兆」entry 1418 の英語版の名前）。id は「結盟玉兆」のローマ字のまま
 id: jiemeng-yuzhao
 category: item
 name:

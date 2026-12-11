@@ -1,7 +1,6 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Mirage（要確認）
-# 要確認: 英語名。HoYoWiki の「雲吟隠跡」entry 2328 で、「蜃影反響」が英語版で「Mirage Echolocation」になっているところから考えた。
-#   「蜃影」だけの英語は確かめていない
+# 英語の公式名: Mirage Echo（HoYoWiki の書物「仙舟同盟快遊冊子」entry 1580 の英語版「in the form of Mirage Echoes」。日本語版は「蜃影の形式で」）
+# 「蜃影反響」は「雲吟隠跡」entry 2328 の英語版で「Mirage Echolocation」。id は mirage のまま
 id: mirage
 category: concept
 name:

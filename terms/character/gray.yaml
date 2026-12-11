@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Gray（HoYoWiki 英語版の書物 "Daybreak Little Gray" Post Excerpts〈entry 5317〉の題から）
-# 要確認: 人物の項目が見つからず、英語の名前は書物の題でしか確かめていない
+# 英語の公式名: Gray（HoYoWiki 英語版の書物 "Daybreak Little Gray" Post Excerpts〈entry 5317〉の題）
+# 英語版の敵 entry 5185 では、名乗りの「レイメイグレー」が「Cinderborne Warrior」と訳される
 id: gray
 category: character
 name:

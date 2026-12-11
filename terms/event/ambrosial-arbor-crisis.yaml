@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Ambrosial Arbor crisis（HoYoWiki の冒険クエスト entry 2980 の英語版）
-# 要確認: 英語版では小文字の「crisis」で、決まった名前か分からない
+# 英語の公式名: Ambrosial Arbor Crisis（HoYoWiki の書物 entry 1695 の英語の題「Summary of the Luofu's Ambrosial Arbor Crisis」と、冒険クエスト entry 2980・開拓クエスト entry 3088 の英語版）
 id: ambrosial-arbor-crisis
 category: event
 name:

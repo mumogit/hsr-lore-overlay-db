@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: 未確認（要確認）
-# 要確認: 英語名。HoYoWiki の不死途 entry 4781 の英語版では「detective agency」とだけ出る。そこからの仮の id にした
+# 英語の公式名: Ashen Detective Agency（HoYoWiki の不死途 entry 4781 のボイス「初対面」。日本語版「「不死途探偵事務所」の名探偵」が、英語版で
+#   「Detective Ashveil of the Ashen Detective Agency」）。id は ashveil-detective-agency のまま
 id: ashveil-detective-agency
 category: place
 name:

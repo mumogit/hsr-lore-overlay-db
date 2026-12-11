@@ -8,7 +8,7 @@ aliases:
     - text: リンドン・スコート
       from: planarcadia-8   # フルネーム。HoYoWiki の NPC の項目 entry 3058（日本語版）と、冒険クエスト「一匹狼の血」の要約
                             #   （wikiwiki「開拓行路/二相楽園」のローカルの写し）。発生条件は planarcadia-3 のあとで、第五章の最後の段階に置いた。
-                            #   要確認: 英語のフルネーム（英語版の項目は Skott だけ）
+                            #   英語のフルネームは Lyndon Skott（HoYoWiki の書物 entry 3016 の英語版「Lyndon Skott, Special...」と、開拓コーデ entry 10427 の英語版）
 stages:
   - from: interlude-luofu-2
     # 要確認: カンパニーでの立場（「専任担当」と書かれる）

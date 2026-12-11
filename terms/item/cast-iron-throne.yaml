@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: cast-iron throne（HoYoWiki の entry 10026 の英語版）
-# 要確認: 英語版では小文字の「cast-iron throne」で、決まった名前か分からない
+# 英語の公式名: cast iron throne（英語版では小文字でハイフンなし。HoYoWiki の「黄金と機械」entry 1918 の英語版「a cast iron throne」。日本語版は「鋳鉄の玉座」）
 id: cast-iron-throne
 category: item
 name:
