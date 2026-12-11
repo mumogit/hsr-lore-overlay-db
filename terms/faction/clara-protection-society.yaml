@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Clara Protection Society（HoYoWiki の書物「『クラーラ守護会のメンバー絶賛募集中』」 entry 307 の英語版）
+id: clara-protection-society
+category: faction
+name:
+  ja: クラーラ守護会
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「『クラーラ守護会のメンバー絶賛募集中』」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は機械集落で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。機械集落が開く jarilo-vi-1 に置いた。キャラクターのクラーラのページ（wikiwiki のローカルの写し）にも出る
+    text:
+      ja: |
+        流浪者たちが、クラーラに恩を返すために作った会。
+related: [clara, vagrant]

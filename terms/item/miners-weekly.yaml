@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Miners Weekly（HoYoWiki の書物「『鉱区ウィークリー』」 entry 455 の英語版）
+id: miners-weekly
+category: item
+name:
+  ja: 鉱区ウィークリー
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「『鉱区ウィークリー』」「鉱区ウィークリー 第226期」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は大鉱区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。大鉱区が開く jarilo-vi-1 に置いた
+    text:
+      ja: |
+        ベロブルグの鉱区で働く人に向けた刊行物。
+related: [great-mine]

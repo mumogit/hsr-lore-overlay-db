@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Frostweave Salmon Bread（HoYoWiki の消耗品の項目 entry 1538 の英語版）
+id: frostweave-salmon-bread
+category: item
+name:
+  ja: 霜降り鮭パン
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「鮭パン」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は行政区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。行政区が開く jarilo-vi-1 に置いた。消耗品のアイテムでもある（HoYoWiki entry 1538）
+    text:
+      ja: |
+        霜降り鮭と黄昏の実のジャムを挟んだパン。
+related: [belobog]

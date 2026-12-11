@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Crystal Daily（HoYoWiki の書物「水晶日報の見本紙」 entry 259 の英語版）
+id: crystal-daily
+category: item
+name:
+  ja: 水晶日報
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「外縁通路に捨てられた古新聞」「オラトリオ「大守護者」大盛況の初演」「水晶日報の見本紙」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物はゲーテホテルで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。ゲーテホテルが開く jarilo-vi-1 に置いた。キャラクターのサンポのアーカイブ（wikiwiki のローカルの写し）にも出る
+    text:
+      ja: |
+        ベロブルグの新聞。
+related: [belobog]

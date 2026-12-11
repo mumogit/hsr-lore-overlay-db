@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Suncake（HoYoWiki の消耗品の項目 entry 1914 の英語版）
+id: suncake
+category: item
+name:
+  ja: 太陽ブリヌイ
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「ベロブルグソーセージ」「太陽の日の前の日常生活インタビュー」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は行政区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。行政区が開く jarilo-vi-1 に置いた。消耗品のアイテムでもある（HoYoWiki entry 1914）
+    text:
+      ja: |
+        ベロブルグの食べ物。焼いたクレープの生地に、具を載せて食べる。
+  - from: interlude-jarilo-vi
+    # 段階: 用語「太陽の日」（solwarm-festival）の段階にそろえた
+    text:
+      ja: |
+        太陽の日に作って食べる。
+related: [belobog, belobog-sausage, solwarm-festival]

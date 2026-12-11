@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Belobog Weekly（HoYoWiki の書物「『雪国の過去』のパンフレット」 entry 775 の英語版）
+id: belobog-weekly
+category: item
+name:
+  ja: ベロブルグ週刊
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「『雪国の過去』のパンフレット」「『レイシャとトゥルーおばさん』のパンフレット」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は行政区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。行政区が開く jarilo-vi-1 に置いた
+    text:
+      ja: |
+        ベロブルグの週刊誌。年ごとにミュージカルの賞を選ぶ。
+related: [belobog, golden-theater]

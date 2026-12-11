@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「水晶日報の見本紙」の英語版に本文がなく、確かめられない。id は名前の英語らしい形にした
+id: randal-landau
+category: character
+name:
+  ja: ランダル・ランドゥー
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「水晶日報の見本紙」（wikiwiki「本棚/ヤリーロ-Ⅵ(3)」のローカルの写し）と本編（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）に出る。書物の場所は残響回廊。用語「アリサ・ランド」（alisa-rand）の段階にそろえた
+    text:
+      ja: |
+        初代大守護者アリサ・ランドの時代の、シルバーメインの将軍。
+related: [alisa-rand, silvermane-guards]

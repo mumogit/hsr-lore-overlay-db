@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Fragmentum monster（HoYoWiki の「裂界（現象）」entry 985 の英語版「Fragmentum monsters」）
+id: fragmentum-monster
+category: species
+name:
+  ja: 裂界生物
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「『シルバーメイン禁区の近況総括及び関連意見』」「パスカルの日記」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物はシルバーメイン禁区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。シルバーメイン禁区が開く jarilo-vi-2 に置いた
+    text:
+      ja: |
+        裂界に現れる怪物の呼び方。
+related: [fragmentum]

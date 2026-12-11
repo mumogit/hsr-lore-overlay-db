@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「「炉心」基地全員への手紙」の英語版に本文がなく、確かめられない。id はローマ字にした
+id: klenova
+category: character
+name:
+  ja: クレノワ
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「「炉心」基地全員への手紙」（wikiwiki「本棚/ヤリーロ-Ⅵ(3)」のローカルの写し）に出る。書物は機械集落で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「地髄開拓団」（geomarrow-development-group）の段階にそろえた
+    text:
+      ja: |
+        地髄開拓団の4代目の団長。
+related: [geomarrow-development-group]
