@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Robe Brethren（HoYoWiki の書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」entry 798 の英語版）
+id: robe-brethren
+category: title
+name:
+  ja: 袍哥
+stages:
+  - from: luofu-1
+    # 段階: 書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の三余書肆で買える（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の昔の犯罪組織「哥老会」の首魁の呼び名。同じ題の胡蝶の幻境の作品もある。
+  - from: luofu-3
+    # 段階: 用語「三劫」（three-sufferings）の段階にそろえた
+    text:
+      ja: |
+        哥老会は三劫時代に栄えた。
+related: [brotherhood, xianzhou-alliance]
+match:
+  mode: strict   # 名前が2文字以下

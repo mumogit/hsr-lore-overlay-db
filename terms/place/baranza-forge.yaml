@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Baranza Forge（HoYoWiki の書物「仙舟「玉殿」からの監察報告」entry 809・「大敵名簿」entry 1123 の英語版）
+id: baranza-forge
+category: place
+name:
+  ja: バランザ熔炉
+aliases:
+  ja:
+    - バランザ溶炉
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」「仙舟「玉殿」からの監察報告」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        羅浮の航路の近くにある工業惑星。絶滅大君に攻められ、すべての機能が止まった。
+  - from: amphoreus-5
+    # 段階: 用語「鉄墓」（irontomb）の段階にそろえた
+    text:
+      ja: |
+        攻めたのは絶滅大君の鉄墓。
+related: [lord-ravager, antimatter-legion, xianzhou-luofu]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: New Bethlehem（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+id: new-bethlehem
+category: place
+name:
+  ja: 新ベツレヘム
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        絶滅大君「風焔」に太陽を燃やされ、地表を焼かれた世界。
+related: [lord-ravager, antimatter-legion, aedirn, moonshield]

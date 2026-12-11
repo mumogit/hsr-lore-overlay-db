@@ -4,7 +4,15 @@ id: interastral-peace-entertainment
 category: faction
 name:
   ja: スターピースエンターテインメント
+aliases:
+  ja:
+    - スターピースエンターテイメント   # 書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）での表記
 stages:
+  - from: luofu-1
+    # 段階: 書物「『蝶の影』雑誌特集号：胡蝶の幻境の千年十佳」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写しと、HoYoWiki entry 798 の日英）に出る。書物は長楽天で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        スターピースカンパニーの娯楽の会社。仙舟の胡蝶の幻境の制作に、脚本家や技術を出したことがある。
   - from: planarcadia-6
     # 段階: 用語「千星シティ」（astropolis）の本文がこの名前に触れる段階にそろえた。出どころは第五章の後半とイベント
     text:

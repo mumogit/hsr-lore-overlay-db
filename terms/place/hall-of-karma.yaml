@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hall of Karma（HoYoWiki の書物「雲騎と歩離の戦い」entry 815 と「太古からの響き・仙舟伝統芸能大全」entry 5380 の英語版）
+id: hall-of-karma
+category: place
+name:
+  ja: 因果殿
+stages:
+  - from: luofu-1
+    # 段階: 書物「雲騎と歩離の戦い」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）、「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。「雲騎と歩離の戦い」は星槎海中枢で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。星槎海中枢が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟で、死んだ者が入るとされる所。「因果殿に入る」は亡くなったことを言う。
+related: [xianzhou-alliance, ten-lords-commission]

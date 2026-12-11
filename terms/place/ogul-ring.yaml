@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ogul ring（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+# 要確認: 英語名。日本語の音（オーギュア）と英語版の「Ogul ring」が合わない。ほかの英語の出どころで確かめられない
+id: ogul-ring
+category: place
+name:
+  ja: オーギュア星環
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        滅びた世界の一つ。シラクサ-IIIと同じように、絶滅大君のレギオンにゆっくり滅ぼされたとされる。
+related: [syracuse-iii, lord-ravager, antimatter-legion]

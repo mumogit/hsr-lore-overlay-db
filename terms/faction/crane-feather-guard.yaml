@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Crane Feather Guard（HoYoWiki の書物「仙舟「玉殿」からの監察報告」entry 809 の英語版。「涯海星槎勝覧・仙舟朱明」entry 1434 では「Crane Feather Orbit Fleet」）
+id: crane-feather-guard
+category: faction
+name:
+  ja: 鶴羽衛
+stages:
+  - from: interlude-luofu-2
+    # 段階: 書物「仙舟「玉殿」からの監察報告」「涯海星槎勝覧・仙舟朱明」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の神策府などで手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「仙舟「曜青」」（xianzhou-yaoqing）の段階にそろえた
+    text:
+      ja: |
+        仙舟「曜青」の雲騎軍の艦隊の一つ。
+related: [xianzhou-yaoqing, cloud-knights]

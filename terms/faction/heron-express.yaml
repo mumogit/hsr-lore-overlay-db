@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Heron Express（HoYoWiki の書物「人形には向かない職業」entry 799 の英語版）
+id: heron-express
+category: faction
+name:
+  ja: カクウン運輸
+stages:
+  - from: luofu-1
+    # 段階: 書物「人形には向かない職業」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の三余書肆で買える（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた。埠頭のことは書物「星槎の通航記録」（wikiwiki「本棚/収録なし」のローカルの写し）から
+    text:
+      ja: |
+        羅浮の運輸の会社。機巧鳥で荷を運び、星槎の埠頭も請け負う。
+related: [xianzhou-luofu, starskiff]

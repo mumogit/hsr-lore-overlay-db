@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Cloudlords（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+id: cloudlords
+category: concept
+name:
+  ja: 雲君
+stages:
+  - from: luofu-3
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の神策府で手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「造翼者」（wingweaver）の段階にそろえた
+    text:
+      ja: |
+        造翼者が自分たちを呼ぶ名。
+related: [wingweaver, residents-of-dirt]
+match:
+  mode: strict   # 名前が2文字以下

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Residents of Dirt（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+id: residents-of-dirt
+category: concept
+name:
+  ja: 塵民
+stages:
+  - from: luofu-3
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の神策府で手に入る（luofu-1）（wikiwiki「本棚/書物の入手方法」のローカルの写し）が、用語「造翼者」（wingweaver）の段階にそろえた
+    text:
+      ja: |
+        造翼者が、飛ぶことのできない陸の知的種族を呼ぶ名。造翼者の社会では最も低い身分とされる。
+related: [wingweaver, cloudlords, muldrasil]
+match:
+  mode: strict   # 名前が2文字以下

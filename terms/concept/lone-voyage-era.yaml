@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lone Voyage Era（HoYoWiki の書物「大敵名簿」entry 1123 の英語版）
+id: lone-voyage-era
+category: concept
+name:
+  ja: 孤航時代
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の古い時代の呼び名。九隻の仙舟が星の海を漂っていた頃。
+  - from: luofu-2
+    # 段階: 用語「長命種」（long-life-species）の段階にそろえた
+    text:
+      ja: |
+        仙舟人が長命種になる前の時代を指す。
+related: [xianzhou-alliance, history-of-the-xianzhou]

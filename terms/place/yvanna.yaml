@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yvanna（HoYoWiki の書物「大敵名簿」entry 1123 の英語版（「the Yvanna chain」「the Yvanna system」））
+id: yvanna
+category: place
+name:
+  ja: ヤバンナ
+aliases:
+  ja:
+    - ヤバンナの鎖星域
+stages:
+  - from: luofu-1
+    # 段階: 書物「大敵名簿」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にだけ出る。書物は長楽天の神策府で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        星域の名。恒星の3分の1が、絶滅大君とみられる力で消された。
+related: [lord-ravager, antimatter-legion]

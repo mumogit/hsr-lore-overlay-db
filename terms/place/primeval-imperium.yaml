@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Primeval Imperium（HoYoWiki の書物「『帝弓足跡歌』注釈」entry 800 の英語版。「古国時代」は書物「大敵名簿」entry 1123 で「Primeval Imperium Era」）
+id: primeval-imperium
+category: place
+name:
+  ja: 古の国
+aliases:
+  ja:
+    - 古国時代
+stages:
+  - from: luofu-1
+    # 段階: 書物「『帝弓足跡歌』注釈」「将軍の日記」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。「『帝弓足跡歌』注釈」は長楽天の三余書肆で買える（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた
+    text:
+      ja: |
+        仙舟の民が星の海へ旅立つ前の、祖先の国。名を消された帝王が統一したとされる。
+related: [xianzhou-alliance, ode-to-reignbow-path, xuanyuan]
+match:
+  ocr: false   # ふつうの言葉（古の国）と重なる

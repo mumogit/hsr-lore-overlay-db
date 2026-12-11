@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sleepless Earl（HoYoWiki の書物「この星芋ぷるっぷる不味すぎる」entry 794 と NPC「夢茗」entry 1165・「シエン先生」entry 1164 の英語版）
+id: sleepless-earl
+category: place
+name:
+  ja: 不夜侯
+stages:
+  - from: luofu-1
+    # 段階: 書物「長楽天夜遊記」「この星芋ぷるっぷる不味すぎる」「星槎海を守ろう」「世の言葉を嫌う」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）、「太古からの響き・仙舟伝統芸能大全」（wikiwiki「本棚/収録なし」のローカルの写し）に出る。「長楽天夜遊記」は星槎海中枢で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。星槎海中枢が開く luofu-1 に置いた。
+    #   第二章の「慰霊の挽章、天清らかに道は遠く」（luofu-3）にも出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。店で食べ物を買えるのも星槎海中枢（wikiwiki「消耗品(アイテム)」のローカルの写し）
+    text:
+      ja: |
+        星槎海中枢にある茶館。古いやり方で茶を淹れることで知られ、講談や漫才などの芸能も演じられる。
+related: [central-starskiff-haven, starwatcher-avenue, immortals-delight, sushang]

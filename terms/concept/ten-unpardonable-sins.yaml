@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ten Unpardonable Sins（HoYoWiki の書物「雲騎軍より十王司に引き渡した重罪人リスト」entry 1684 の英語版）
+id: ten-unpardonable-sins
+category: concept
+name:
+  ja: 不赦十悪
+stages:
+  - from: luofu-1
+    # 段階: 書物「人形には向かない職業」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）に出る。書物は長楽天の三余書肆で買える（wikiwiki「本棚/書物の入手方法」のローカルの写し）。長楽天が開く luofu-1 に置いた。書物「雲騎軍より十王司に引き渡した重罪人リスト」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟で許されない十の重い罪。「長生に堕とす」「不死を求める」が筆頭とされる。
+related: [ten-lords-commission, cloud-knights, mara]

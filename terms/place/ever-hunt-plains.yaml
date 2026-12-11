@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ever-Hunt Plains（HoYoWiki の書物「合理的かつ合法的な動物愛護を提唱、動物の違法・不法な「放逐」を厳しく取り締まる」entry 1121 の英語版）
+id: ever-hunt-plains
+category: place
+name:
+  ja: 永狩原野
+stages:
+  - from: luofu-1
+    # 段階: 書物「仙舟風物誌」（wikiwiki「本棚/仙舟「羅浮」」のローカルの写し）などに出る。書物は星槎海中枢で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。星槎海中枢が開く luofu-1 に置いた
+    text:
+      ja: |
+        羅浮の洞天の一つ。生き物の多い広大な野原が収められ、地衡司がその生態を調べる。
+related: [delves, xianzhou-luofu, realm-keeping-commission]
