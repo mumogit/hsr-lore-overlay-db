@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Platinum Guest Room（HoYoWiki の「ピノコニー（地名）」entry 1804 と開拓クエスト「アンバナシアのサル」entry 3171 の英語版。書物 entry 2604 の英語版では Platinum Suite）
+# 英語の公式名: Platinum Guest Room（HoYoWiki の「ピノコニー（地名）」entry 1804 と開拓クエスト「アンバナシアのサル」entry 3171 の英語版。書物「密航者調査レポート」entry 2604 の英語版では Platinum Suite）
 # 要確認: 段階。夢境のホテル・レバリーの界域アンカーの名前として出るので、この地図が開く penacony-1 に置いた。開拓クエストの本文に出るのは interlude-penacony
 id: platinum-guest-room
 category: place

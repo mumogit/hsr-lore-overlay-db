@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Blue Hour（HoYoWiki の書物「『記憶域ミームの被害者リストの一部』」 entry 2292 の英語版。書物「『ブルースの夜』のチラシ」entry 2290、書物 entry 2460（英語の題 Watchmaker Investigation Record）も同じ）
+# 英語の公式名: Blue Hour（HoYoWiki の書物「『記憶域ミームの被害者リストの一部』」 entry 2292 の英語版。書物「『ブルースの夜』のチラシ」entry 2290、書物「「時計屋」調査記録」entry 2460も同じ）
 # 要確認: 別名。日本語では「ブルーの刻」「ブルースの刻」とも書かれ、英語版ではどれも Blue Hour なので、同じ場所とみて別名にした
 id: blue-hour
 category: place

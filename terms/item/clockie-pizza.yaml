@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/term.schema.json
-# 英語の公式名: Clockie Pizza（HoYoWiki のアイテム「クロックピザ（1ピース）」 entry 2157 の英語版。HoYoWiki の書物 entry 2460（英語の題 Watchmaker Investigation Record）の英語版も同じ）
+# 英語の公式名: Clockie Pizza（HoYoWiki のアイテム「クロックピザ（1ピース）」 entry 2157 の英語版。HoYoWiki の書物「「時計屋」調査記録」entry 2460の英語版も同じ）
 id: clockie-pizza
 category: item
 name:
@@ -12,7 +12,7 @@ stages:
       ja: |
         ピノコニーの夢境で売られる、時計の形をしたピザ。黄金の刻の広場のキッチンカーやレストランで買える。
   - from: penacony-2
-    # 段階: 時計屋についてのファミリーの記録の書物（HoYoWiki entry 2460。英語の題 Watchmaker Investigation Record）（wikiwiki「本棚/ピノコニー」のローカルの写し）から。書物は朝露の館で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    # 段階: 書物「「時計屋」調査記録」（HoYoWiki entry 2460）（wikiwiki「本棚/ピノコニー」のローカルの写し）から。書物は朝露の館で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
     text:
       ja: |
         時計屋が出資して興した事業の一つとされる。
