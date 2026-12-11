@@ -4,6 +4,10 @@ id: seafeld-city
 category: place
 name:
   ja: 海原市
+aliases:
+  ja:
+    - text: 海原
+      ocr: false   # 書物での短い呼び方。名前が2文字
 stages:
   - from: planarcadia-3
     # 二次元シティとは別の街（wikiwiki の開拓行路の planarcadia-3 で、二次元シティから列車や転送で海原市へ移る）

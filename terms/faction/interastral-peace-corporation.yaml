@@ -4,6 +4,10 @@ category: faction
 name:
   ja: スターピースカンパニー
 # 別名「カンパニー」は、ふつうの言葉と同じ形なので入れない（報告に書いた）
+aliases:
+  ja:
+    - text: カンパニー
+      ocr: false   # 書物での短い呼び方。ふつうの言葉と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-1
     # 物語で名前が出るのは jarilo-vi-1「深淵に落ちた人数」（カンパニーの製品「検索オブジェクト」。ローカルの wikiwiki の写しで確かめた）

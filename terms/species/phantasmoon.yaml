@@ -4,6 +4,9 @@ id: phantasmoon
 category: species
 name:
   ja: 幻月
+aliases:
+  ja:
+    - 愉悦の月   # 書物「世紀末における「幻月」豹変危機」での呼び名
 stages:
   - from: planarcadia-1
     # 幻月の性質は、書物『世紀末における「幻月」豹変危機』『基礎願力学序説』から。用語が何かを言う部分なので最初の段階に置いた

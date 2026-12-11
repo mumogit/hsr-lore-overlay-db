@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: mask-of-elation
+category: item
+name:
+  ja: 愉悦の仮面
+stages:
+  - from: planarcadia-1
+    # 段階: 書物「お知らせだぴょん」「幻月遊儀緊急対応マニュアル」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がないので、本編で初めて出る planarcadia-1「幻造都市のトポロジー構造」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に置いた
+    text:
+      ja: |
+        幻月遊儀の請謁者が着ける仮面。
+related: [supplicant, phantasmoon-games]

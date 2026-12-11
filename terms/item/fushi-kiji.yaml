@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられず、本編にも見つからない。英語名。書物の英語版で確かめていない。id はローマ字にした
+id: fushi-kiji
+category: item
+name:
+  ja: 浮脂紀事
+stages:
+  - from: planarcadia-8
+    # 段階: 書物「浮脂紀事 兎の章 其の1」「浮脂紀事 断章」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がなく、本編にも見つからないので、章の最後の段階に置いた
+    text:
+      ja: |
+        古代の弁才天国の、名もない詩人が残したとされる詩。兎や狐など、動物ごとの章に分かれる。
+related: [benzaitengoku]

@@ -4,6 +4,10 @@ id: bloodstained-games
 category: event
 name:
   ja: 血塗られた遊儀
+aliases:
+  ja:
+    - text: 死告魔事件
+      from: planarcadia-3   # 書物「「死告魔事件」に関する新聞の切り抜き」などでの呼び名。本編で出る planarcadia-3「液状化する社会の生成文法」の節にそろえた
 stages:
   - from: planarcadia-1
     # wikiwiki の開拓行路の planarcadia-1（「ライバー女子の慎ましやかな魅力」）

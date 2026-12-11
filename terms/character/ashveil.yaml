@@ -8,6 +8,9 @@ real_name:
   ja:
     text: ラマンチャ
     from: planarcadia-2   # wikiwiki の開拓行路の planarcadia-2（「昏き国より届く残響」で本名を口にする）
+aliases:
+  ja:
+    - 不死の名探偵   # 要確認: 書物「探偵宛の手紙」での呼び名。不死途を指すとみられる
 stages:
   - from: planarcadia-1
     # 巡海レンジャーの一員であることは、HoYoWiki の英語版の所属（Galaxy Rangers）から。人物の所属なので最初の段階に置いた

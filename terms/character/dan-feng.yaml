@@ -4,6 +4,9 @@ id: dan-feng
 category: character
 name:
   ja: 丹楓
+aliases:
+  ja:
+    - 蒼淵雲宮主宰浄天蕩岳縛浪濯世龍君   # 書物「雲上ゴキシジャー戦力格付け」（wikiwiki「本棚/二相楽園」のローカルの写し）での威霊名（飲月のもの）
 stages:
   - from: luofu-1
     # 名前は luofu-1 で出る（ゲームで確認）。丹恒の前世だと分かるのは luofu-2 なので、ここでは書かない

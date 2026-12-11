@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: ether-network
+category: concept
+name:
+  ja: エーテルネットワーク
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「渡画泉隠サービス料金表」などに出る（wikiwiki「本棚/二相楽園」のローカルの写し）。用語「ダークゾーン」（dark-zone）の本文が前提にしているので、その段階にそろえた
+    text:
+      ja: |
+        宇宙に広がる、とても速く情報をやり取りする網。
+related: [dark-zone]

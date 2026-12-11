@@ -11,6 +11,8 @@ aliases:
   ja:
     - text: 千冶・刃
       from: planarcadia-4   # 別の姿。Ver.4.3
+    - text: 九幽玄府統御冶刑鋳魂断罪誅邪星君
+      from: luofu-3   # 書物「雲上ゴキシジャー戦力格付け」（wikiwiki「本棚/二相楽園」のローカルの写し）での威霊名（応星のもの）。本名「応星」の段階にそろえた
 stages:
   - from: luofu-1
     text:

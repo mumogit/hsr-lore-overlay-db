@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: pearluxe-entertainment
+category: faction
+name:
+  ja: 珠星エンターテインメント
+stages:
+  - from: planarcadia-2
+    # 段階: 書物「合金パムキング共創計画」「珠星グループ珠星エンターテインメント」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がないので、本編で初めて出る planarcadia-2「ある壮年芸術家の肖像」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に置いた
+    text:
+      ja: |
+        珠星グループの娯楽の会社。メカヨロイやプラモデルを作る。
+related: [pearluxe-corp, mechatron]

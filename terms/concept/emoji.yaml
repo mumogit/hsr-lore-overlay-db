@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id はローマ字にした
+id: emoji
+category: concept
+name:
+  ja: エモジ
+stages:
+  - from: planarcadia-1
+    # 段階: 書物「未達成のウィッシュリスト」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がないので、本編で初めて出る planarcadia-1「ライバー女子の慎ましやかな魅力」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に置いた
+    text:
+      ja: |
+        二相楽園で生まれたものの名。「発祥の地」がある。
+related: [planarcadia]

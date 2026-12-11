@@ -7,6 +7,8 @@ aliases:
   ja:
     - text: 銀狼LV.999
       from: planarcadia-3   # 別の姿。planarcadia-3「液状化する社会の生成文法」
+    - text: ウルフロード
+      from: planarcadia-3   # 書物「歴代最強カセット」での呼び名。本編で出る planarcadia-3 の節にそろえた
 stages:
   - from: herta-space-station
     text:

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id はローマ字にした
+id: gaikai-tenma
+category: species
+name:
+  ja: 外界天魔
+aliases:
+  ja:
+    - text: 天魔
+      ocr: false   # 書物での短い呼び方。名前が2文字
+stages:
+  - from: planarcadia-4
+    # 段階: 書物「外界天魔伝説」「「風化の呪い」に関する記録」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がないので、本編で初めて出る planarcadia-4「昨日の世界」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に置いた
+    text:
+      ja: |
+        燼土時代に弁才天国を襲い、地上にあふれ出た怪物たちの呼び名。
+related: [cindearth-age, benzaitengoku]
