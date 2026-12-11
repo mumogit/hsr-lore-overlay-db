@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Snowland（HoYoWiki の遺物「雪の密林の狩人」entry 141 の英語版「Snow Plains of Snowland」）
+# 要確認: 段階。霜風の路が開く時期を確かめていない
+id: snowland
+category: place
+name:
+  ja: スノーランド
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「雪の密林の狩人」の物語（wikiwiki「遺物/雪の密林の狩人」のローカルの写しと、HoYoWiki entry 141 の日英）から。イベント「ブートヒルに関するすべて…」（Ver.2.2、開拓Lv.21）と、HoYoWiki の「家族に宛てた手書きの手紙」（entry 2451）にも出るが、どちらも段階に結びつかないか、遺物より遅い。侵蝕トンネル・霜風の路（宇宙ステーション「ヘルタ」／収容部分）。侵蝕トンネルが開く第一章の最後の段階に置いた
+    text:
+      ja: |
+        雪原が広がる地。巨大な獣が多く、賞金で動く狩人たちが獣を狩る。
+related: [hunters-association]

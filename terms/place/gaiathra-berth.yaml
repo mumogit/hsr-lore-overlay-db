@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Gaiathra Berth（HoYoWiki の次元界オーナメント「荒涼の惑星ツガンニヤ」entry 2373 の英語版）
+id: gaiathra-berth
+category: place
+name:
+  ja: 地母神の寝台
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「荒涼の惑星ツガンニヤ」の物語（wikiwiki「遺物/次元界オーナメント/荒涼の惑星ツガンニヤ」のローカルの写しと、HoYoWiki entry 2373 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        惑星ツガンニヤ-IVでいちばん住みやすいとされる、静かな荒野。
+related: [sigonia-iv, sigonia, avgin]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Church of Purity Palace（HoYoWiki の遺物「純庭教会の聖騎士」entry 142 の英語版）
+id: church-of-purity-palace
+category: faction
+name:
+  ja: 純庭教会
+stages:
+  - from: luofu-3
+    # 段階: 遺物「純庭教会の聖騎士」の物語（wikiwiki「遺物/純庭教会の聖騎士」のローカルの写しと、HoYoWiki entry 142 の日英）にだけ出る。侵蝕トンネル・聖頌の路（仙舟「羅浮」／流雲渡し）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        教皇庁を中心とする教会。聖女と、それを守る騎士団を抱え、悪魔を敵としてきた。
+related: [solemn-knight, aeon]

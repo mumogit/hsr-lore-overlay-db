@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hunters Association（HoYoWiki の遺物「雪の密林の狩人」entry 141 の英語版）
+# 要確認: 段階。霜風の路が開く時期を確かめていない
+id: hunters-association
+category: faction
+name:
+  ja: 狩人協会
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「雪の密林の狩人」の物語（wikiwiki「遺物/雪の密林の狩人」のローカルの写しと、HoYoWiki entry 141 の日英）にだけ出る。侵蝕トンネル・霜風の路（宇宙ステーション「ヘルタ」／収容部分）。侵蝕トンネルが開く第一章の最後の段階に置いた
+    text:
+      ja: |
+        スノーランドの狩人の協会。獣に賞金をかけ、公認の狩人に狩らせる。
+related: [snowland]

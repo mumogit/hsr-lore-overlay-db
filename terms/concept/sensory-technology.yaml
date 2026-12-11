@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sensory Technology（HoYoWiki の遺物「荒地で盗みを働く廃土客」entry 148 の英語版）
+id: sensory-technology
+category: concept
+name:
+  ja: 勘科学
+aliases:
+  ja:
+    - 印象科学
+stages:
+  - from: luofu-3
+    # 段階: 遺物「荒地で盗みを働く廃土客」の物語（wikiwiki「遺物/荒地で盗みを働く廃土客」のローカルの写しと、HoYoWiki entry 148 の日英）にだけ出る。侵蝕トンネル・野焔の路（仙舟「羅浮」／廻星港）。トンネルがある羅浮の章（第二章）の最後の段階
+    text:
+      ja: |
+        タリアの廃棄物の技術者たちが生んだ技術の考え方。原理も目的も問わず、ガラクタを組み合わせて道具を作る。
+related: [nailscrap-town]

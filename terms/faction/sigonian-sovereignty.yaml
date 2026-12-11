@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sigonian Sovereignty（HoYoWiki の次元界オーナメント「荒涼の惑星ツガンニヤ」entry 2373 の英語版）
+id: sigonian-sovereignty
+category: faction
+name:
+  ja: ツガンニヤ連合首長国
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「荒涼の惑星ツガンニヤ」の物語（wikiwiki「遺物/次元界オーナメント/荒涼の惑星ツガンニヤ」のローカルの写しと、HoYoWiki entry 2373 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        スターピースカンパニーの導きで、ツガンニヤ人が『憲章』にもとづいて建てた国。
+related: [sigonia, sigonia-iv, interastral-peace-corporation, avgin, katica]

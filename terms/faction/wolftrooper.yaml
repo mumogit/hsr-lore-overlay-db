@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Wolftrooper（HoYoWiki の遺物「風雲を薙ぎ払う勇烈」entry 2655 の英語版「Borisin Wolftroopers」。敵「狼兵・蝕月」entry 2982 の英語版 Eclipse Wolftrooper も同じ）
+id: wolftrooper
+category: faction
+name:
+  ja: 狼兵
+stages:
+  - from: interlude-luofu-2
+    # 段階: 本編の interlude-luofu-2「風起雲湧、相見える鋒鋩・前編」#10 に「歩離の狼兵」として出る（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）。遺物「風雲を薙ぎ払う勇烈」（HoYoWiki entry 2655）の段階 penacony-5 より早い
+    text:
+      ja: |
+        歩離人の兵士。
+related: [borisin, pack, eclipse-pack, hoolay]
+match:
+  mode: strict   # 名前が2文字以下

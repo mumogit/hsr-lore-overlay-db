@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sentinels（HoYoWiki の次元界オーナメント「顕世の出雲と高天の神国」entry 2372 の英語版）
+id: sentinels
+category: item
+name:
+  ja: 世守の刀
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「顕世の出雲と高天の神国」の物語（wikiwiki「遺物/次元界オーナメント/顕世の出雲と高天の神国」のローカルの写しと、HoYoWiki entry 2372 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        出雲が凶神を斬って鍛えた十二振りの刀。「真」「天」「鳴」など、一振りごとに名がある。
+related: [izumo, edict-edge, yaoyorozu-no-kami]

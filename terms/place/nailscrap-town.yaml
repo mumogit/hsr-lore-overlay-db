@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Nailscrap Town（HoYoWiki の次元界オーナメント「盗賊公国タリア」entry 143 の英語版と、遺物「荒地で盗みを働く廃土客」entry 148 の英語版）
+id: nailscrap-town
+category: place
+name:
+  ja: ネイルシェルタウン
+aliases:
+  ja:
+    - ネイルシェル
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「盗賊公国タリア」の物語（wikiwiki「遺物/次元界オーナメント/盗賊公国タリア」のローカルの写しと、HoYoWiki entry 143 の日英）と、遺物「荒地で盗みを働く廃土客」の物語（wikiwiki「遺物/荒地で盗みを働く廃土客」のローカルの写しと、HoYoWiki entry 148 の日英）に出る。早いほうの「盗賊公国タリア」の段階: 次元界オーナメント（模擬宇宙・第四世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        惑星タリアの盗賊たちが、水源のそばに廃材で建てた町。
+related: [sensory-technology]

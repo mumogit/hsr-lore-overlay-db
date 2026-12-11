@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Endless Lifespan（HoYoWiki の次元界オーナメント「老いぬ者の仙舟」entry 144 の英語版。同行クエストのまとまりの名前としての「無尽形寿」は、英語で Vita Infinita（HoYoWiki entry 5578））
+id: endless-lifespan
+category: concept
+name:
+  ja: 無尽形寿
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「老いぬ者の仙舟」の物語（wikiwiki「遺物/次元界オーナメント/老いぬ者の仙舟」のローカルの写しと、HoYoWiki entry 144 の日英）から。同じ字は羅浮の同行クエストのまとまりの名前（luofu-1 から）にも出るが、そちらは寿命の意味ではなく、段階も遺物より遅い。次元界オーナメント（模擬宇宙・第三世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        仙舟の民が建木の実を食べて得たとされる、尽きることのない命。
+related: [ambrosial-arbor, three-sufferings, elixir-seekers, mara, xianzhou-natives]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Bone Collection Festival（HoYoWiki の次元界オーナメント「静謐な拾骨地」entry 3566 の英語版）
+# 要確認: 段階。遺物の段階（第一章の最後）は、用語「エイジリア」（aidonia）の段階（amphoreus-3）よりずっと早い。そろえるか
+id: bone-collection-festival
+category: event
+name:
+  ja: 拾骨祭
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「静謐な拾骨地」の物語（wikiwiki「遺物/次元界オーナメント/静謐な拾骨地」のローカルの写しと、HoYoWiki entry 3566 の日英）にだけ出る。次元界オーナメント（階差宇宙・止まぬ紛争）。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「第IX機関」と同じ考え）
+    text:
+      ja: |
+        エイジリアで、雪がやんで晴れた数少ない日に開かれる祭り。祭司たちが荒野や沼地で古い獣の骨を探す。
+related: [aidonia, thanatos, skeletarasses, river-of-souls]
