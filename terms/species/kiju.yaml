@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版では「legendary beasts」「rare beast」など、決まった呼び名で出ない。id はローマ字にした
+id: kiju
+category: species
+name:
+  ja: 奇獣
+stages:
+  - from: amphoreus-2
+    # 段階: 用語「エーグル」（aquila）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        「天空」のタイタン、エーグルが創った生き物。
+related: [aquila]
+match:
+  mode: strict   # 2文字の名前

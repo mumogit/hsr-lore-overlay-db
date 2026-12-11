@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Hyperborea（HoYoWiki の書物 entry 3993 とケリュドラ entry 3886 の英語版）
+id: hyperborea
+category: place
+name:
+  ja: ヒュペルボレイオス
+stages:
+  - from: amphoreus-5
+    # 段階: 用語「ケリュドラ」（cerydra）の本文がこの名前に触れる段階にそろえた。出どころは第四章の後半（アーカイブ）
+    text:
+      ja: |
+        オンパロスの北にある帝国。ケリュドラの出身地である。
+related: [cerydra]

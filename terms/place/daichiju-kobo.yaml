@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物 entry 5469 の英語版の同じ所は「the pack beast workshop」で、決まった名前か分からない。id はローマ字にした
+id: daichiju-kobo
+category: place
+name:
+  ja: 大地獣工房
+stages:
+  - from: amphoreus-8
+    # 段階: 用語「大地獣」（dromas）の本文がこの名前に触れる段階にそろえた。出どころは冒険クエスト
+    text:
+      ja: |
+        オクヘイマにある、大地獣を扱う工房。
+related: [dromas, okhema]

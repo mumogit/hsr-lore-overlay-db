@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Second Flame-Chase Journey（要確認）
+# 要確認: 英語名。「第一次」の英語 The First Flame-Chase Journey にそろえた
+id: second-flame-chase-journey
+category: event
+name:
+  ja: 第二次火を追う旅
+stages:
+  - from: amphoreus-6
+    # 段階: 用語「火を追う旅」（flame-chase-journey）の本文がこの名前に触れる段階にそろえた。出どころは第四章の後半
+    text:
+      ja: |
+        これまでにあった火を追う旅の一つで、2度目のもの。時代の名前にも使われる。
+related: [flame-chase-journey, first-flame-chase-journey]

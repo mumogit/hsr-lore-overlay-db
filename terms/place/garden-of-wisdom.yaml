@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Garden of Wisdom（HoYoWiki の entry 6016・3557 の英語版）
+id: garden-of-wisdom
+category: place
+name:
+  ja: 知性の花園
+stages:
+  - from: amphoreus-8
+    # 段階: 用語「サーシス」（cerces）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
+    text:
+      ja: |
+        「理性」のタイタン、サーシスがケファレに与えた種から生まれた花園。
+related: [cerces, kephale]

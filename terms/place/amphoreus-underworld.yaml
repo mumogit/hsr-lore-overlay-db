@@ -16,6 +16,6 @@ stages:
     text:
       ja: |
         アンティリンの花が咲く花海がある。
-related: [river-of-souls, thanatos, castorice, amphoreus]
+related: [river-of-souls, thanatos, castorice, amphoreus, antila]
 match:
   mode: strict   # 2文字の名前

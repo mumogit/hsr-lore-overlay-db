@@ -17,6 +17,6 @@ stages:
         生命の花園で育てられる小さな生き物で、オクヘイマの住民の仕事を手伝う。小さな
         ものは「ミニキメラ」と呼ばれる。オクヘイマでは、キメラを戦わせる大会
         「キメラワールドトーナメント」が人気である。
-related: [okhema, amphoreus]
+related: [okhema, amphoreus, garden-of-life, chimera-world-tournament]
 match:
   ocr: false   # 一般語（キメラ）

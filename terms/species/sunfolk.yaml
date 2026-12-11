@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Sunfolk（HoYoWiki の書物 entry 3862 の英語版）
+id: sunfolk
+category: species
+name:
+  ja: 輝きの民
+stages:
+  - from: amphoreus-4
+    # 段階: 用語「天空の民」（skyfolk）の本文がこの名前に触れる段階にそろえた。出どころは第四章
+    text:
+      ja: |
+        「天空」のタイタンを信じた天空の民の一族の一つ。
+related: [skyfolk, rainfolk, aquila]

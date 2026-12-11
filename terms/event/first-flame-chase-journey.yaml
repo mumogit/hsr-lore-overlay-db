@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: The First Flame-Chase Journey（HoYoWiki の書物「第一次火を追う旅の歴史（残巻）」entry 3876 の英語版）
+id: first-flame-chase-journey
+category: event
+name:
+  ja: 第一次火を追う旅
+stages:
+  - from: amphoreus-6
+    # 段階: 用語「火を追う旅」（flame-chase-journey）の本文がこの名前に触れる段階にそろえた。出どころは第四章の後半
+    text:
+      ja: |
+        これまでにあった火を追う旅の一つで、最初のもの。時代の名前にも使われる。
+related: [flame-chase-journey, second-flame-chase-journey]
