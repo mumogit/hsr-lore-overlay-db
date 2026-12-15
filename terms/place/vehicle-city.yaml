@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Vehicle City（HoYoWiki の書物「終末の妖都からの便り」 entry 10654 の英語版）
+# 要確認: 段階
+id: vehicle-city
+category: place
+name:
+  ja: ビークル街
+stages:
+  - from: planarcadia-8
+    # 段階: 二相楽園の書物「終末の妖都からの便り」（HoYoWiki entry 10654）に出る。書物が手に入る段階を確かめられないので、二相楽園の章の最後の段階に置いた。wikiwiki「ぽんぽこ通信(2)」のローカルの写しにも出る
+    text:
+      ja: |
+        二相楽園の街の一つ。体育館がある。
+related: [planarcadia]

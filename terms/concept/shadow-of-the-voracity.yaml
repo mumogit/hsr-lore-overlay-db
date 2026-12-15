@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Shadow of the Voracity（HoYoWiki の書物「不死の名探偵、最後の事件」 entry 10710 の英語版）
+# 要確認: 段階
+id: shadow-of-the-voracity
+category: concept
+name:
+  ja: 貪慾の影
+stages:
+  - from: planarcadia-7
+    # 段階: 書物「不死の名探偵、最後の事件」（HoYoWiki entry 10710）と、二相楽園の書物「星神避難ガイド」（wikiwiki「本棚/二相楽園/星神避難ガイド」のローカルの写し）に出る。planarcadia-7 の話に出る語なので、そこに置いた
+    text:
+      ja: |
+        不死途の腕に宿る影。不死途は仮面でこれを抑えている。
+related: [ashveil, voracity]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Synwish Syndicate Massacre（HoYoWiki の書物「折り紙大学への推薦状」 entry 10696 の英語版）
+id: synwish-syndicate-massacre
+category: event
+name:
+  ja: シンウィッシュ・マフィア大量殺人事件
+stages:
+  - from: planarcadia-3
+    # 段階: 開拓クエストの「嵐の去った楽園」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に出る。書物「折り紙大学への推薦状」（HoYoWiki entry 10696）にも出る
+    text:
+      ja: |
+        二相楽園で、シンウィッシュ・マフィアの者たちが殺された事件。
+related: [synwish-syndicate, planarcadia]

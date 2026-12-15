@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Howling Casket（HoYoWiki の敵 entry 2981 の英語版）
+# 要確認: 段階
+id: howling-casket
+category: item
+name:
+  ja: 咆哮の棺
+stages:
+  - from: interlude-luofu-3
+    # 段階: 敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 2981）に出る。開拓クエストの写しには見つからないので、仙舟「羅浮」の幕間「風起雲湧、相見える鋒鋩」の最後の段階に置いた
+    text:
+      ja: |
+        博識学会が作った戦闘兵器。歩離人の体の組織を部品にしている。
+related: [intelligentsia-guild, borisin]

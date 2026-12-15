@@ -5,6 +5,9 @@ id: pollux
 category: character
 name:
   ja: ボリュクス
+aliases:
+  ja:
+    - 死竜   # 本文の「ステュクスに眠る死竜」。敵「冥魂の先導者、死竜の残躯、ボリュクス」の名前にも出る
 stages:
   - from: amphoreus-3
     # amphoreus-3 のスティコシアの話で「悪竜ボリュクス」「死竜ボリュクス」の名が出る（ローカルの wikiwiki「開拓行路/オンパロス」「第四章」の写し）。
@@ -22,3 +25,5 @@ stages:
       ja: |
         キャストリスが戦いで呼び出す記憶の精霊「死竜」も、ボリュクスと呼ばれる。
 related: [castorice, styxia, river-of-souls, thanatos, titan, polyxia]
+match:
+  mode: strict   # 別名「死竜」が2文字の固有の言葉

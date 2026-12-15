@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Netherworld（HoYoWiki の敵 entry 1661 の英語版の「金人・勾魂」（Aurumaton Spectral Envoy）の説明）
+# 要確認: 段階
+id: netherworld
+category: place
+name:
+  ja: 幽府
+stages:
+  - from: luofu-3
+    # 段階: 敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 1661）に出る。本編の開拓クエストの写しには見つからないので、仙舟「羅浮」の章の最後の段階に置いた。敵「幽府武弁」（entry 1662）の名前にも出る
+    text:
+      ja: |
+        十王司が、生命の理から外れた者を連れて行き、裁く所。
+related: [ten-lords-commission]
+match:
+  mode: strict   # 名前が2文字以下

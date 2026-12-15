@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dusk Leviathan（HoYoWiki の敵 entry 131 の英語版の「Doomsday Beast」の説明）
+# 要確認: 段階
+id: dusk-leviathan
+category: species
+name:
+  ja: 黄昏古獣
+stages:
+  - from: herta-space-station
+    # 段階: 敵「終末獣」の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 131）に出る。wikiwiki「年表」と「模擬宇宙/模擬宇宙図鑑/星神」のローカルの写しにも出る。用語「終末獣」（doomsday-beast）の段階にそろえた
+    text:
+      ja: |
+        反物質レギオンが終末獣を作るもとにした、太古の獣。
+related: [doomsday-beast, antimatter-legion]

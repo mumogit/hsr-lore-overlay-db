@@ -4,6 +4,9 @@ id: voracity
 category: concept
 name:
   ja: 「貪慾」
+aliases:
+  ja:
+    - 領域の渇いた飲み手   # 「貪慾」の呼び名。wikiwiki「アーカイブ/星神」のローカルの写しにも出る
 stages:
   - from: herta-space-station
     # 段階: 運命と星神の名前は、序章から出してよい。
