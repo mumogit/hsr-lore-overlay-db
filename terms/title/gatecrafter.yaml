@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: gatecrafter
+category: title
+name:
+  ja: 門職人
+stages:
+  - from: amphoreus-5
+    # 段階: 書物「ドロス義賊列伝」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-5「英雄よ、血塗られた願いを果たせ」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        門を開いて、人々を別の場所へ送るとされる者の呼び名。トリアンがこう名乗る。
+related: [trianne, tribbie]

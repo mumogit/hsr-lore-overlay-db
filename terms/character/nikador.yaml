@@ -7,6 +7,8 @@ name:
 aliases:
   ja:
     - 「天罰の矛」
+    - text: 蛮神
+      ocr: false   # 書物「ニカドリー恋物語の分析」などでの呼び名。名前が2文字
 stages:
   - from: amphoreus-1
     # 分身・眷属のことは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Spirit Day（HoYoWiki の書物「ドロス義賊列伝」entry 3865 の英語版）
+id: spirit-day
+category: concept
+name:
+  ja: 幽霊の日（オンパロス）
+aliases:
+  ja:
+    - text: 幽霊の日
+      ocr: false   # ふつうの言葉（幽霊の出る日）と重なる。検索だけで見つかる
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「バルネア管理備忘録・抜粋」「祝祭料理の手引き」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物は雲石の天宮で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。雲石の天宮が出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスの暦で、閏日にあたる機縁の月の最後の日。1年の厄が落ちる日とされる。
+related: [month-of-fortune, scarlet-month]

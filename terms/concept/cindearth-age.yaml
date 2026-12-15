@@ -4,10 +4,13 @@ id: cindearth-age
 category: concept
 name:
   ja: 燼土時代
+aliases:
+  ja:
+    - 焦土紀元   # 要確認: 書物「外界天魔伝説」などでの呼び名。燼土時代を指すとみられる
 stages:
   - from: planarcadia-4
     # planarcadia-4「世界に別れを告げる最善策」で出る（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。
-    # 反物質レギオンとの戦いとグラフィエのことは、HoYoWiki の書物「グラフィエ一族史」から
+    # 反物質レギオンとの戦いとグラフィエのことは、HoYoWiki の書物「グラフィエー族史」から
     text:
       ja: |
         二相楽園（古代の弁才天国）が反物質レギオンと戦った、昔の戦争の時代。絵師

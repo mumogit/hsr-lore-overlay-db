@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「鮭パン」の英語版に本文がなく、確かめられない。id はローマ字にした
+id: enkousha
+category: item
+name:
+  ja: 遠行者（雑誌）
+aliases:
+  ja:
+    - text: 遠行者
+      ocr: false   # ふつうの言葉（遠くへ行く人）と重なる。検索だけで見つかる
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「破片を組み合わせた手紙」「鮭パン」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は行政区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。行政区が開く jarilo-vi-1 に置いた
+    text:
+      ja: |
+        ベロブルグの若者向けの雑誌。
+related: [belobog]

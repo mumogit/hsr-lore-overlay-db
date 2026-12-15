@@ -4,6 +4,10 @@ id: wubbaboo
 category: species
 name:
   ja: ウーウーボ
+aliases:
+  ja:
+    - 劇命鬼   # 書物「ウーウーボの行動考察」「星域界種要旨：ウーウーボ」での呼び名
+    - いたずら星霊   # 書物「ウーウーボの行動考察」「星域界種要旨：ウーウーボ」での呼び名
 stages:
   - from: herta-space-station
     # 段階: ステーションにいる NPC（HoYoWiki entry 834）で、界種課の書物「星域界種要旨：ウーウーボ」（entry 508）がある。

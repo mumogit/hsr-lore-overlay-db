@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: sages-council
+category: faction
+name:
+  ja: 賢人会議（神悟の樹庭）
+aliases:
+  ja:
+    - text: 賢人会議
+      ocr: false   # ふつうの言葉（賢い人たちの会議）と重なる。検索だけで見つかる
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「メール」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        神悟の樹庭の賢人たちが決めごとをする会議。
+related: [grove-of-epiphany, seven-sages]

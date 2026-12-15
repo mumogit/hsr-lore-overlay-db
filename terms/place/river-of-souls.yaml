@@ -5,6 +5,10 @@ id: river-of-souls
 category: place
 name:
   ja: ステュクス
+aliases:
+  ja:
+    - text: 冥河
+      ocr: false   # 書物「ステュクスの満ち引きについて（残編）」での呼び名。名前が2文字
 stages:
   - from: amphoreus-3
     text:

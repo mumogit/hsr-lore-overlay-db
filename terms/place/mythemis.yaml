@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mythemis（HoYoWiki の書物「ドロス義賊列伝」 entry 3865 の英語版）
+# 要確認: 段階。書物が手に入る場所を確かめられない
+id: mythemis
+category: place
+name:
+  ja: ミディスタシア
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「ドロス義賊列伝」「オンパロス英雄記」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        オンパロスの国の一つ。国王の宝庫がある。
+related: [okhema]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: konohana-kyurien-star
+category: place
+name:
+  ja: コノハナ究理園星
+stages:
+  - from: planarcadia-3
+    # 段階: 書物「1984年度卒業記念アルバム・満願」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がないので、本編で初めて出る planarcadia-3「ミレニアムの影の下で」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に置いた
+    text:
+      ja: |
+        研究所のある星。満願が卒業後に行く。
+related: [fulwish]

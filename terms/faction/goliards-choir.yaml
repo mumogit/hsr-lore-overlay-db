@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版に本文がなく、確かめられない。id はゴーリエ賞の英語名（Goliards Award）から考えた
+id: goliards-choir
+category: faction
+name:
+  ja: ゴーリエ合唱団
+aliases:
+  ja:
+    - 建創者ゴーリエ合唱団
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「オラトリオ「大守護者」大盛況の初演」「オラトリオのリハーサル時間の変更に関する通知」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は行政区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。行政区が開く jarilo-vi-1 に置いた
+    text:
+      ja: |
+        ベロブルグの合唱団。オラトリオを歌う。
+related: [goliards-award, belobog]

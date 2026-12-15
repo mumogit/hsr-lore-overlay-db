@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: third eye（HoYoWiki の光円錐「閉ざした瞳」 entry 1399 の英語版の物語）
+id: third-eye-fu-xuan
+category: concept
+name:
+  ja: 第三の目（符玄）
+aliases:
+  ja:
+    - text: 第三の目
+      ocr: false   # ふつうの言葉（ふつうの言い回し）と重なる。検索だけで見つかる
+stages:
+  - from: luofu-1
+    # 段階: 光円錐「閉ざした瞳」の物語（wikiwiki「光円錐」のローカルの写しと HoYoWiki entry 1399）に出る。光円錐は物語の段階に結びつかないので、用語「符玄」（fu-xuan）の段階にそろえた。wikiwiki「符玄」のローカルの写しのキャラクターの紹介にも出る
+    text:
+      ja: |
+        符玄の額にある目。移り変わる物事や時を見通す。符玄はこの目と窮観の陣で、仙舟の航路を占う。
+related: [fu-xuan, matrix-of-prescience]

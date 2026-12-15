@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かていない。id はローマ字にした
+id: chi-tan
+category: character
+name:
+  ja: ちーたん
+stages:
+  - from: amphoreus-3
+    # 段階: 書物「長い名簿」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-3「学者よ、真理の門前で再会せよ」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        オンパロスにいる獣の一匹の名。
+  - from: amphoreus-8
+    # 段階: 用語「大地獣」（dromas）の段階にそろえた
+    text:
+      ja: |
+        大地獣の一匹。
+related: [trailblazer]

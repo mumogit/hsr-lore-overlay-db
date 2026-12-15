@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id はローマ字にした
+id: teien-bigyokupai
+category: item
+name:
+  ja: 帝垣美玉牌
+stages:
+  - from: luofu-1
+    # 段階: 青雀のボイス（wikiwiki「青雀」のローカルの写し）に出るので、用語「青雀」（qingque）の段階にそろえた。書物「影山秘話」（wikiwiki「本棚/二相楽園」のローカルの写し）にも出る
+    text:
+      ja: |
+        仙舟の牌の遊び。青雀が好む。
+  - from: planarcadia-8
+    # 段階: 書物「影山秘話」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がなく、本編にも見つからないので、章の最後の段階に置いた
+    text:
+      ja: |
+        二相楽園の前のCEO影山も好んだ。大会も開かれる。
+related: [qingque]

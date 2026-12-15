@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Tales of the Dolos Rogues（HoYoWiki の書物の項目 entry 3865 の英語版の本文から（題の英語名は確かめていない））
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。本文の「Dolos Rogues」「Tales」から考えた
+id: tales-of-the-dolos-rogues
+category: item
+name:
+  ja: ドロス義賊列伝
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「ドロス義賊列伝」「ディアディクティオ、止まってくれてありがとう」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        ドロスの義賊たちを書いた伝記。書いたのはクレムノスのプトレマイオス。
+related: [dolos]

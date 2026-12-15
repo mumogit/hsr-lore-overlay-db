@@ -11,6 +11,7 @@ aliases:
       from: amphoreus-4   # 正体が明かされる amphoreus-4「宝箱よ、過去を孤独で抱き締めよ」#13（wikiwiki「開拓行路/オンパロス」のローカルの写し）
     - text: バトルズ
       from: amphoreus-4
+    - 盗賊の神   # 書物「オンパロス英雄記」「ドロス義賊列伝」での呼び名
 stages:
   - from: amphoreus-1
     # 名前は「ザグレウスの手」として 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で出る

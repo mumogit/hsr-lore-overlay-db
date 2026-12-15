@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「アスターの機材仕入れ契約書」entry 754 の英語版で会社の名前を確かめられない。id はローマ字にした
+id: starpiece-denki
+category: faction
+name:
+  ja: スターピースデンキ
+stages:
+  - from: herta-space-station
+    # 段階: 書物「『ホーム用探索器』アフターセールス」「アスターの機材仕入れ契約書」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。スターピースラジオや、ヤリーロ-VI の冒険クエスト（wikiwiki のローカルの写し）にも出る
+    text:
+      ja: |
+        電機の会社。アスターに機材を納めている。
+related: [asta, richard-object-finder]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rating Pistol（HoYoWiki の書物「奇物管理日誌」entry 749 の英語版）
+id: rating-pistol
+category: item
+name:
+  ja: 採点銃
+stages:
+  - from: herta-space-station
+    # 段階: 書物「奇物管理日誌」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。本編（wikiwiki「開拓行路/宇宙ステーション・ヘルタ」のローカルの写し）やアチーブメントにも出る
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の奇物の一つ。非接触の温度計のような形で、目がついている。見たものに点数をつける。
+related: [curio]

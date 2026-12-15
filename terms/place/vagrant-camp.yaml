@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「「新・焼入れ工房」オープン！」の英語版に本文がなく、確かめられない。id は名前の英語らしい形にした
+id: vagrant-camp
+category: place
+name:
+  ja: 流浪者キャンプ
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「「マっちゃん」育成日記」「「新・焼入れ工房」オープン！」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は機械集落で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。機械集落が開く jarilo-vi-1 に置いた
+    text:
+      ja: |
+        ベロブルグの下層部で、流浪者が暮らす所。
+related: [vagrant]

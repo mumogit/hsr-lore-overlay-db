@@ -9,6 +9,8 @@ aliases:
       from: luofu-2   # 持明族の本来の姿。luofu-2 で明かされる（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）
     - text: 丹恒・騰荒
       from: amphoreus-7   # 「大地」の神権を継いだ姿。amphoreus-7「大地よ、万物の苦を背負え」（wikiwiki「開拓行路/オンパロス」のローカルの写し。名前は HoYoWiki の遊べるキャラクターの項目 entry 3957）
+    - text: 天へ騰る荒龍
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
 stages:
   - from: herta-space-station
     text:

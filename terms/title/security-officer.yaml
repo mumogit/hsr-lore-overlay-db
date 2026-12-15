@@ -4,6 +4,9 @@ id: security-officer
 category: title
 name:
   ja: 治安官
+aliases:
+  ja:
+    - 治安局   # 治安官の属する役所の名。書物「とある投機家の日記」など
 stages:
   - from: planarcadia-1
     # 段階: この名前に触れる用語「超常現象管理局」（department-of-aberration-defense）の本文の段階にそろえた。機関の日本語名は HoYoWiki の書物「幻造師管理法」entry 4895 の日本語版から

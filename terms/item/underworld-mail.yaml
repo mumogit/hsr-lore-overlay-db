@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: underworld-mail
+category: item
+name:
+  ja: 冥界幽便
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「ボリュクスの冥界幽便」「メール」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        冥界から送る便りの呼び名。キャストリスの手紙がこう呼ばれる。
+related: [castorice, amphoreus-underworld]

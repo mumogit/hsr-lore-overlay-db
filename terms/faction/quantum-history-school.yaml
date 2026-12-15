@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「ヘルタの手稿」entry 526 の英語版に本文がなく、確かめられない。id は名前の英語らしい形にした
+id: quantum-history-school
+category: faction
+name:
+  ja: 量子歴史学派
+stages:
+  - from: herta-space-station
+    # 段階: 書物「ヘルタの手稿」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。冒険クエスト（wikiwiki「冒険クエスト/オンパロス」のローカルの写し）や模擬宇宙にも出る
+    text:
+      ja: |
+        歴史の中に隠れた変化の型を見つけて、未来を予測しようとする学派。心理歴史学派が行き詰まったあとに生まれた。
+  - from: interlude-herta
+    # 段階: 用語「博識学会」（intelligentsia-guild）の段階にそろえた
+    text:
+      ja: |
+        博識学会の学派の一つ。
+related: [psychohistory-school, intelligentsia-guild]

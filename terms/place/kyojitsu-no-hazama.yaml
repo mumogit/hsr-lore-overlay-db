@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「スタッフのチャット記録」entry 444 の英語版に本文がなく、確かめられない。id はローマ字にした
+id: kyojitsu-no-hazama
+category: place
+name:
+  ja: 虚実の狭間
+stages:
+  - from: herta-space-station
+    # 段階: 書物「スタッフのチャット記録」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。冒険クエスト（wikiwiki「冒険クエスト/宇宙ステーション「ヘルタ」」のローカルの写し）にも出る
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」の部屋の一つ。
+related: [herta-space-station]

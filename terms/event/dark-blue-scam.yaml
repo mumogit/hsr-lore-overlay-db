@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Dark-Blue Scam（HoYoWiki のキャラクターのサンポ entry 21 の英語版「Dark-Blue Scam Victims' Association」）
+id: dark-blue-scam
+category: event
+name:
+  ja: ネイビーブルー詐欺
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「詐欺被害防止手引き訂正版」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は行政区で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。行政区が開く jarilo-vi-1 に置いた。キャラクターのサンポのボイス（HoYoWiki entry 21）にも出る
+    text:
+      ja: |
+        ベロブルグで広まった詐欺の名。被害者の会がある。
+related: [belobog, sampo]

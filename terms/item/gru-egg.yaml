@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: gru-egg
+category: item
+name:
+  ja: グル卵
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「祝祭料理の手引き」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスで、菓子作りなどに使われる卵。
+related: [okhema]

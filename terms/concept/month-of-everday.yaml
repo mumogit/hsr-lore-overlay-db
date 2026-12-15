@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Month of Everday（HoYoWiki の書物「オンパロスの暦法」 entry 3488 の英語版）
+id: month-of-everday
+category: concept
+name:
+  ja: 昼長の月
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「オンパロスの暦法」「エリュシオン農事暦」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスの暦の6番目の月。1年でいちばん暑い時期。
+  - from: amphoreus-2
+    # 段階: 用語「エーグル」（aquila）の段階にそろえた
+    text:
+      ja: |
+        タイタン・エーグルの月とされる。
+related: [five-major-periods]

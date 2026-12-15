@@ -6,6 +6,7 @@ name:
 aliases:
   ja:
     - ドスクロのフック
+    - 漆黒のフック   # 書物「フックのエーテル戦線必勝の書」での呼び名
 stages:
   - from: jarilo-vi-1
     text:

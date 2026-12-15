@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「コメットハンター秘蔵の宝物」entry 218 の英語版に本文がなく、確かめられない。id は名前の英語らしい形にした
+id: southwall-system
+category: place
+name:
+  ja: サウスウォール星系
+stages:
+  - from: herta-space-station
+    # 段階: 書物「コメットハンター秘蔵の宝物」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。wikiwiki「年表」のローカルの写しにも出る
+    text:
+      ja: |
+        カリパがよく飲まれたとされる星系。
+related: [kapo-kali]

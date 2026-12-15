@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Kalsasians（HoYoWiki の書物「なのの開拓手帳」 entry 4055 の英語版）
+# 要確認: 段階。書物「なのの開拓手帳」が手に入る段階を確かめられない
+id: kalsasians
+category: species
+name:
+  ja: ケルサス人
+aliases:
+  ja:
+    - クレイ人
+stages:
+  - from: jarilo-vi-2
+    # 段階: 書物「なのの開拓手帳」（HoYoWiki entry 4055）に出る。書物は星穹列車の三月なのかの部屋にあるが、いつ置かれるか確かめられないので、第一章の最後の段階に置いた
+    text:
+      ja: |
+        ケルサス星に住む、粘土の体の人々。平和を好み、雨季より乾季を好む。
+related: [march-7th, interastral-peace-corporation]

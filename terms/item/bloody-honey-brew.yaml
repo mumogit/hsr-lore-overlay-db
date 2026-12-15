@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: bloody-honey-brew
+category: item
+name:
+  ja: 鮮血のメーレ
+stages:
+  - from: amphoreus-4
+    # 段階: 書物「メーレでわかる人間性・メーレと性格の関わりについて」「赤く染まった石板」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。開拓クエスト「クレムノスよ、錆びた血の中で」で手に入るが、用語「メーレ」（honey-brew）の段階にそろえた
+    text:
+      ja: |
+        ザクロの味のメーレの呼び名。ブドウは入らない。
+related: [honey-brew]

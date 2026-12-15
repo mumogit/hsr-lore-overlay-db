@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Molten Cheese Tart（HoYoWiki の光円錐「銀河が陥落した日」 entry 1933 の英語版の物語）
+# 要確認: 英語名。日本語と英語の名前の対応は、光円錐の物語の呼びかけの並びから考えた
+id: molten-cheese-tart
+category: species
+name:
+  ja: チーズフォンデュケーキ（ルアン・メェイの創造物）
+aliases:
+  ja:
+    - text: チーズフォンデュケーキ
+      ocr: false   # ふつうの言葉（同じ名前の食べ物のアイテム）と重なる。検索だけで見つかる
+stages:
+  - from: interlude-herta
+    # 段階: 光円錐「銀河が陥落した日」の物語（wikiwiki「光円錐」のローカルの写しと HoYoWiki entry 1933）と、開拓行路の宇宙ステーション「ヘルタ」の収容部分の話（wikiwiki「開拓行路/宇宙ステーション・ヘルタ」のローカルの写し）に出る。用語「ルアン・メェイ」（ruan-mei）の段階にそろえた
+    text:
+      ja: |
+        ルアン・メェイが作った生き物の一つ。宇宙ステーション「ヘルタ」の収容部分にいる。
+related: [ruan-mei, herta-space-station, gray-bean-paste]

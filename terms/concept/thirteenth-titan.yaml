@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Thirteenth Titan（HoYoWiki の書物「数字崇拝者の逸話」 entry 3492 の英語版）
+id: thirteenth-titan
+category: concept
+name:
+  ja: 十三柱目のタイタン
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「数字崇拝者の逸話」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        十二柱のタイタンの背後にいると、一部の人々が信じている神。
+related: [titan]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられない。英語名。書物の英語版で確かていない。id はローマ字にした
+id: mertes
+category: character
+name:
+  ja: メルテス
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「メルテスの密書」「メール」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        ヤヌサポリスの聖女で、大司祭。トリビーの母とされる。
+related: [janusopolis, holy-maiden, tribbie]

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Shield（HoYoWiki のアイテムの項目 entry 476 の英語版）
+id: shield
+category: concept
+name:
+  ja: シールド（通貨）
+aliases:
+  ja:
+    - text: シールド
+      ocr: false   # ふつうの言葉（防具や守りのシールド）と重なる。検索だけで見つかる
+stages:
+  - from: jarilo-vi-1
+    # 段階: ベロブルグのお金で、本編の第一章や、ヤリーロ-VI の書物（wikiwiki「本棚/ヤリーロ-Ⅵ(2)」のローカルの写しなど）に出る。中身は HoYoWiki のアイテムの項目 entry 476 から
+    text:
+      ja: |
+        ベロブルグで使われる、法で定められたお金。
+related: [belobog, credits]

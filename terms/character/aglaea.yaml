@@ -4,6 +4,13 @@ id: aglaea
 category: character
 name:
   ja: アグライア
+aliases:
+  ja:
+    - text: 黄金の織り手
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
+    - text: 金のマス
+      from: amphoreus-5
+      ocr: false   # ケリュドラらの呼び方（書物「メール」）。用語「ケリュドラ」（cerydra）の段階にそろえた。ふつうの言葉と重なる。検索だけで見つかる
 stages:
   - from: amphoreus-1
     # 半神であること、指先の金糸で世界を感じ取ることは 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-1 で確かめた。

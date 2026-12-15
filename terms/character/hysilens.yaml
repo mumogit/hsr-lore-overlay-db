@@ -8,6 +8,12 @@ aliases:
   ja:
     - text: 剣旗卿
       from: amphoreus-6   # 本文でこの呼び名に触れる段階
+    - text: 剣旗
+      from: amphoreus-6
+      ocr: false   # 書物「オンパロス英雄記」などでの呼び名。別名「剣旗卿」の段階にそろえた。名前が2文字
+    - セイレーンの姫   # 書物「メール」での呼び名
+    - text: 波音を奏でる剣士
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
 real_name:
   ja:
     text: ヘレクトラ   # 英語 Helektra

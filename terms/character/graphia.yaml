@@ -9,6 +9,7 @@ aliases:
   ja:
     - text: 無量塔グラフィエ   # フルネーム（「無量塔」は名字）。wikiwiki の開拓行路では planarcadia-4 で名乗る
       from: planarcadia-4
+    - 幻造の母   # 書物「「俗世入画」の唄」などでの呼び名
 stages:
   - from: planarcadia-1
     # 名前は wikiwiki の開拓行路の planarcadia-1（「幻造アートの基本原理」で、学院の絵巻の作者として出る）。

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Scarlet Month（HoYoWiki の書物「オンパロスの暦法」 entry 3488 の英語版）
+id: scarlet-month
+category: concept
+name:
+  ja: 赤の月（オンパロスの暦）
+aliases:
+  ja:
+    - text: 赤の月
+      ocr: false   # ふつうの言葉（赤い月）と重なる。検索だけで見つかる
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「オンパロスの暦法」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスの暦で、閏日がある年の機縁の月の呼び名。
+related: [month-of-fortune, golden-month]

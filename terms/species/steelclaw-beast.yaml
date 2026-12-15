@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Steelclaw Beast（HoYoWiki の書物「ドロス義賊列伝」 entry 3865 の英語版）
+# 要確認: 段階。書物が手に入る場所を確かめられない
+id: steelclaw-beast
+category: species
+name:
+  ja: 鋼爪獣
+stages:
+  - from: amphoreus-8
+    # 段階: 書物「ドロス義賊列伝」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物が手に入る場所を確かめられないので、章の最後の段階に置いた
+    text:
+      ja: |
+        鋭い爪で穴を掘る、大きなモグラのような獣。「黒毛の刃」とも呼ばれる。
+related: [dolos]

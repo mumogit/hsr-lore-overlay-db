@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Blizzard Immunity（HoYoWiki のアイテムの項目 entry 2787 の英語版）
+id: blizzard-immunity
+category: item
+name:
+  ja: 吹雪免疫
+stages:
+  - from: jarilo-vi-2
+    # 段階: 同行クエスト「吹雪免疫」（wikiwiki「開拓行路/ヤリーロ-VI」のローカルの写し）。用語「ナターシャ」（natasha）のこのクエストの段階にそろえた。書物「「吹雪免疫」実験記録」「ヴァフの手紙」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）にも出る
+    text:
+      ja: |
+        ナターシャの兄ヴァフが作った、寒さに耐えるための薬。
+related: [natasha]

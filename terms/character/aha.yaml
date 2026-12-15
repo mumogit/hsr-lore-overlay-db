@@ -4,6 +4,10 @@ id: aha
 category: character
 name:
   ja: アッハ
+aliases:
+  ja:
+    - 愉悦の主   # 書物「アッハ寓話集」などでの呼び名
+    - 愉悦の神   # 書物「「俗世入画」の唄」などでの呼び名
 stages:
   - from: herta-space-station
     # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ

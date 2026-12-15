@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Balaway the Miner's Lamp（HoYoWiki のNPC の項目 entry 1054 の英語版）
+id: balaway
+category: character
+name:
+  ja: 「カンテラ」パフラヴィー
+aliases:
+  ja:
+    - パフラヴィー
+    - text: カンテラ
+      ocr: false   # ふつうの言葉（明かりのカンテラ）と重なる。検索だけで見つかる
+stages:
+  - from: jarilo-vi-1
+    # 段階: NPC として本編 jarilo-vi-1「深淵に落ちた人数」に出る（HoYoWiki entry 1054）。書物「「カンテラ」パフラヴィーの顧客への手紙」「「カンテラ」古代遺物特定記録」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）にも出る
+    text:
+      ja: |
+        ベロブルグの下層部の古代遺物の鑑定家。「カンテラ」と呼ばれ、店の名前にもなっている。
+related: [belobog, tempering-workshop]

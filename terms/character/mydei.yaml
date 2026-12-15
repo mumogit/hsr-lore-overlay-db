@@ -12,6 +12,10 @@ aliases:
       from: amphoreus-5   # 本文でこの呼び名に触れる段階
     - text: 国なき君主
       from: amphoreus-5   # 本文でこの呼び名に触れる段階
+    - text: PoleMos600
+      from: amphoreus-8   # 書物「δ-me13」に出る因子の名。「ルート：紛争」。章の最後の段階に置いた
+    - text: 亡国の王子
+      from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
 stages:
   - from: amphoreus-1
     text:

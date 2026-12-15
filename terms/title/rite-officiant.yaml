@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした。ライコスとの結びつきは本編のあらすじから考えた
+id: rite-officiant
+category: title
+name:
+  ja: 神礼官
+stages:
+  - from: amphoreus-6
+    # 段階: 書物「深海に秘めた囁き」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-6「曙光よ、星々と残月を払え」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        法に縛られながら、タイタンをもしのぐ力を持つとされる役目。本編では、ライコスの役目の名として出る。
+related: [lygus]

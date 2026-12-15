@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rand Counter（HoYoWiki の書物「『鉱山安全マニュアル』」 entry 758 の英語版）
+id: rand-counter
+category: item
+name:
+  ja: ランド計数機
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「『鉱山安全マニュアル』」「「マっちゃん」育成日記」（wikiwiki「本棚/ヤリーロ-Ⅵ」のローカルの写し）に出る。書物は機械集落で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。機械集落が開く jarilo-vi-1 に置いた
+    text:
+      ja: |
+        鉱夫が坑道で使う、放射線の量を測る計器。
+related: [great-mine]

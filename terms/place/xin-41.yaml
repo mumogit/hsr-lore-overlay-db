@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Xin-41（HoYoWiki の「【スタッフファイル】栄倉終」entry 5367 の英語版「Planet of Origin: Xin-41」）
+id: xin-41
+category: place
+name:
+  ja: 辛-41
+stages:
+  - from: herta-space-station
+    # 段階: 書物「スタッフ-栄倉終の日記」「辛-41雲卿訊音」「クライン直筆の手紙（抜粋）電子アーカイブ」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）
+    text:
+      ja: |
+        宇宙ステーション「ヘルタ」のスタッフ、栄倉終の故郷の惑星。
+related: [herta-space-station]

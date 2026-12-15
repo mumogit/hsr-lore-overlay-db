@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物「大地獣ヘラクレスの十二の試練」entry 3524 の英語版で確かめられない。id はローマ字にした
+id: gatiere
+category: place
+name:
+  ja: ガティエール
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「大地獣ヘラクレスの十二の試練」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。書物はオクヘイマで手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。オクヘイマが出る amphoreus-1 に置いた
+    text:
+      ja: |
+        オンパロスの土地の一つ。獣を詐欺師に連れ去られたとされる。
+related: [okhema]

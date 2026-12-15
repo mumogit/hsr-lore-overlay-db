@@ -3,6 +3,9 @@ id: baiheng
 category: character
 name:
   ja: 白珠   # 「白珩」ではない
+aliases:
+  ja:
+    - 碧落太虚掌令乗風究虚遡光逐影真君   # 書物「雲上ゴキシジャー戦力格付け」（wikiwiki「本棚/二相楽園」のローカルの写し）での威霊名
 stages:
   - from: luofu-1
     # 名前は luofu-1 で出る（ゲームで確認）

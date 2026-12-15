@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の書物「アスターの家信」entry 419 の英語版に本文がなく、確かめられない。id は名前の英語らしい形にした
+id: ragimolt
+category: place
+name:
+  ja: ラギモルト
+stages:
+  - from: herta-space-station
+    # 段階: 書物「アスターの家信」（wikiwiki「本棚/宇宙ステーション「ヘルタ」」のローカルの写し）に出る。書物は宇宙ステーション「ヘルタ」で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。イベント「ブートヒルに関するすべて…」（wikiwiki のローカルの写し）にも「ラギモルト星」として出る
+    text:
+      ja: |
+        アスターの家族の手紙に出る地名。アスターの父が出かけていた。
+related: [asta]

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eurypon（HoYoWiki の書物「五大美徳と祭典の告知」 entry 3485 の英語版の「King Eurypon」）
+id: eurypon
+category: character
+name:
+  ja: オーリパン
+aliases:
+  ja:
+    - オーリパン王
+stages:
+  - from: amphoreus-1
+    # 段階: 書物「五大美徳と祭典の告知」「モーディスの母、ゴルゴ―の遺書」（wikiwiki「本棚/オンパロス」のローカルの写し）に出る。本編では amphoreus-1「クレムノスよ、錆びた血を拭え・下」の節に出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）ので、そこに置いた
+    text:
+      ja: |
+        クレムノスの王の一人。モーディスの父。祭典の勝者が謁見する王。
+related: [castrum-kremnos, mydei]

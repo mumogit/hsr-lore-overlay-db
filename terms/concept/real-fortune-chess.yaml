@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 段階。書物が手に入る場所を確かめられず、本編にも見つからない。英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: real-fortune-chess
+category: concept
+name:
+  ja: リアル幸運棋
+stages:
+  - from: planarcadia-8
+    # 段階: 書物「「血塗られた遊儀」資料集」「未着物語集」（wikiwiki「本棚/二相楽園」のローカルの写し）に出る。二相楽園の書物は手に入る場所の表がなく、本編にも見つからないので、章の最後の段階に置いた
+    text:
+      ja: |
+        愉悦の運命を歩む旅人たちに伝わる、盤の勝負。
+related: [elation]

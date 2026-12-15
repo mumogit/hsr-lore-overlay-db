@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。書物の英語版で確かめていない。id は名前の英語らしい形にした
+id: starquake
+category: concept
+name:
+  ja: 星震
+stages:
+  - from: jarilo-vi-1
+    # 段階: 書物「信号変換記録」（wikiwiki「本棚/収録なし」のローカルの写し）と、冒険クエスト「ダークスターへ」（jarilo-vi-1 の途中から）に出る。年表（wikiwiki「年表」のローカルの写し）にも出る
+    text:
+      ja: |
+        恒星の重力崩壊のあとに起きる、天体が揺れる現象。
+match:
+  mode: strict   # 名前が2文字以下
