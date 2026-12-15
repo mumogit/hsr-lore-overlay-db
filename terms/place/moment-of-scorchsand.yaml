@@ -7,6 +7,8 @@ name:
 aliases:
   ja:
     - 熱砂ノ刻   # 書き方の違い。遺物「夢の地ピノコニー」の物語
+    - ソーダランド   # 熱砂の刻の、作り直される前の名前。アーカイブと wikiwiki「年表」のローカルの写しに出る
+    - ソーダレース場   # 熱砂の刻を、ソーダランドから作り直したあとの名前。HoYoWiki の書物『往日の美しき夢外伝』entry 2594（英語版 Soda Racetrack）にも出る
 stages:
   - from: penacony-3
     # 物語で初めて行くのは penacony-3（スラーダ™セレモニーオーディションの話。ローカルの wikiwiki「第三章」の写しで確かめた）
@@ -20,4 +22,4 @@ stages:
     text:
       ja: |
         十二の刻の一つ。
-related: [dreamscape, soulglad, golden-hour, sodaland, soda-racetrack]
+related: [dreamscape, soulglad, golden-hour]
