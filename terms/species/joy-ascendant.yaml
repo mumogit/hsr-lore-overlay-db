@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Joy Ascendant（HoYoWiki の敵 entry 5250 の英語版）
+id: joy-ascendant
+category: species
+name:
+  ja: 楽変天人
+stages:
+  - from: planarcadia-3
+    # 段階: 開拓クエストの「鳴るゴング、響くシンバル」の節（wikiwiki「開拓行路/二相楽園」のローカルの写し）に出る。敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 5250）にも出る
+    text:
+      ja: |
+        二相楽園で、怪物に侵されて姿を変え、ただ歓喜だけを生み出すようになった人間。
+related: [planarcadia, fulwish]

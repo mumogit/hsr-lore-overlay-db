@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Anti-Creator（HoYoWiki の敵 entry 4123 の英語版の「Anti-Creator, Hatred Inundate」）
+id: anti-creator
+category: character
+name:
+  ja: 反創造主
+stages:
+  - from: amphoreus-8
+    # 段階: 敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 4123）に出る。歴戦余韻の「鉄骸の錆び塚」（wikiwiki「歴戦余韻」のローカルの写し）の場所は「時の果て」で、開拓クエストの写しでは amphoreus-8 に出る所
+    text:
+      ja: |
+        オンパロスの古いセプターの核で、オンパロスの「憎悪」が形になったもの。
+related: [amphoreus, irontomb]

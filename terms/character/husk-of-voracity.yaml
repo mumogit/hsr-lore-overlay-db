@@ -5,6 +5,9 @@ id: husk-of-voracity
 category: character
 name:
   ja: 「貪慾」の抜け殻
+aliases:
+  ja:
+    - 獣の抜け殻   # 二相楽園の書物「可笑しな船の公演記録」と「不死の名探偵、最後の事件」の呼び方
 stages:
   - from: planarcadia-6
     # planarcadia-6 の冒頭（wikiwiki「開拓行路/二相楽園」のローカルの写し）。用語「ウロボロス」（oroboros）の本文と同じ段階

@@ -5,6 +5,9 @@ id: jukyosu-jakumetsu-no-yoto
 category: place
 name:
   ja: 獣饗す寂滅の妖都
+aliases:
+  ja:
+    - 終末の妖都   # 作中とアチーブメントでの呼び名。本文の段階で二相楽園が「終末の妖都」に塗り替えられる。二相楽園の書物「終末の妖都からの便り」にも出る
 stages:
   - from: planarcadia-5
     # planarcadia-5 で二相楽園が「終末の妖都」に塗り替えられる（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。

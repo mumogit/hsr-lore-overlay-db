@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Abundance Sprite（HoYoWiki の敵 entry 1256 の英語版の「Abundance Sprite: Golden Hound」）
+# 要確認: 段階
+id: abundance-sprite
+category: species
+name:
+  ja: 豊穣の霊獣
+stages:
+  - from: luofu-3
+    # 段階: 敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 1256）に出る。本編の開拓クエストの写しには見つからないので、仙舟「羅浮」の章の最後の段階に置いた
+    text:
+      ja: |
+        建木がかつて仙舟に立っていたころ、仙舟の人々が戦いのために育てた獣。
+related: [ambrosial-arbor, xianzhou-luofu, abundance]

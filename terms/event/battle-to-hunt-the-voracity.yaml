@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: the battle to hunt the Voracity（HoYoWiki の書物「虚照：流浪の序曲」 entry 10699 の英語版。小文字の言い回し）
+# 要確認: 英語名。書物の英語版では小文字の言い回しで出る
+id: battle-to-hunt-the-voracity
+category: event
+name:
+  ja: 貪慾を釣り上げる戦い
+stages:
+  - from: planarcadia-8
+    # 段階: 弔伶人の脚本の書物（「虚照：流浪の序曲」など。HoYoWiki entry 10699 ほか）の前書きに出る。書物が手に入る段階を確かめられないので、二相楽園の章の最後の段階に置いた
+    text:
+      ja: |
+        二相楽園で、請謁者たちが「貪慾」と戦った戦いの呼び名。
+related: [voracity, supplicant, mourning-actors]

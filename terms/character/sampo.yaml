@@ -6,6 +6,8 @@ name:
 aliases:
   ja:
     - サンポ・コースキ
+    - text: コールドフット
+      from: planarcadia-8   # 二相楽園の書物「終末の妖都からの便り」で、火花とともに避難者を案内した愚者の名。イベント「コールドフットマート」にも出る。二相楽園の章の最後の段階に置いた
 stages:
   - from: jarilo-vi-1
     text:

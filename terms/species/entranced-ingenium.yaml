@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Entranced Ingenium（HoYoWiki の敵 entry 109 の英語版の「Entranced Ingenium: Obedient Dracolion」）
+# 要確認: 段階
+id: entranced-ingenium
+category: species
+name:
+  ja: 入魔機巧
+stages:
+  - from: luofu-3
+    # 段階: 敵の説明（wikiwiki「アーカイブ/敵対種」のローカルの写しと HoYoWiki entry 109）に出る。本編の開拓クエストの写しには見つからないので、仙舟「羅浮」の章の最後の段階に置いた
+    text:
+      ja: |
+        工造司の匠が作った警報機・香炉・灯具などの道具が、命を得て動くようになったもの。
+related: [artisanship-commission, xianzhou-luofu]

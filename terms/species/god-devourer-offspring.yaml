@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: God-Devourer Offspring（HoYoWiki の敵 entry 5507 の英語版）
+# 要確認: 段階
+id: god-devourer-offspring
+category: species
+name:
+  ja: 呑神の子
+stages:
+  - from: planarcadia-8
+    # 段階: 敵の説明（HoYoWiki entry 5507）と、敵「創始の絵師、無量塔グラフィエ」の戦い（wikiwiki「敵対種/ボスv4」のローカルの写し）に出る。本編の開拓クエストの写しには見つからないので、二相楽園の章の最後の段階に置いた
+    text:
+      ja: |
+        帰寂が「貪慾」の力を分けて生み出した化け物の群れで、幻造種のもととされる。
+related: [asat-pramad, voracity, imagenae]

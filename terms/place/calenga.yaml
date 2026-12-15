@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Calenga（HoYoWiki の書物「人型古獣B-H-001実験記録」 entry 10643 の英語版の「Calenga Abyss」）
+id: calenga
+category: place
+name:
+  ja: ギンヌンガガプ
+stages:
+  - from: interlude-luofu-2
+    # 段階: 幕間「風起雲湧、相見える鋒鋩・前編」（wikiwiki「開拓行路/仙舟「羅浮」」のローカルの写し）で、ヴェルトと姫子が向かう先として話す所。書物「人型古獣B-H-001実験記録」（HoYoWiki entry 10643）にも出る
+    text:
+      ja: |
+        宇宙の深域の一つ。「ギンヌンガガプ深域」と呼ばれる。
+related: [welt, himeko]
