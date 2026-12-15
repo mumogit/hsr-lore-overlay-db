@@ -4,7 +4,11 @@
 id: donau
 category: place
 name:
-  ja: ドナウ
+  ja: ドナウ（星系）
+aliases:
+  ja:
+    - text: ドナウ
+      ocr: false   # 括弧なしの形。ふつうの言葉（川の名前）と重なる。検索だけで見つかる
 stages:
   - from: penacony-1
     # 段階: 用語「ツガンニヤ」（sigonia）の本文がこの名前に触れる段階にそろえた。出どころはロード画面
@@ -12,5 +16,3 @@ stages:
       ja: |
         ツガンニヤ星域に接する3つの星系の一つ。
 related: [sigonia]
-match:
-  ocr: false   # ふつうの言葉（川の名前）と重なる

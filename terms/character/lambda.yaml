@@ -3,7 +3,11 @@
 id: lambda
 category: character
 name:
-  ja: ラム
+  ja: ラム（天才クラブ）
+aliases:
+  ja:
+    - text: ラム
+      ocr: false   # 括弧なしの形。ふつうの言葉（ラム）と重なる。検索だけで見つかる
 stages:
   - from: herta-space-station
     # 段階: ステーションの書物「クライン直筆の手紙（抜粋）電子アーカイブ」にだけ出て、段階を確かめられないので、天才クラブの本文と同じく、初めて出る章の最後の段階（序章）に置いた
@@ -17,6 +21,3 @@ stages:
       ja: |
         #7 柏環・#9 クラインと同じ世紀に同じ星で生まれた。その時代は「黄金時代」と呼ばれる。
 related: [genius-society, bohdan, klein]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false   # ふつうの言葉（ラム）と重なる

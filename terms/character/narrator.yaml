@@ -3,7 +3,11 @@
 id: narrator
 category: character
 name:
-  ja: 語り部
+  ja: 語り部（探偵の助手）
+aliases:
+  ja:
+    - text: 語り部
+      ocr: false   # 括弧なしの形。ふつうの言葉と重なる。検索だけで見つかる
 stages:
   - from: planarcadia-2
     # planarcadia-2 で、不死途の探偵事務所で銀狼を迎える（ローカルの wikiwiki「開拓行路/二相楽園」の写し）。
@@ -20,5 +24,3 @@ stages:
         退化した猿たちの一匹だが、ほかの猿と違って、考えたり話したりできる。乱破から
         不死途に預けられている。
 related: [ashveil, rappa]
-match:
-  ocr: false   # ふつうの言葉と重なるので、画面の照合から外して検索だけにする

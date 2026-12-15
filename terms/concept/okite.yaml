@@ -4,7 +4,11 @@
 id: okite
 category: concept
 name:
-  ja: 掟
+  ja: 掟（夢の主）
+aliases:
+  ja:
+    - text: 掟
+      ocr: false   # 括弧なしの形。ふつうの言葉（掟）と重なる。検索だけで見つかる
 stages:
   - from: penacony-finale
     # penacony-finale「自分の死に際」（wikiwiki「開拓行路/終焉ピノコニー」のローカルの写しの「ロビン：夢の主の過去を調べる」#8・#13・#22）
@@ -12,6 +16,3 @@ stages:
       ja: |
         夢の主ゴフェルが持つ力で、4つある。夢の主は「掟」を通じて、ほかの者に力を与えたり、制限をかけたりする。
 related: [gopher-wood, dreammaster]
-match:
-  mode: strict   # 1文字の名前
-  ocr: false   # ふつうの言葉（掟）と重なる

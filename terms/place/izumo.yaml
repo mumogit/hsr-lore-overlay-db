@@ -3,7 +3,11 @@
 id: izumo
 category: place
 name:
-  ja: 出雲
+  ja: 出雲（国）
+aliases:
+  ja:
+    - text: 出雲
+      ocr: false   # 括弧なしの形。ふつうの言葉（日本の地名の出雲）と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-2
     # 段階: 次元界オーナメント「顕世の出雲と高天の神国」の物語（wikiwiki「遺物/次元界オーナメント/顕世の出雲と高天の神国」のローカルの写しと、HoYoWiki entry 2372 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
@@ -12,6 +16,3 @@ stages:
       ja: |
         二つの惑星の一つにあった国。神を狩る刀で栄えたが、一夜で消えたとされる。
 related: [takamagahara, sentinels, edict-edge, yaoyorozu-no-kami, acheron]
-match:
-  mode: strict   # 名前が2文字以下
-  ocr: false   # ふつうの言葉（日本の地名の出雲）と重なる

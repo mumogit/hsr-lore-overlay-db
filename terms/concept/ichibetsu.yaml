@@ -4,7 +4,11 @@
 id: ichibetsu
 category: concept
 name:
-  ja: 一瞥
+  ja: 一瞥（星神）
+aliases:
+  ja:
+    - text: 一瞥
+      ocr: false   # 括弧なしの形。ふつうの言葉（一瞥）と重なる。検索だけで見つかる
 stages:
   - from: interlude-herta
     # 段階: 用語「ルアン・メェイ」（ruan-mei）の本文がこの名前に触れる段階にそろえた。出どころは幕間「只人と神の栄冠」（アーカイブ）
@@ -12,6 +16,3 @@ stages:
       ja: |
         星神が人に目を向けること。星神の一瞥を受けた者は、その運命の力を使えるようになる。
 related: [aeon, path, ruan-mei, trailblazer]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false   # ふつうの言葉（一瞥）と重なる

@@ -3,7 +3,11 @@
 id: hua
 category: character
 name:
-  ja: 華
+  ja: 華（雲騎元帥）
+aliases:
+  ja:
+    - text: 華
+      ocr: false   # 括弧なしの形。ふつうの字（華）と重なる。検索だけで見つかる
 stages:
   - from: interlude-luofu-3
     # 段階: 用語「仙舟同盟」（xianzhou-alliance）の本文がこの名前に触れる段階にそろえた。出どころは幕間後編（アーカイブ）と HoYoWiki の entry 963
@@ -11,6 +15,3 @@ stages:
       ja: |
         仙舟同盟の雲騎元帥で、同盟を率いる。
 related: [marshal-of-cloud-knights, xianzhou-alliance, cloud-knights]
-match:
-  mode: strict   # 名前が2文字以下
-  ocr: false   # ふつうの字（華）と重なる

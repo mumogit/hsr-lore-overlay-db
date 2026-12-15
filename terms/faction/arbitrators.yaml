@@ -3,7 +3,11 @@
 id: arbitrators
 category: faction
 name:
-  ja: 仲裁官
+  ja: 仲裁官（「均衡」の派閥）
+aliases:
+  ja:
+    - text: 仲裁官
+      ocr: false   # 括弧なしの形。ふつうの言葉（仲裁官）と重なる。検索だけで見つかる
 stages:
   - from: luofu-3
     # 段階: 模擬宇宙「宇宙の蝗害」の開拓秘話（wikiwiki のローカルの写し）とアーカイブに出る。「宇宙の蝗害」は「模擬宇宙・第五世界」
@@ -12,5 +16,3 @@ stages:
       ja: |
         「均衡」の派閥。星神互の忍耐をたたえ、善と悪のような極端なものを世の中から消そうとする。
 related: [lan, equilibrium]
-match:
-  ocr: false   # ふつうの言葉（仲裁官）と重なる

@@ -3,7 +3,11 @@
 id: seven-sages
 category: title
 name:
-  ja: 七賢人
+  ja: 七賢人（神悟の樹庭）
+aliases:
+  ja:
+    - text: 七賢人
+      ocr: false   # 括弧なしの形。ふつうの言葉（七賢人）と重なる。検索だけで見つかる
 stages:
   - from: amphoreus-3
     # 段階: 書物「七賢人の議定書」（HoYoWiki entry 3621。wikiwiki「本棚/オンパロス(2)」のローカルの写し）に出る。書物は神悟の樹庭で拾う
@@ -13,5 +17,3 @@ stages:
       ja: |
         神悟の樹庭の七大学派をそれぞれ率いる7人の賢人。学派どうしが互いを抑え合う仕組みで、首席の座は空けたままにされている。
 related: [nanadai-gakuha, grove-of-epiphany, anaxa]
-match:
-  ocr: false   # ふつうの言葉（七賢人）と重なる

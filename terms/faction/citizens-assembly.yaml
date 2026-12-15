@@ -4,7 +4,11 @@
 id: citizens-assembly
 category: faction
 name:
-  ja: 民会
+  ja: 民会（オクヘイマ）
+aliases:
+  ja:
+    - text: 民会
+      ocr: false   # 括弧なしの形。ふつうの言葉と重なる。検索だけで見つかる
 stages:
   - from: amphoreus-3
     # amphoreus-3「紡錘よ、歳月の経緯を紡げ」から出る。中身は「市民よ、激浪に耳を傾けよ」#7・#8・#13・#16（wikiwiki「開拓行路/オンパロス」のローカルの写し）
@@ -13,6 +17,3 @@ stages:
         オクヘイマの市民が投票で物事を決める集まり。陶片を壺に投じて票を入れる。
         神を冒涜した者の刑も、民会の「喝采投票」で決まる。
 related: [okhema, council-of-elders, lygus]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false     # ふつうの言葉と重なる

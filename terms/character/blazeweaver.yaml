@@ -3,9 +3,11 @@
 id: blazeweaver
 category: character
 name:
-  ja: レッド
+  ja: レッド（払暁戦隊）
 aliases:
   ja:
+    - text: レッド
+      ocr: false   # 括弧なしの形。色の言葉（レッド）と重なる。検索だけで見つかる
     - レイメイレッド
 stages:
   - from: planarcadia-2
@@ -14,5 +16,3 @@ stages:
       ja: |
         払暁戦隊の隊長で、幻月遊儀の請謁者。「ハッピー・オペ」を受けている。
 related: [daybreak-squadron, supplicant, phantasmoon-games, happiness-surgery]
-match:
-  ocr: false   # 色の言葉（レッド）と重なる

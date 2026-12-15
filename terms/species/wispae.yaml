@@ -3,7 +3,11 @@
 id: wispae
 category: species
 name:
-  ja: 初
+  ja: 初（幻造種）
+aliases:
+  ja:
+    - text: 初
+      ocr: false   # 括弧なしの形。ふつうの言葉（初）と重なる。検索だけで見つかる
 stages:
   - from: planarcadia-1
     # 段階: 本編の planarcadia-1 で、二次元シティの職員が「初」を紹介する（wikiwiki「開拓行路/二相楽園」のローカルの写し）ので、その段階に置いた。
@@ -17,6 +21,3 @@ stages:
       ja: |
         生命科学研究院は、生産ラインで初を大量に作って働かせている。
 related: [imagenae, life-sciences-institute, wishpower, wispae-amusement-park, planarcadia]
-match:
-  mode: strict   # 名前が2文字以下
-  ocr: false   # ふつうの言葉（初）と重なる

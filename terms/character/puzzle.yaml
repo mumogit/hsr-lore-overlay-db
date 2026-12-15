@@ -3,7 +3,11 @@
 id: puzzle
 category: character
 name:
-  ja: メイト
+  ja: メイト（天才クラブ）
+aliases:
+  ja:
+    - text: メイト
+      ocr: false   # 括弧なしの形。ふつうの言葉（メイト）と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-2
     # 階差宇宙「千の面を持つ英雄」の奇物の文（wikiwiki のローカルの写し）。階差宇宙は「模擬宇宙・第三世界」のクリアで開くので、
@@ -12,5 +16,3 @@ stages:
       ja: |
         天才クラブの#77で、すでに亡くなっている。天才になる前に、跳躍に代わる遠距離の運び方を見つけたことがある。
 related: [genius-society]
-match:
-  ocr: false   # ふつうの言葉（メイト）と重なる

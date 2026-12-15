@@ -4,7 +4,11 @@
 id: senzogaeri
 category: concept
 name:
-  ja: 先祖返り
+  ja: 先祖返り（生き物）
+aliases:
+  ja:
+    - text: 先祖返り
+      ocr: false   # 括弧なしの形。ふつうの言葉（先祖返り）と重なる。検索だけで見つかる
 stages:
   - from: interlude-penacony
     # 段階: 用語「乱破」（rappa）の本文がこの名前に触れる段階にそろえた。出どころはピノコニーの幕間「サルの尾を踏む」
@@ -12,5 +16,3 @@ stages:
       ja: |
         生き物が、祖先の姿や性質に戻ること。乱破は、原始博士の先祖返りの実験で作られた。
 related: [rappa, dr-primitive, atavistic-experiment, regression]
-match:
-  ocr: false   # ふつうの言葉（先祖返り）と重なる

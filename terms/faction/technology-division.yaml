@@ -3,7 +3,11 @@
 id: technology-division
 category: faction
 name:
-  ja: 技術部
+  ja: 技術部（シルバーメイン）
+aliases:
+  ja:
+    - text: 技術部
+      ocr: false   # 括弧なしの形。ふつうの言葉（技術部）と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-2
     # 段階: 用語「セーバル」（serval）の本文がこの名前に触れる段階にそろえた。出どころは第一章の後半と冒険クエスト。装置のことは HoYoWiki entry 1085
@@ -11,5 +15,3 @@ stages:
       ja: |
         シルバーメインの技術部門で、戦いを助ける装置などを作る。セーバルはここで研究グループを率いたことがある。
 related: [silvermane-guards, serval]
-match:
-  ocr: false   # ふつうの言葉（技術部）と重なる

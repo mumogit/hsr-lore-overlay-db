@@ -4,7 +4,11 @@
 id: chusaisha
 category: title
 name:
-  ja: 仲裁者
+  ja: 仲裁者（幻月遊儀）
+aliases:
+  ja:
+    - text: 仲裁者
+      ocr: false   # 括弧なしの形。ふつうの言葉（仲裁者）と重なる。検索だけで見つかる
 stages:
   - from: planarcadia-2
     # planarcadia-2 の緋英の場面（wikiwiki「開拓行路/二相楽園」のローカルの写し）。用語「緋英」（evanescia）と同じ段階
@@ -12,5 +16,3 @@ stages:
       ja: |
         幻月遊儀の勝敗を見届ける役。緋英がこれを務める。
 related: [phantasmoon-games, evanescia]
-match:
-  ocr: false   # ふつうの言葉（仲裁者）と重なる

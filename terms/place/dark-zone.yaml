@@ -3,7 +3,11 @@
 id: dark-zone
 category: place
 name:
-  ja: ダークゾーン
+  ja: ダークゾーン（ネットワーク）
+aliases:
+  ja:
+    - text: ダークゾーン
+      ocr: false   # 括弧なしの形。ふつうの言葉（ダークゾーン）と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-2
     # 段階: 次元界オーナメント「ステージゼロ：パンクロード」の物語（wikiwiki「遺物/次元界オーナメント/ステージゼロ：パンクロード」のローカルの写しと、HoYoWiki entry 5012 の日英）と、銀狼のキャラクターストーリー（wikiwiki「キャラクターストーリー」のローカルの写し）に出る。
@@ -18,5 +22,3 @@ stages:
       ja: |
         エーテルネットワークの中のブラックホールのようなものとされる。
 related: [mythus, enigmata, punklorde, silver-wolf]
-match:
-  ocr: false   # ふつうの言葉（ダークゾーン）と重なる

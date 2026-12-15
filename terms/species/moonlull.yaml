@@ -3,7 +3,11 @@
 id: moonlull
 category: species
 name:
-  ja: 月兎
+  ja: 月兎（幻造種）
+aliases:
+  ja:
+    - text: 月兎
+      ocr: false   # 括弧なしの形。ふつうの言葉（月の兎）と重なる。検索だけで見つかる
 stages:
   - from: planarcadia-1
     # 段階: 用語「幻造種」（imagenae）の本文がこの名前に触れる段階にそろえた。出どころは書物
@@ -11,6 +15,3 @@ stages:
       ja: |
         幻造種の種族の一つ。
 related: [imagenae, ploo, lightpaw]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false   # ふつうの言葉（月の兎）と重なる

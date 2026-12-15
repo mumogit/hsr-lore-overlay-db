@@ -3,7 +3,11 @@
 id: construction-authority
 category: faction
 name:
-  ja: 建設局
+  ja: 建設局（ファミリー）
+aliases:
+  ja:
+    - text: 建設局
+      ocr: false   # 括弧なしの形。ふつうの言葉（建設局）と重なる。検索だけで見つかる
 stages:
   - from: penacony-1
     # 段階: 用語「ドリームボーダー」（dreams-edge）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
@@ -11,5 +15,3 @@ stages:
       ja: |
         ファミリーの部署の一つで、夢境の新しい街づくりを進める。ドリームボーダーを管理している。
 related: [the-family, dreams-edge]
-match:
-  ocr: false   # ふつうの言葉（建設局）と重なる

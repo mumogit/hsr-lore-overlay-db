@@ -3,7 +3,11 @@
 id: as-ive-written
 category: item
 name:
-  ja: 紡がれた物語
+  ja: 紡がれた物語（開拓者の書）
+aliases:
+  ja:
+    - text: 紡がれた物語
+      ocr: false   # 括弧なしの形。ふつうの言葉（紡がれた物語）と重なる。検索だけで見つかる
 stages:
   - from: amphoreus-6
     # 段階: amphoreus-6「英雄は死ぬまでに」で、開拓者がページを裂く場面に初めて出る（wikiwiki「開拓行路/オンパロス」のローカルの写し）
@@ -21,5 +25,3 @@ stages:
       ja: |
         その1章が「永遠の1ページ」である。
 related: [eternal-page, cyrene, trailblazer, amphoreus]
-match:
-  ocr: false   # ふつうの言葉（紡がれた物語）と重なる

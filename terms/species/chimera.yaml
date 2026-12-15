@@ -3,9 +3,11 @@
 id: chimera
 category: species
 name:
-  ja: キメラ
+  ja: キメラ（オクヘイマ）
 aliases:
   ja:
+    - text: キメラ
+      ocr: false   # 括弧なしの形。ふつうの言葉（キメラ）と重なる。検索だけで見つかる
     - ミニキメラ
 stages:
   - from: amphoreus-8
@@ -18,5 +20,3 @@ stages:
         ものは「ミニキメラ」と呼ばれる。オクヘイマでは、キメラを戦わせる大会
         「キメラワールドトーナメント」が人気である。
 related: [okhema, amphoreus, garden-of-life, chimera-world-tournament]
-match:
-  ocr: false   # 一般語（キメラ）

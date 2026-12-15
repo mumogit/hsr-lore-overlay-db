@@ -3,7 +3,11 @@
 id: crystal-palace
 category: place
 name:
-  ja: 水晶宮
+  ja: 水晶宮（タラサ）
+aliases:
+  ja:
+    - text: 水晶宮
+      ocr: false   # 括弧なしの形。ふつうの言葉（水晶宮）と重なる。ヤリーロ-VIの書物「雪国冒険奇譚」の水晶宮殿にも当たる。検索だけで見つかる
 stages:
   - from: luofu-3
     # 段階: 書物「涯海星槎勝覧・仙舟朱明」（wikiwiki「本棚/仙舟「羅浮」(2)」のローカルの写し）に「タラサの水晶宮」として出る。用語「タラサ」（thalassa）の段階にそろえた
@@ -11,5 +15,3 @@ stages:
       ja: |
         タラサにある宮殿。一生に一度は見るべき名所として語られる。
 related: [thalassa, water-dwellers]
-match:
-  ocr: false   # ふつうの言葉（水晶宮）と重なる。ヤリーロ-VIの書物「雪国冒険奇譚」の水晶宮殿にも当たる

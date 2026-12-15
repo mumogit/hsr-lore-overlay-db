@@ -3,7 +3,11 @@
 id: aberration
 category: concept
 name:
-  ja: 災異
+  ja: 災異（二相楽園）
+aliases:
+  ja:
+    - text: 災異
+      ocr: false   # 括弧なしの形。ふつうの言葉（災異）と重なる。検索だけで見つかる
 stages:
   - from: planarcadia-8
     # 段階: 二相楽園の書物と、階差宇宙「楽園漫記」（wikiwiki のローカルの写し）に出る。本編の節で語が出るかは確かめていない。
@@ -12,6 +16,3 @@ stages:
       ja: |
         二相楽園で、人の恐れや願いから生まれる怪異。危険の度合いでレベルに分けられている。
 related: [planarcadia, department-of-aberration-defense]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false   # ふつうの言葉（災異）と重なる
