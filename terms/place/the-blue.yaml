@@ -3,7 +3,11 @@
 id: the-blue
 category: place
 name:
-  ja: ブルー
+  ja: ブルー（惑星）
+aliases:
+  ja:
+    - text: ブルー
+      ocr: false   # 括弧なしの形。色の言葉（ブルー）と重なる。検索だけで見つかる
 stages:
   - from: herta-space-station
     # 段階: 宇宙ステーション「ヘルタ」の地名の項目（HoYoWiki entry 951）とアーカイブに出る。物語で名前が出る節は確かめていない。
@@ -12,5 +16,3 @@ stages:
       ja: |
         宇宙ステーション「ヘルタ」がその軌道を回っている惑星。
 related: [herta-space-station]
-match:
-  ocr: false   # 色の言葉（ブルー）と重なる

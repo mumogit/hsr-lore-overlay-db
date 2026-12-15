@@ -4,7 +4,11 @@
 id: dream-device
 category: item
 name:
-  ja: ドリームマシン
+  ja: ドリームマシン（夢に入る装置）
+aliases:
+  ja:
+    - text: ドリームマシン
+      ocr: false   # 括弧なしの形。ふつうの言葉（ドリームマシン）と重なる。検索だけで見つかる
 stages:
   - from: penacony-1
     # 段階: 書物「ジョヴァンナの業務日誌」『ルーサン銀行保険パッケージ紹介チラシ』（wikiwiki「本棚/ピノコニー」のローカルの写し）にだけ出る。チラシは黄金の刻で手に入る（wikiwiki「本棚/書物の入手方法」のローカルの写し）。黄金の刻が開く penacony-1 に置いた
@@ -12,5 +16,3 @@ stages:
       ja: |
         ホテル・レバリーの客室にある、夢に入るための装置。
 related: [dreampool, the-reverie]
-match:
-  ocr: false   # ふつうの言葉（ドリームマシン）と重なる

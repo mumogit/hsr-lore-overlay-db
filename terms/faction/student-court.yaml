@@ -4,7 +4,11 @@
 id: student-court
 category: faction
 name:
-  ja: 学生法廷
+  ja: 学生法廷（折り紙大学）
+aliases:
+  ja:
+    - text: 学生法廷
+      ocr: false   # 括弧なしの形。ふつうの言葉（学生法廷）と重なる。検索だけで見つかる
 stages:
   - from: penacony-5
     # 段階: 書物「学生法廷に宛てた58通目の請願書」、「学生法廷・調査結果のお知らせ」（wikiwiki「本棚/ピノコニー(2)」のローカルの写し）にだけ出る。書物は入手方法の写しに載っていない
@@ -12,5 +16,3 @@ stages:
       ja: |
         ピノコニー折り紙大学で、学生の請願を受けて調べ、判決を出す機関。
 related: [paperfold-university, spheroid-race, innasemboat]
-match:
-  ocr: false   # ふつうの言葉（学生法廷）と重なる

@@ -3,7 +3,11 @@
 id: vagrant
 category: faction
 name:
-  ja: 流浪者
+  ja: 流浪者（ベロブルグ）
+aliases:
+  ja:
+    - text: 流浪者
+      ocr: false   # 括弧なしの形。ふつうの言葉（流浪者）と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-1
     # jarilo-vi-1「刃の切っ先をずっと待つ彼女」#3、「深淵に落ちた人数」#1・#4・#6（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
@@ -11,5 +15,3 @@ stages:
       ja: |
         ベロブルグの下層部の鉱区にいる人々。鉱脈と地髄をめぐって、鉱夫とぶつかっている。
 related: [great-mine, geomarrow, clara]
-match:
-  ocr: false   # ふつうの言葉（流浪者）と重なる

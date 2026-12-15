@@ -4,7 +4,11 @@
 id: sweet-dream
 category: concept
 name:
-  ja: 美しい夢
+  ja: 美しい夢（ピノコニー）
+aliases:
+  ja:
+    - text: 美しい夢
+      ocr: false   # 括弧なしの形。ふつうの言葉（美しい夢）と重なる。検索だけで見つかる
 stages:
   - from: penacony-1
     # 段階: 開拓クエスト「北風の子守唄」（penacony-1。wikiwiki「開拓行路/ピノコニー」のローカルの写し）に出る。書物「クラウディアの素材帳」（wikiwiki「本棚/ピノコニー」のローカルの写し）ほか多くの書物にも出る
@@ -17,5 +21,3 @@ stages:
       ja: |
         その外に広がる手つかずの記憶域を、ファミリーは「悪夢」と呼ぶ。
 related: [the-family, dreamscape, penacony, memory-zone]
-match:
-  ocr: false   # ふつうの言葉（美しい夢）と重なる

@@ -3,7 +3,11 @@
 id: hooh
 category: character
 name:
-  ja: 互
+  ja: 互（星神）
+aliases:
+  ja:
+    - text: 互
+      ocr: false   # 括弧なしの形。ふつうの言葉と重なる。検索だけで見つかる
 stages:
   - from: herta-space-station
     # 星神の名前は序章から公開してよい。序章の本文は名前と運命だけ
@@ -11,6 +15,3 @@ stages:
       ja: |
         「均衡」の運命を司る星神。
 related: [equilibrium, aeon]
-match:
-  mode: strict   # 1文字の名前。画面の「相互」「互い」などに広く一致するおそれがある
-  ocr: false     # 画面の照合から外して検索だけにする

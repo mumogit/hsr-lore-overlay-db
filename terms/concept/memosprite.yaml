@@ -3,7 +3,11 @@
 id: memosprite
 category: concept
 name:
-  ja: 記憶の精霊
+  ja: 記憶の精霊（「記憶」の運命）
+aliases:
+  ja:
+    - text: 記憶の精霊
+      ocr: false   # 括弧なしの形。ふつうの言葉（記憶の精霊）と重なる。検索だけで見つかる
 stages:
   - from: amphoreus-1
     # 段階: 用語「開拓者」（trailblazer）の本文がこの名前に触れる段階にそろえた。出どころは第四章
@@ -11,5 +15,3 @@ stages:
       ja: |
         「記憶」の運命を歩む者が呼び出し、ともに戦うもの。
 related: [remembrance, trailblazer, demiurge, pollux, mem]
-match:
-  ocr: false   # ふつうの言葉（記憶の精霊）と重なる

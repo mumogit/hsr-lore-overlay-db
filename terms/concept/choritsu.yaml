@@ -4,7 +4,11 @@
 id: choritsu
 category: concept
 name:
-  ja: 調律
+  ja: 調律（ファミリー）
+aliases:
+  ja:
+    - text: 調律
+      ocr: false   # 括弧なしの形。ふつうの言葉（調律）と重なる。検索だけで見つかる
 stages:
   - from: penacony-3
     # 段階: 用語「調和衆弦」（harmonic-strings）の本文がこの名前に触れる段階にそろえた。出どころはアーカイブ
@@ -12,6 +16,3 @@ stages:
       ja: |
         ピノコニーのファミリーが人に施すもの。ファミリーの調律師は、位によって音階に分けられる。
 related: [the-family, harmonic-strings, robin, harmony]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false   # ふつうの言葉（調律）と重なる

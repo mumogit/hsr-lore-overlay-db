@@ -3,7 +3,11 @@
 id: regression
 category: concept
 name:
-  ja: 退化
+  ja: 退化（源究の森）
+aliases:
+  ja:
+    - text: 退化
+      ocr: false   # 括弧なしの形。ふつうの言葉（退化）と重なる。検索だけで見つかる
 stages:
   - from: interlude-penacony
     # 段階: 用語「源究の森」（atavisearch-forest）の本文がこの名前に触れる段階にそろえた。出どころはピノコニーの幕間（アーカイブ）
@@ -11,6 +15,3 @@ stages:
       ja: |
         源究の森が、「知恵」の誤りから抜け出す救いの道と考えるもの。天才クラブの#64 原始博士の考えで、「人類退化実験」はそのための実験である。
 related: [atavisearch-forest, dr-primitive, atavistic-experiment, senzogaeri]
-match:
-  mode: strict   # 2文字の名前
-  ocr: false   # ふつうの言葉（退化）と重なる

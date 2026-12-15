@@ -3,7 +3,11 @@
 id: as-i-saw-it
 category: item
 name:
-  ja: 私の見たまま
+  ja: 私の見たまま（ジョーク集）
+aliases:
+  ja:
+    - text: 私の見たまま
+      ocr: false   # 括弧なしの形。ふつうの言葉（私の見たまま）と重なる。検索だけで見つかる
 stages:
   - from: planarcadia-8
     # 段階: 遺物「星巡るナビゲーター「シケン」」の物語（wikiwiki「遺物/星巡るナビゲーター「シケン」」のローカルの写しと、HoYoWiki entry 5345 の日英）にだけ出る。侵蝕トンネル・観火の路（二相楽園／雲の島駅）。トンネルがある第五章の最後の段階
@@ -11,5 +15,3 @@ stages:
       ja: |
         あるナナシビトが書いたジョーク集。
 related: [nameless, astral-express, akivili]
-match:
-  ocr: false   # ふつうの言葉（私の見たまま）と重なる

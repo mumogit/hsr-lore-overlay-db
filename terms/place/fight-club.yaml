@@ -3,7 +3,11 @@
 id: fight-club
 category: place
 name:
-  ja: ファイトクラブ
+  ja: ファイトクラブ（ボルダータウン）
+aliases:
+  ja:
+    - text: ファイトクラブ
+      ocr: false   # 括弧なしの形。ふつうの言葉（ファイトクラブ）と重なる。検索だけで見つかる
 stages:
   - from: jarilo-vi-1
     # jarilo-vi-1「かくれんぼ」#8・#9、「ルールその8、それが最後の1つ」#1（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し）
@@ -16,5 +20,3 @@ stages:
       ja: |
         ルカが、ここで勝ち続けているチャンピオンである。
 related: [boulder-town, moles, luka]
-match:
-  ocr: false   # ふつうの言葉（ファイトクラブ）と重なる

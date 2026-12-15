@@ -4,7 +4,11 @@
 id: dreamchasers
 category: faction
 name:
-  ja: 夢追い人
+  ja: 夢追い人（ピノコニー）
+aliases:
+  ja:
+    - text: 夢追い人
+      ocr: false   # 括弧なしの形。ふつうの言葉と重なる。検索だけで見つかる
 stages:
   - from: penacony-3
     # penacony-3「小さな町の奇人」#13、「明日へ続く唯一の道」#3（wikiwiki「開拓行路/ピノコニー」のローカルの写し）
@@ -12,5 +16,3 @@ stages:
       ja: |
         夢を追ってピノコニーに来た人々。家財を売り払って美しい夢に入る客もいる。
 related: [penacony, dreamflux-reef, micah, dreamscape]
-match:
-  ocr: false   # ふつうの言葉と重なる

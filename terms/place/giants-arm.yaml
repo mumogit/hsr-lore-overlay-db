@@ -3,9 +3,11 @@
 id: giants-arm
 category: place
 name:
-  ja: 巨人の腕
+  ja: 巨人の腕（星団）
 aliases:
   ja:
+    - text: 巨人の腕
+      ocr: false   # 括弧なしの形。ふつうの言葉（巨人の腕）と重なる。検索だけで見つかる
     - 巨人の腕星団
 stages:
   - from: luofu-1
@@ -14,5 +16,3 @@ stages:
       ja: |
         星団の名。雲騎軍が「豊穣」の忌み物と戦った戦場の一つ。
 related: [cloud-knights, abomination]
-match:
-  ocr: false   # ふつうの言葉（巨人の腕）と重なる

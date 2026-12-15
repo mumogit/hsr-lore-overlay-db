@@ -4,9 +4,11 @@
 id: gray
 category: character
 name:
-  ja: グレー
+  ja: グレー（払暁戦隊）
 aliases:
   ja:
+    - text: グレー
+      ocr: false   # 括弧なしの形。色の名前と重なる。検索だけで見つかる
     - レイメイグレー
 stages:
   - from: planarcadia-2
@@ -17,5 +19,3 @@ stages:
         払暁戦隊の隊員「レイメイグレー」。隊に入る前から開拓者のファンだった。隊の中で
         ただ一人、「ハッピー・オペ」を受けていない。
 related: [daybreak-squadron, smiles-society, happiness-surgery, trailblazer]
-match:
-  ocr: false   # 色の名前と重なる
