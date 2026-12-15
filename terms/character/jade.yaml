@@ -6,6 +6,7 @@ name:
 aliases:
   ja:
     - 貸付の翡翠
+    - レディ・ヒスイ   # 孤児院の子どもたちの呼び方。光円錐「されど希望の銘は無価」（英語 Lady Bonajade）
 stages:
   - from: penacony-2
     # 物語で名前が出るのは penacony-2「すべての悲しい物語」（ローカルの wikiwiki の写しで確かめた）。中身は HoYoWiki のアーカイブから

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Ninja Realm（HoYoWiki の光円錐「忍法帖・繚乱破魔」entry 3169 の英語版）
+id: ninja-realm
+category: concept
+name:
+  ja: 忍界
+stages:
+  - from: interlude-penacony
+    # 段階: 光円錐「忍法帖・繚乱破魔」の物語（wikiwiki「光円錐」のローカルの写しと HoYoWiki entry 3169）に出る。光円錐は物語の段階に結びつかないので、用語「乱破」（rappa）の段階にそろえた
+    text:
+      ja: |
+        乱破が語る忍者の物語の舞台の世界。
+related: [rappa, ninja-evil]
+match:
+  mode: strict   # 名前が2文字以下

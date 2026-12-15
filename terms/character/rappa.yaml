@@ -3,6 +3,9 @@ id: rappa
 category: character
 name:
   ja: 乱破
+aliases:
+  ja:
+    - 繚乱忍侠   # 乱破の名乗り。光円錐「忍法帖・繚乱破魔」
 stages:
   - from: interlude-penacony
     text:

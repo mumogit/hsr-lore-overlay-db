@@ -3,6 +3,10 @@ id: sushang
 category: character
 name:
   ja: 素裳
+aliases:
+  ja:
+    - text: すーちゃん
+      from: interlude-luofu-1   # 桂乃芬の呼び方。光円錐「「よぉ、ここにいるぜ」」。用語「桂乃芬」（guinaifen）の段階にそろえた
 stages:
   - from: luofu-1
     text:

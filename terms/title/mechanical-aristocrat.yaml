@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: mechanical aristocrat（HoYoWiki の光円錐「天才たちの休息」 entry 595 の英語版の物語）
+id: mechanical-aristocrat
+category: title
+name:
+  ja: 機械貴族
+stages:
+  - from: interlude-herta
+    # 段階: 光円錐「天才たちの休息」の物語（wikiwiki「光円錐」のローカルの写しと HoYoWiki entry 595）に出る。光円錐は物語の段階に結びつかないので、用語「スクリューガム」（screwllum）の段階にそろえた。wikiwiki「用語」のローカルの写しにも出る
+    text:
+      ja: |
+        星そのものが機械である星の、王の身分。スクリューガムは機械貴族。
+related: [screwllum]
