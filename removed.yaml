@@ -60,3 +60,18 @@
   kind: term
   date: 2026-12-12
   reason: 作中の映画・番組の題名は、用語にしないことにした
+
+- id: chromatic-echelon
+  kind: term
+  date: 2026-12-16
+  reason: 同じものを指す別の用語だったので、代表の用語「星穹列車（astral-express）」の別名にまとめた
+
+- id: sodaland
+  kind: term
+  date: 2026-12-16
+  reason: 同じものを指す別の用語だったので、代表の用語「熱砂の刻（moment-of-scorchsand）」の別名にまとめた
+
+- id: soda-racetrack
+  kind: term
+  date: 2026-12-16
+  reason: 同じものを指す別の用語だったので、代表の用語「熱砂の刻（moment-of-scorchsand）」の別名にまとめた
