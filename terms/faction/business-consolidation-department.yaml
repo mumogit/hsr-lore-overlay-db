@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Business Consolidation Department（HoYoWiki の「業務強化部」entry 1814 の英語版）
+id: business-consolidation-department
+category: faction
+name:
+  ja: 業務強化部
+stages:
+  - from: jarilo-vi-2
+    # 段階: 用語「スカー・アイ夫人」（madam-scarred-eye）の本文がこの名前に触れる段階にそろえた。役目はアーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）と、HoYoWiki の「業務強化部」（entry 1814 の日英）から。主務は HoYoWiki の同じ項目から
+    text:
+      ja: |
+        スターピースカンパニーの7つの部門の一つで、社員の45%が属する、いちばん大きな部門。カンパニーと結びついた世界との商いを引き継ぎ、星々をまたぐ運輸の網をまとめ、各地の産物の値を決め、カンパニーの施設や品物の一覧を管理する。主務はスカー・アイ夫人。
+related: [interastral-peace-corporation, madam-scarred-eye, building-material-logistics-department, talent-motivation-department]

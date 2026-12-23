@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Talent Motivation Department（HoYoWiki の「人材奨励部」entry 1810 の英語版）
+id: talent-motivation-department
+category: faction
+name:
+  ja: 人材奨励部
+stages:
+  - from: jarilo-vi-1
+    # 段階: 用語「ムトユイン・ラジェ・ザザード」（mtooyin-raj-zazzad）と「閻世羅」（yan-shiluo）の本文がこの名前に触れる段階にそろえた。役目と主務はアーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）と、HoYoWiki の「人材奨励部」（entry 1810 の日英）から
+    text:
+      ja: |
+        スターピースカンパニーの7つの部門の一つ。カンパニーのために人を集めて育て、各部門へ送り出す。星系をまたぐ仕事どうしの連絡の仲立ちもする。主務はムトユイン・ラジェ・ザザードと閻世羅の二人。
+related: [interastral-peace-corporation, mtooyin-raj-zazzad, yan-shiluo]
