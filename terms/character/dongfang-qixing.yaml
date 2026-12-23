@@ -6,8 +6,9 @@ name:
   ja: 東方啓行
 stages:
   - from: jarilo-vi-2
-    # 段階: 次元界オーナメント「汎銀河商事会社」の物語（wikiwiki「遺物/次元界オーナメント/汎銀河商事会社」のローカルの写しと、HoYoWiki entry 146 の日英）にだけ出る。次元界オーナメント（模擬宇宙）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    # 段階: 次元界オーナメント「汎銀河商事会社」の物語（wikiwiki「遺物/次元界オーナメント/汎銀河商事会社」のローカルの写しと、HoYoWiki entry 146 の日英）に出る。次元界オーナメント（模擬宇宙）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階。
+    #   創立者の一人であることは、HoYoWiki の派閥「スターピースカンパニー」（entry 968）の日英（「創始者：ルイス・フレミング、東方啓行」「Founders Louis Fleming and Dongfang Qixing」）で確かめた
     text:
       ja: |
-        スターピースカンパニーの初めのころの人物。星々をまたぐ商いの決まりを定め、宇宙のあらゆる品に値を付ける「信用ポイント」の仕組みを作った。
-related: [interastral-peace-corporation, credits]
+        ルイス・フレミングとともにスターピースカンパニーを創立した一人。星々をまたぐ商いの決まりを定め、宇宙のあらゆる品に値を付ける「信用ポイント」の仕組みを作った。
+related: [interastral-peace-corporation, credits, louis-fleming]

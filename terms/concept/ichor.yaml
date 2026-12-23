@@ -9,5 +9,10 @@ stages:
     # 段階: 本編の amphoreus-2「仇敵よ、黄金の血に焼かれよ」（wikiwiki「開拓行路/オンパロス」「第四章」のローカルの写し）に出る。黄金裔の血であることは、amphoreus-5 の台詞「黄金の血を分けた同族」などから読んだ
     text:
       ja: |
-        黄金裔の体に流れる、金色の血。
-related: [chrysos-heirs]
+        黄金裔なら誰の体にも流れている、金色の血。
+  - from: amphoreus-8
+    # 段階: 用語「天罰の狩人」（furiae-archer）の本文と同じ事実（HoYoWiki の敵「天罰の狩人」entry 3366 の日英「ニカドリーの黄金の血」「Nikador's golden ichor」）なので、その段階にそろえた。ほかのタイタンについては確かめていないので書いていない
+    text:
+      ja: |
+        「紛争」のタイタン、ニカドリーの体にも流れている。
+related: [chrysos-heirs, nikador]
