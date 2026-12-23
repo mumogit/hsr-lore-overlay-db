@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: One and Only（HoYoWiki のアルジェンティの項目 entry 1535 の英語版のボイス「Chat: The spaceship "One and Only"」）
+id: one-and-only
+category: item
+name:
+  ja: プライスレス（宇宙船）
+aliases:
+  ja:
+    - text: プライスレス
+      ocr: false   # 括弧なしの形。ふつうの言葉（「値が付けられないほど貴い」という意味の言葉）と重なる。検索だけで見つかる
+    - text: プライスレス号   # ログインメッセージでの書き方
+stages:
+  - from: penacony-3
+    # 段階: アルジェンティのボイス「世間話・プライスレス」（wikiwiki「アルジェンティ」のローカルの写しと、HoYoWiki entry 1535 の日英）と、ログインメッセージ（wikiwiki「ログインメッセージ」のローカルの写し。「プライスレス号」と書かれる）に出る。ボイスを聞ける段階を確かめられないので、用語「アルジェンティ」（argenti）の段階にそろえた
+    text:
+      ja: |
+        アルジェンティの宇宙船。船体には凝った模様が刻まれている。
+related: [argenti]

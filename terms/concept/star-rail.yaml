@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: star rail（HoYoWiki の次元界オーナメント「建創者のベロブルグ」 entry 151 の英語版の物語）
+id: star-rail
+category: concept
+name:
+  ja: 星軌
+stages:
+  - from: jarilo-vi-1
+    # 段階: 開拓行路の jarilo-vi-1 の初め（wikiwiki「開拓行路/ヤリーロ・Ⅵ」のローカルの写し。列車がヤリーロ-Ⅵを通るときに星軌がふさがれた、とある）に出る。次元界オーナメント「建創者のベロブルグ」の物語（wikiwiki「遺物/次元界オーナメント/建創者のベロブルグ」のローカルの写しと、HoYoWiki entry 151 の日英）にも出る
+    text:
+      ja: |
+        星と星の間をつなぎ、世界を結ぶ軌道。星穹列車はこの上を走る。
+related: [astral-express]
+match:
+  mode: strict   # 名前が2文字以下

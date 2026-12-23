@@ -7,6 +7,8 @@ aliases:
   ja:
     - 宴の星
     - 夢の地
+    - text: 辺境の監獄
+      from: penacony-2   # 自由を勝ち取る前のピノコニーの姿の呼び名（英語 the frontier prison）。遺物「夢を弄ぶ時計屋」の物語。監獄だったことが分かる段階から
 stages:
   - from: penacony-1
     text:

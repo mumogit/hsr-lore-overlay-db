@@ -11,6 +11,9 @@ aliases:
       from: amphoreus-1   # オクヘイマの人々の呼び名。amphoreus-1「異邦の客よ、この世の祈りを聞け」
     - text: 陰に隠れた異客
       from: amphoreus-6   # 書物「オンパロス英雄記」の章の呼び名。用語「紡がれた物語」（as-ive-written）の段階にそろえた
+    - 三月ちゃん   # 呼び名。姫子などが使う
+    - 桃色のクラゲ   # セイレンスが使う呼び名
+    - 瑠璃・忍者サン   # 乱破が付けた呼び名
 stages:
   - from: herta-space-station
     text:

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: divine miracle（HoYoWiki の次元界オーナメント「深慮に浸る巨樹」 entry 3565 の英語版の物語）
+# 要確認: 英語名。オンパロスの物語の英語版の「divine miracles」から取った。ほかの場面では違う訳かもしれない
+id: divine-miracle
+category: concept
+name:
+  ja: 神跡（神のわざ）
+aliases:
+  ja:
+    - text: 神跡
+      ocr: false   # 括弧なしの形。ふつうの言葉（神のわざや聖なる跡をいう言葉）と重なる。検索だけで見つかる
+stages:
+  - from: luofu-1
+    # 段階: 本編の luofu-1「神木再萌、掣肘されし天衝」（wikiwiki「第二章」のローカルの写し。建木を神跡と呼ぶ）に出る
+    text:
+      ja: |
+        星神などの、人を超えた存在の力によって起こるふしぎなわざや、その現れ。仙舟では、建木もその一つとされる。
+  - from: amphoreus-3
+    # 段階: 次元界オーナメント「深慮に浸る巨樹」の物語（wikiwiki「遺物/次元界オーナメント/深慮に浸る巨樹」のローカルの写しと、HoYoWiki entry 3565 の日英）から。用語「礼拝学派」（venerationists）と同じ段階
+    text:
+      ja: |
+        オンパロスでは、タイタンの力によるわざを指す。神悟の樹庭の礼拝学派は、その扱いに通じている。
+related: [ambrosial-arbor]

@@ -9,6 +9,8 @@ name:
 aliases:
   ja:
     - 永遠の地
+    - text: 西風の果て
+      from: amphoreus-8   # 次元界オーナメント「永遠の地オンパロス」の物語での呼び名（英語 the end of the west wind）。その遺物から作った用語「紡がれた物語（開拓者の書）」と同じ段階から
 stages:
   - from: penacony-5
     text:

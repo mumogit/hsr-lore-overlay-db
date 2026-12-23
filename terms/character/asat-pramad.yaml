@@ -8,6 +8,8 @@ aliases:
   ja:
     - text: シケン
       from: planarcadia-5   # かつての星穹列車のナビゲーターとしての名前。名前そのものがネタバレなので、明かされる段階から
+    - text: 外界天魔の主
+      from: planarcadia-8   # 次元界オーナメント「墜星の出航地」の物語の、サイコロの頭でアハトピアを襲った元凶（英語 the Demon Lord From Beyond）。帰寂だと言い切る文は見ていない（要確認）。二相楽園の章の最後の段階から
 stages:
   - from: planarcadia-3
     # 名前は wikiwiki の開拓行路の planarcadia-3（「嵐の去った楽園」で緋英が語る）から出る

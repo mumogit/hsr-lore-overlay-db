@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: deep spinal cord signal（HoYoWiki の遺物「蝗害を一掃せし鉄騎」 entry 2649 の英語版の物語）
+id: deep-spinal-cord-signal
+category: concept
+name:
+  ja: 深髄信号
+stages:
+  - from: penacony-5
+    # 段階: 遺物「蝗害を一掃せし鉄騎」の物語（wikiwiki「遺物/蝗害を一掃せし鉄騎」のローカルの写しと、HoYoWiki entry 2649 の日英）にだけ出る。侵蝕トンネル・勇騎の路（ピノコニー大劇場）。トンネルがある第三章の最後の段階（用語「陥落地」と同じ考え）
+    text:
+      ja: |
+        グラモスの鉄騎の装甲が、外の世界の感覚を乗り手に伝える信号。
+related: [iron-cavalry]

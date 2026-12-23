@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: natural year（HoYoWiki の次元界オーナメント「生命のウェンワーク」 entry 137 の英語版の物語）
+id: natural-year
+category: concept
+name:
+  ja: 自然年（ウェンワーク）
+aliases:
+  ja:
+    - text: 自然年
+      ocr: false   # 括弧なしの形。ふつうの言葉（暦の年をいう言葉）と重なる。検索だけで見つかる
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「生命のウェンワーク」の物語（wikiwiki「遺物/次元界オーナメント/生命のウェンワーク」のローカルの写しと、HoYoWiki entry 137 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第四世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        ウェンワークで使われる年の数え方。大樹サイスタンは、60自然年ごとに新しい「魔王」を生む。
+related: [vonwacq, thestang]

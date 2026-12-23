@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: River of Death（HoYoWiki の次元界オーナメント「蒼穹戦線グラモス」 entry 1599 の英語版の物語）
+id: river-of-death
+category: place
+name:
+  ja: 死の川（グラモス）
+aliases:
+  ja:
+    - text: 死の川
+      ocr: false   # 括弧なしの形。ふつうの言葉と重なる。検索だけで見つかる
+stages:
+  - from: penacony-1
+    # 段階: 次元界オーナメント「蒼穹戦線グラモス」の物語（wikiwiki「遺物/次元界オーナメント/蒼穹戦線グラモス」のローカルの写しと、HoYoWiki entry 1599 の日英）にだけ出る。本文が前提にしている用語「グラモス」（glamoth）の段階にそろえた
+    text:
+      ja: |
+        グラモスの星域に、何十年もの戦いで出た機甲と虫の残骸が広がってできた、長い残骸の帯。
+related: [glamoth, iron-cavalry]

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。HoYoWiki の英語版の物語は途中までしか載っておらず、対応する語を確かめていない。id は英語らしい形にした
+id: super-ecosystem
+category: concept
+name:
+  ja: 超生態システム
+stages:
+  - from: interlude-herta
+    # 段階: 次元界オーナメント「天体階差機関」の物語（wikiwiki「遺物/次元界オーナメント/天体階差機関」のローカルの写しと、HoYoWiki entry 149 の日英）にだけ出る。本文が前提にしている用語「天体階差機関」（celestial-differentiator）の段階にそろえた
+    text:
+      ja: |
+        天体階差機関が演算で模した、母星を取り巻く新しい生態系。
+related: [celestial-differentiator, screwllumites]

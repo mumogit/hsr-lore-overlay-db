@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: cloud boots（HoYoWiki の遺物「天命に従う旅の卜者」 entry 4769 の英語版の物語）
+id: cloud-boots
+category: item
+name:
+  ja: 雲靴
+stages:
+  - from: planarcadia-8
+    # 段階: 遺物「天命に従う旅の卜者」の物語（wikiwiki「遺物/天命に従う旅の卜者」のローカルの写しと、HoYoWiki entry 4769 の日英）にだけ出る。侵蝕トンネル・魔占の路（Ver.4.0 で加わったトンネル）。同じトンネルの遺物「功績輝く魔法少女」から作った用語「魔法少女急襲劇団」（magical-girl-troupe）と同じく、二相楽園の章の最後の段階に置いた
+    text:
+      ja: |
+        竟天が作った靴。宙に浮き、戦場から戦場へ素早く飛び回ることができる。今は仙舟「玉殿」の太卜司に収められている。
+related: [jingtian, xianzhou-yuque]
+match:
+  mode: strict   # 名前が2文字以下

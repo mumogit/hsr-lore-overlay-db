@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Laszlo Landau（HoYoWiki の遺物「吹雪と対峙する兵士」 entry 133 の英語版の物語）
+id: laszlo-landau
+category: character
+name:
+  ja: ラースロー・ランドゥー
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「吹雪と対峙する兵士」の物語（wikiwiki「遺物/吹雪と対峙する兵士」のローカルの写しと、HoYoWiki entry 133 の日英）にだけ出る。侵蝕トンネル・睿治の路（ヤリーロ-Ⅵ／常冬峰）。トンネルが開く第一章の最後の段階に置いた（用語「ヴィバロ防衛線」と同じ考え）
+    text:
+      ja: |
+        シルバーメインの戍衛官で、ランドゥー家の人。退路を断たれた戦いで一人しんがりを務め、両手を失った。建創者の腕利きの鍛冶師が作った手甲を着けて、ふたたび軍に戻った。
+related: [landau-family, silvermane-guards, architects]

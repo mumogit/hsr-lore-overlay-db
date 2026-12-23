@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: 未確認（要確認）
+# 要確認: 英語名。物語の英語版では「the church」とだけあり、対応する名前が見つからない。id はローマ字にした
+id: kyokocho
+category: faction
+name:
+  ja: 教皇庁（純庭教会）
+aliases:
+  ja:
+    - text: 教皇庁
+      ocr: false   # 括弧なしの形。ふつうの言葉（現実のカトリック教会の機関）と重なる。検索だけで見つかる
+stages:
+  - from: luofu-3
+    # 段階: 遺物「純庭教会の聖騎士」の物語（wikiwiki「遺物/純庭教会の聖騎士」のローカルの写しと、HoYoWiki entry 142 の日英）にだけ出る。侵蝕トンネル・聖頌の路（仙舟「羅浮」／流雲渡し）。トンネルがある羅浮の章（第二章）の最後の段階（用語「純庭教会」と同じ考え）
+    text:
+      ja: |
+        純庭教会を治める機関。
+related: [church-of-purity-palace]

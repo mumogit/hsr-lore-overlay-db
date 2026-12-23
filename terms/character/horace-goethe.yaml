@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Horace Goethe（HoYoWiki の遺物「吹雪と対峙する兵士」 entry 133 の英語版の物語）
+id: horace-goethe
+category: character
+name:
+  ja: ホルス・ゲーテ
+stages:
+  - from: jarilo-vi-2
+    # 段階: 遺物「吹雪と対峙する兵士」の物語（wikiwiki「遺物/吹雪と対峙する兵士」のローカルの写しと、HoYoWiki entry 133 の日英）にだけ出る。侵蝕トンネル・睿治の路（ヤリーロ-Ⅵ／常冬峰）。トンネルが開く第一章の最後の段階に置いた（用語「ヴィバロ防衛線」と同じ考え）
+    text:
+      ja: |
+        シルバーメインの兵で、ゲーテ家の人。ヴィバロ防衛線で決死隊を率い、山あいの要所を何か月も守り抜いて、隊とともに戦死した。
+related: [goethe-family, silvermane-guards, defense-of-vevalo]

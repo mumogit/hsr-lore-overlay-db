@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: pan-galactic network（HoYoWiki の次元界オーナメント「汎銀河商事会社」 entry 146 の英語版の物語）
+id: pan-galactic-network
+category: concept
+name:
+  ja: 汎銀河ネットワーク
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「汎銀河商事会社」の物語（wikiwiki「遺物/次元界オーナメント/汎銀河商事会社」のローカルの写しと、HoYoWiki entry 146 の日英）にだけ出る。次元界オーナメント（模擬宇宙）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        スターピースカンパニーの商いの網。無数の貿易航路でつながった星々では、同じ通貨で同じ品やサービスが手に入る。
+related: [interastral-peace-corporation, credits]
