@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Building Material Logistics Department（HoYoWiki の「資材物流部」entry 1812 の英語版）
+id: building-material-logistics-department
+category: faction
+name:
+  ja: 資材物流部
+stages:
+  - from: jarilo-vi-2
+    # 段階: 用語「タラファン・キーン」（taravan-keane）の本文がこの名前に触れる段階にそろえた。役目と主務はアーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）と、HoYoWiki の「資材物流部」（entry 1812 の日英）から
+    text:
+      ja: |
+        スターピースカンパニーの7つの部門の一つで、いちばん古い部門。もとは「琥珀の王」クリフォトを支えるための後方の隊で、クリフォトのもとへ建材を運ぶ役目を持つ。主務はタラファン・キーン。
+related: [interastral-peace-corporation, taravan-keane, qlipoth, support-team, business-consolidation-department, talent-motivation-department]
