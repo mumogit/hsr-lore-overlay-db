@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Opal（HoYoWiki の「戦略投資部」entry 1811 の英語版の、十の石心の一覧）
+# 要確認: 段階。幕間の節に名前が出ることは、ローカルの写しの本文では確かめていない
+id: opal
+category: character
+name:
+  ja: オパール（十の石心）
+aliases:
+  ja:
+    - text: オパール
+      ocr: false   # 括弧なしの形。ふつうの言葉（宝石の名前）と重なる。検索だけで見つかる
+stages:
+  - from: interlude-planarcadia
+    # 段階: 幕間 interlude-planarcadia「チャレンジ終了、そして…」の節で、スギライトが名前を出す。HoYoWiki の「戦略投資部」entry 1811 の「メディア情報」にある PV「誓環の石心・天秤の両端」の語り（日本語版）と、HoYoWiki の「戦略投資部」（entry 1811）の一覧（英語版では P46）にも出る
+    text:
+      ja: |
+        十の石心の一人で、戦略投資部のP46の幹部。
+related: [ten-stonehearts, strategic-investment-department, sugilite]

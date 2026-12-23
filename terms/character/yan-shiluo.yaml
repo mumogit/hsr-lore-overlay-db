@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Yan Shiluo（HoYoWiki の「人材奨励部」 entry 1810 の英語版）
+# 要確認: luofu-1 の段階の本文。出どころの書物『盟友・カンパニー』を読んで確かめていない（HoYoWiki の部門の項目の記述だけ）
+id: yan-shiluo
+category: character
+name:
+  ja: 閻世羅
+stages:
+  - from: jarilo-vi-1
+    # 段階: アーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）と、HoYoWiki の「人材奨励部」（entry 1810 の日英）に出る。アーカイブを読める段階を確かめられないので、本文が前提にしている用語「スターピースカンパニー」（interastral-peace-corporation）の段階にそろえた
+    text:
+      ja: |
+        スターピースカンパニーの人材奨励部の主務の一人。もう一人の主務・ムトユイン・ラジェ・ザザードとともに、銀河じゅうに広がる情報の網を握っているとされる。
+  - from: luofu-1
+    # 段階: HoYoWiki の「人材奨励部」（entry 1810）が、羅浮の神策府の本棚の書物『盟友・カンパニー』を出どころに挙げている。書物そのものは読んでいない。用語「仙舟同盟」（xianzhou-alliance）の段階に置いた
+    text:
+      ja: |
+        仙舟同盟の出身とされる。
+related: [interastral-peace-corporation, mtooyin-raj-zazzad]

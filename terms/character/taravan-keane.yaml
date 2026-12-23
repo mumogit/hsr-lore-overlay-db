@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Taravan Keane（HoYoWiki の「資材物流部」 entry 1812 の英語版）
+id: taravan-keane
+category: character
+name:
+  ja: タラファン・キーン
+stages:
+  - from: jarilo-vi-2
+    # 段階: 模擬宇宙のイベント「スターピースカンパニー「昇進記」(4)」（wikiwiki「模擬宇宙/イベント」「階差宇宙/人間喜劇/イベント」のローカルの写し）に「P-48」として出る。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階。資材物流部の主務・理事であることは、HoYoWiki の「資材物流部」（entry 1812 の日英）とアーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）から。依頼「見えざる手」の引用（wikiwiki「依頼」のローカルの写し）にも「スターピースカンパニー理事」として出る
+    text:
+      ja: |
+        スターピースカンパニーの資材物流部の主務。役員会の理事の一人で、P48の幹部。
+  - from: penacony-1
+    # 段階: アーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）から。用語「使令」（emanator）の段階にそろえた
+    text:
+      ja: |
+        「存護」の使令の一人とされる。
+related: [interastral-peace-corporation, louis-fleming]
