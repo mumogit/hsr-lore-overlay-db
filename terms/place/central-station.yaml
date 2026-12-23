@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: central station（HoYoWiki の次元界オーナメント「夢の地ピノコニー」 entry 1598 の英語版の物語）
+# 要確認: 英語名。物語の英語版では小文字の「central station」で、固有の名前かどうか分からない
+id: central-station
+category: place
+name:
+  ja: センター駅（ピノコニー）
+aliases:
+  ja:
+    - text: センター駅
+      ocr: false   # 括弧なしの形。ふつうの言葉（ほかの街にもありそうな駅の名前）と重なる。検索だけで見つかる
+stages:
+  - from: penacony-1
+    # 段階: 次元界オーナメント「夢の地ピノコニー」の物語（wikiwiki「遺物/次元界オーナメント/夢の地ピノコニー」のローカルの写しと、HoYoWiki entry 1598 の日英）にだけ出る。本文が前提にしている用語「夢境」（dreamscape）の段階にそろえた
+    text:
+      ja: |
+        ピノコニーの夢境の都市にある駅。街じゅうに張りめぐらされた乗り物の軌道は、ここから始まる。
+related: [penacony, dreamscape]

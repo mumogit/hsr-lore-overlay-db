@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: memetic corruption（HoYoWiki の次元界オーナメント「奇想天外のバナダイス」 entry 3059 の英語版の物語）
+id: memetic-corruption
+category: concept
+name:
+  ja: ミーム汚染
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「奇想天外のバナダイス」の物語（wikiwiki「遺物/次元界オーナメント/奇想天外のバナダイス」のローカルの写しと、HoYoWiki entry 3059 の日英）と、本編の interlude-penacony・planarcadia-1 など（wikiwiki「開拓行路/ピノコニー」「第五章」のローカルの写し）に出る。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「バナダイス」と同じ考え）
+    text:
+      ja: |
+        ミームによる汚染。情報の真偽が見分けられないほど混ざり合い、人の認識が書き換えられてしまう。
+related: [memetic-virus, bananamusement-park]

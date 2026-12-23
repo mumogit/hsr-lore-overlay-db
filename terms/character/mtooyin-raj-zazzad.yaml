@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Mtooyin Raj Zazzad（HoYoWiki の「人材奨励部」 entry 1810 の英語版）
+id: mtooyin-raj-zazzad
+category: character
+name:
+  ja: ムトユイン・ラジェ・ザザード
+stages:
+  - from: jarilo-vi-1
+    # 段階: アーカイブの派閥「スターピースカンパニー」の文（wikiwiki「アーカイブ/派閥」のローカルの写し）と、HoYoWiki の「人材奨励部」（entry 1810 の日英）に出る。アーカイブを読める段階を確かめられないので、本文が前提にしている用語「スターピースカンパニー」（interastral-peace-corporation）の段階にそろえた
+    text:
+      ja: |
+        スターピースカンパニーの人材奨励部の主務の一人。もう一人の主務・閻世羅とともに、銀河じゅうに広がる情報の網を握っているとされる。
+related: [interastral-peace-corporation, yan-shiluo]

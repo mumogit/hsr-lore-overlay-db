@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Amber（HoYoWiki の「戦略投資部」entry 1811 の英語版の、十の石心の一覧）
+# 要確認: 段階。名前は公式の PV にだけ出て、ゲームの中では見つけていない
+id: amber
+category: character
+name:
+  ja: アンバー（十の石心）
+aliases:
+  ja:
+    - text: アンバー
+      ocr: false   # 括弧なしの形。ふつうの言葉（宝石の名前）と重なる。検索だけで見つかる
+stages:
+  - from: interlude-jarilo-vi
+    # 段階: HoYoWiki の「戦略投資部」entry 1811 の「メディア情報」にある PV「誓環の石心・天秤の両端」の語り（日本語版）に、十の石心の10人の名前の一人として出る。ゲームの中で名前が出る所は見つけていない。用語「十の石心」（ten-stonehearts）の段階にそろえた
+    text:
+      ja: |
+        十の石心の一人。
+related: [ten-stonehearts, strategic-investment-department]

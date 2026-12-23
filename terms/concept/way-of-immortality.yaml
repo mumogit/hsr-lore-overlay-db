@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: way of immortality（HoYoWiki の次元界オーナメント「老いぬ者の仙舟」 entry 144 の英語版の物語）
+id: way-of-immortality
+category: concept
+name:
+  ja: 仙道（仙舟）
+aliases:
+  ja:
+    - text: 仙道
+      ocr: false   # 括弧なしの形。ふつうの言葉（仙人になる道をいう言葉）と重なる。検索だけで見つかる
+stages:
+  - from: luofu-1
+    # 段階: 次元界オーナメント「老いぬ者の仙舟」の物語（wikiwiki「遺物/次元界オーナメント/老いぬ者の仙舟」のローカルの写しと、HoYoWiki entry 144 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第三世界）。本文が前提にしている用語「建木」（ambrosial-arbor）の段階にそろえた
+    text:
+      ja: |
+        昔の仙舟の人々が従った教え。人々はこれに沿って建木の研究を進め、思いもよらない技術を数多く生んだ。
+related: [ambrosial-arbor]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: water lyre（HoYoWiki の次元界オーナメント「酩酊の海域」 entry 3904 の英語版の物語）
+id: water-lyre
+category: item
+name:
+  ja: 水溢琴
+stages:
+  - from: amphoreus-3
+    # 段階: 次元界オーナメント「酩酊の海域」の物語（wikiwiki「遺物/次元界オーナメント/酩酊の海域」のローカルの写しと、HoYoWiki entry 3904 の日英）にだけ出る。本文が前提にしている用語「スティコシア」（styxia）の段階にそろえた
+    text:
+      ja: |
+        水を吸い上げて鳴らす琴。スティコシアの灯台は、この琴を大きくした形をしている。
+related: [styxia]

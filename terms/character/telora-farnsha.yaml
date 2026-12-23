@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Telora Farnsha（HoYoWiki の派閥「スターピースカンパニー」 entry 968 の英語版）
+id: telora-farnsha
+category: character
+name:
+  ja: トローラ・ファエンサ
+aliases:
+  ja:
+    - text: 教母
+      ocr: false   # 呼び名。ふつうの言葉（宗教で名付け親をいう言葉）と重なる。検索だけで見つかる
+stages:
+  - from: jarilo-vi-2
+    # 段階: 模擬宇宙「黄金と機械」の秘話（wikiwiki「模擬宇宙/黄金と機械/秘話」のローカルの写し）と、HoYoWiki の派閥「スターピースカンパニー」（entry 968 の日英。英語は「Telora Farnsha, or “the Godmother”」）に出る。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        スターピースカンパニーの初めのころの幹部で、「教母」と呼ばれた。政治宣伝部の長で、演説で人々を奮い立たせるのを得意とした。のちに自分の勢力を率いて貿易部を作り、P48に上がった。
+related: [interastral-peace-corporation, louis-fleming]

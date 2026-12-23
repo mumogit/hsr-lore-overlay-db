@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Madam Scarred Eye（HoYoWiki の「業務強化部」 entry 1814 の英語版）
+id: madam-scarred-eye
+category: character
+name:
+  ja: スカー・アイ夫人
+stages:
+  - from: jarilo-vi-2
+    # 段階: 模擬宇宙のイベント「スターピースカンパニー「昇進記」(4)」（wikiwiki「模擬宇宙/イベント」「階差宇宙/人間喜劇/イベント」のローカルの写し）に「P-48」として出る。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階。業務強化部の主務・理事であることは、HoYoWiki の「業務強化部」（entry 1814 の日英）と wikiwiki「用語」のローカルの写しから
+    text:
+      ja: |
+        スターピースカンパニーの業務強化部の主務。役員会の理事の一人で、P48の幹部。
+related: [interastral-peace-corporation]

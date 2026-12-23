@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Eleusis（HoYoWiki の次元界オーナメント「静謐な拾骨地」 entry 3566 の英語版の物語）
+# 要確認: 日本語の名前。wikiwiki の写しの物語では「エレウシス」、HoYoWiki の日本語版の物語では「ディオスラー」で、今のゲームの表記がどちらか確かめていない
+id: eleusis
+category: character
+name:
+  ja: エレウシス
+aliases:
+  ja:
+    - text: ディオスラー   # HoYoWiki の日本語版（entry 3566）の物語での名前
+stages:
+  - from: amphoreus-3
+    # 段階: 次元界オーナメント「静謐な拾骨地」の物語（wikiwiki「遺物/次元界オーナメント/静謐な拾骨地」のローカルの写しと、HoYoWiki entry 3566 の日英）にだけ出る。次元界オーナメント（階差宇宙）。本文が前提にしている用語「エイジリア」（aidonia）の段階にそろえた
+    text:
+      ja: |
+        オンパロスの昔の人で、苦行者たちの指導者。生の終わりを求める苦行者たちを率いて北へ旅し、北の荒野に住みついた彼らの都市が、のちのエイジリアになった。
+related: [aidonia]

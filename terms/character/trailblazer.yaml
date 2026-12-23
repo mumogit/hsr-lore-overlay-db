@@ -13,6 +13,8 @@ aliases:
       from: amphoreus-1   # トリビーの呼び方。書物「一枚のメモ：トリビー」
     - text: グレーたん
       from: amphoreus-2   # ヒアンシーの呼び方。書物「一枚のメモ：ヒアンシー」
+    - 芦毛ちゃん   # 花火が使う呼び名
+    - バット・忍者サン   # 乱破が付けた呼び名
 stages:
   - from: herta-space-station
     text:

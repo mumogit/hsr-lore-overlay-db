@@ -4,6 +4,9 @@ id: eternal-recurrence
 category: concept
 name:
   ja: 永劫回帰
+aliases:
+  ja:
+    - 永劫輪廻   # 次元界オーナメント「永遠の地オンパロス」の物語での言い方
 stages:
   - from: amphoreus-5
     # 開拓探遊「永劫回帰」の名で出る。回の数（第23570000回目など）も 開拓行路の写し（wikiwiki「開拓行路/オンパロス」のローカルの写し、2026-07 取得） の amphoreus-5

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Jingtian（HoYoWiki の遺物「天命に従う旅の卜者」 entry 4769 の英語版の物語）
+id: jingtian
+category: character
+name:
+  ja: 竟天
+stages:
+  - from: planarcadia-8
+    # 段階: 遺物「天命に従う旅の卜者」の物語（wikiwiki「遺物/天命に従う旅の卜者」のローカルの写しと、HoYoWiki entry 4769 の日英）にだけ出る。侵蝕トンネル・魔占の路（Ver.4.0 で加わったトンネル）。同じトンネルの遺物「功績輝く魔法少女」から作った用語「魔法少女急襲劇団」（magical-girl-troupe）と同じく、二相楽園の章の最後の段階に置いた
+    text:
+      ja: |
+        かつての仙舟「玉殿」の太卜で、「神算」と呼ばれた占いの名手。玉殿の将軍・爻光の師にあたる。占いの結果を自分で確かめるため、戦場を飛び回れる雲靴を作った。戦場で命を落とし、遺骨も残っていない。
+related: [master-diviner, xianzhou-yuque, yaoguang, cloud-boots]
+match:
+  mode: strict   # 名前が2文字以下

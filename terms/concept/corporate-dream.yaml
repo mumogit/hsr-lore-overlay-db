@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: corporate dream（HoYoWiki の次元界オーナメント「千の星が集う街」 entry 5009 の英語版の物語）
+id: corporate-dream
+category: concept
+name:
+  ja: カンパニードリーム
+stages:
+  - from: planarcadia-6
+    # 段階: 次元界オーナメント「千の星が集う街」の物語（wikiwiki「遺物/次元界オーナメント/千の星が集う街」のローカルの写しと、HoYoWiki entry 5009 の日英）にだけ出る。用語「千星シティ」（astropolis）と同じ段階
+    text:
+      ja: |
+        スターピースカンパニーが社員に快い暮らしを用意して示す、人の幸せな暮らしの手本。千星シティは、そのモデルルームとされる。
+related: [interastral-peace-corporation, astropolis]

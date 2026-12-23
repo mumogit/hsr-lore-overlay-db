@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: astral geography（HoYoWiki のイベント「開拓伝説～星間旅行スゴロク～」 entry 2381 の英語版の「ナビゲーターファイル」（「astral geographer」））
+id: astral-geography
+category: concept
+name:
+  ja: 星空地理学
+stages:
+  - from: jarilo-vi-2
+    # 段階: イベント「開拓伝説～星間旅行スゴロク～」の「ナビゲーターファイル」（HoYoWiki entry 2381 の日英）に出る。用語「カピ・ババ」（capy-baba）の段階にそろえた
+    text:
+      ja: |
+        星空の地理を扱う学問。星穹列車のかつてのナビゲーター、カピ・ババはこの学問の学者だった。
+related: [capy-baba, astral-express]

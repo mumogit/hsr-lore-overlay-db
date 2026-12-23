@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: great sun（HoYoWiki の次元界オーナメント「顕世の出雲と高天の神国」 entry 2372 の英語版の物語）
+id: great-sun
+category: place
+name:
+  ja: 大日（出雲）
+aliases:
+  ja:
+    - text: 大日
+      ocr: false   # 括弧なしの形。ふつうの言葉（大日如来など）と重なる。検索だけで見つかる
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「顕世の出雲と高天の神国」の物語（wikiwiki「遺物/次元界オーナメント/顕世の出雲と高天の神国」のローカルの写しと、HoYoWiki entry 2372 の日英）にだけ出る。次元界オーナメント（模擬宇宙・第九世界）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        出雲と高天原の二つの惑星が、その周りを回る漆黒の太陽。
+related: [izumo, takamagahara]

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Oswaldo Schneider（HoYoWiki の次元界オーナメント「荒涼の惑星ツガンニヤ」 entry 2373 の英語版の物語）
+id: oswaldo-schneider
+category: character
+name:
+  ja: オスワルド・シュナイダー
+stages:
+  - from: penacony-4
+    # 段階: 第三章のテキスト「黎明に鳴り響く千の鈴」（penacony-4。wikiwiki「第三章/テキスト/黎明に鳴り響く千の鈴」のローカルの写し）で、ブートヒルが名前を出す。次元界オーナメント「荒涼の惑星ツガンニヤ」の物語（wikiwiki「遺物/次元界オーナメント/荒涼の惑星ツガンニヤ」のローカルの写しと、HoYoWiki entry 2373 の日英）にも出る。本文が前提にしている用語「市場開拓部」（marketing-development-department）の段階でもある
+    text:
+      ja: |
+        スターピースカンパニー市場開拓部の主務。若くしてこの職に就き、部が長く抱えてきた難題を短い間に片づけたことで知られる。ブートヒルとは因縁がある。
+related: [marketing-development-department, interastral-peace-corporation, boothill, sigonia]

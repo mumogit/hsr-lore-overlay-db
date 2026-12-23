@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: fire demon（HoYoWiki の遺物「灰燼を燃やし尽くす大公」 entry 1601 の英語版の物語）
+id: fire-demon
+category: species
+name:
+  ja: 炎魔
+stages:
+  - from: interlude-herta
+    # 段階: 開拓行路の宇宙ステーション「ヘルタ」の話（wikiwiki「開拓行路/宇宙ステーション・ヘルタ」のローカルの写し。Dr.レイシオの話で冥火大公を炎魔と呼ぶ）に出る。用語「冥火大公」（duke-inferno）の段階にそろえた。遺物「灰燼を燃やし尽くす大公」の物語（wikiwiki「遺物/灰燼を燃やし尽くす大公」のローカルの写しと、HoYoWiki entry 1601 の日英）にも出る
+    text:
+      ja: |
+        炎の中から生まれた、プラズマの体を持つ生命。冥火大公は炎魔である。
+related: [duke-inferno, fetora]
+match:
+  mode: strict   # 名前が2文字以下

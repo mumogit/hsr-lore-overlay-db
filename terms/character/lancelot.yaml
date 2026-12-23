@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Lancelot（HoYoWiki の桂乃芬の項目 entry 1392 の英語版のボイス「About Self: Family」。本名の英語は Langshile）
+id: lancelot
+category: character
+name:
+  ja: ランスロット
+aliases:
+  ja:
+    - text: 郎世楽   # 本名
+stages:
+  - from: interlude-luofu-1
+    # 段階: 桂乃芬のボイス「自分について・家族」（wikiwiki「桂乃芬」のローカルの写しと、HoYoWiki entry 1392 の日英）に出る。ボイスを聞ける段階を確かめられないので、用語「桂乃芬」（guinaifen）の段階にそろえた
+    text:
+      ja: |
+        桂乃芬の兄で、仙舟「羅浮」で暮らしている。本名は郎世楽だが、「ランスロット」と呼ばれるほうを好む。
+related: [guinaifen, xianzhou-luofu]

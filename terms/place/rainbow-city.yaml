@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Rainbow City（HoYoWiki の次元界オーナメント「ステージゼロ：パンクロード」 entry 5012 の英語版の連結縄の名前「Punklorde's Rainbow City」）
+# 要確認: 英語名。日本語の「ネオンシティ」と英語の「Rainbow City」は、同じ連結縄の名前の日英で対応させた
+id: rainbow-city
+category: place
+name:
+  ja: ネオンシティ
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「ステージゼロ：パンクロード」の物語（wikiwiki「遺物/次元界オーナメント/ステージゼロ：パンクロード」のローカルの写しと、HoYoWiki entry 5012 の日英）にだけ出る。階差宇宙は模擬宇宙・第三世界のクリアで開き、第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階（用語「パンクロード」と同じ考え）
+    text:
+      ja: |
+        パンクロードの都市。昼と夜の区別も、仮想と現実の境もあいまいな場所として語られる。
+related: [punklorde]

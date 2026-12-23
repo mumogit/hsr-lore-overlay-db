@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/term.schema.json
+# 英語の公式名: Iron Defense（HoYoWiki の次元界オーナメント「建創者のベロブルグ」 entry 151 の英語版の物語（連結縄の名前「Belobog's Iron Defense」））
+id: iron-defense
+category: place
+name:
+  ja: シルバーメイン防衛線
+stages:
+  - from: jarilo-vi-2
+    # 段階: 次元界オーナメント「建創者のベロブルグ」の物語（wikiwiki「遺物/次元界オーナメント/建創者のベロブルグ」のローカルの写しと、HoYoWiki entry 151 の日英）にだけ出る。次元界オーナメント（模擬宇宙）。模擬宇宙は第一章（jarilo-vi-2 の途中のあと）から遊べるので、第一章の最後の段階
+    text:
+      ja: |
+        「壊滅」の兆しが現れたあと、建創者たちが星を造り変える機械をすべて戦場に送り込んで築いた、最初の防衛線。
+related: [architects, silvermane-guards]

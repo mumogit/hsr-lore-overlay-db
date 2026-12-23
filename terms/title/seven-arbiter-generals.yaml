@@ -3,6 +3,9 @@ id: seven-arbiter-generals
 category: title
 name:
   ja: 帝弓七天将
+aliases:
+  ja:
+    - 天将   # 将軍たちを指す短い呼び方（英語 Arbiter-Generals）。遺物「天命に従う旅の卜者」の物語
 stages:
   - from: luofu-1
     # 名前は luofu-1 で出る（ゲームで確認）
@@ -19,3 +22,5 @@ stages:
       ja: |
         玉殿の爻光もその一人。
 related: [xianzhou-alliance, lan, jing-yuan, huaiyan, feixiao, yaoguang, xuanquan]
+match:
+  mode: strict   # 別名「天将」が2文字の固有の言葉
